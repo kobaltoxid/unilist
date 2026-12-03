@@ -1,0 +1,120 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import CallHours from '../../components/CallHours.astro';
+import { degreeLabel, formLabel, typeLabel, completenessLabel, telHref } from '../../lib/labels';
+
+export async function getStaticPaths() {
+  const all = await getCollection('universities');
+  return all.map((u) => ({ params: { slug: u.id }, props: { u } }));
+}
+const { u } = Astro.props as { u: CollectionEntry<'universities'> };
+const d = u.data;
+
+const byFaculty = new Map<string, typeof d.programs>();
+for (const p of d.programs) {
+  const key = p.faculty ?? 'Други';
+  byFaculty.set(key, [...(byFaculty.get(key) ?? []), p]);
+}
+const verified = d.lastVerified.toLocaleDateString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title={d.shortName ?? d.name} description={`${d.name}: специалности, документи за кандидатстване и телефони за връзка.`}>
+  <article data-pagefind-body>
+    <h1>{d.name}</h1>
+    <p class="meta">
+      {typeLabel[d.type]} университет · {d.city}{d.branches.length > 0 && ` · филиали: ${d.branches.join(', ')}`}
+      {d.address && <><br />{d.address}</>}
+    </p>
+    <p class="meta" data-pagefind-ignore>
+      <a href={d.website} rel="noopener">Официален сайт</a>
+      {d.admissionsUrl && <> · <a href={d.admissionsUrl} rel="noopener">Сайт за прием</a></>}
+      {d.applyOnlineUrl && <> · <a href={d.applyOnlineUrl} rel="noopener">Онлайн кандидатстване</a></>}
+    </p>
+
+    {d.completeness !== 'complete' && (
+      <p class="notice" data-pagefind-ignore>
+        {completenessLabel[d.completeness]}: все още допълваме данните за този университет. Проверено на {verified}
+      </p>
+    )}
+
+    {d.contacts.length > 0 && (
+      <section class="section">
+        <h2>Телефони за връзка</h2>
+        <div class="contacts">
+          {d.contacts.map((c) => (
+            <div class="contact">
+              <strong>{c.label}</strong>
+              {c.room && <div class="meta">{c.room}</div>}
+              <ul class="phones">
+                {c.phones.map((p) => <li><a href={telHref(p)}>{p}</a></li>)}
+              </ul>
+              {c.email && <div><a href={`mailto:${c.email}`}>{c.email}</a></div>}
+              <CallHours hours={c.callHours} />
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {d.admission && (
+      <section class="section">
+        <h2>Кандидатстване {d.admission.campaign}</h2>
+        {d.admission.documents.length > 0 && (<>
+          <h3>Документи за кандидатстване</h3>
+          <ul>{d.admission.documents.map((x) => <li>{x}</li>)}</ul>
+        </>)}
+        {d.admission.exams.length > 0 && (<>
+          <h3>Приемни изпити</h3>
+          <ul>{d.admission.exams.map((x) => <li>{x}</li>)}</ul>
+        </>)}
+        {d.admission.scoring && (<>
+          <h3>Как се образува балът</h3>
+          <p>{d.admission.scoring}</p>
+        </>)}
+        {d.admission.keyDates.length > 0 && (<>
+          <h3>Важни дати</h3>
+          <table>
+            <tbody>{d.admission.keyDates.map((k) => <tr><td>{k.label}</td><td>{k.date}</td></tr>)}</tbody>
+          </table>
+        </>)}
+        {d.admission.fees.length > 0 && (<>
+          <h3>Такси</h3>
+          <ul>{d.admission.fees.map((x) => <li>{x}</li>)}</ul>
+        </>)}
+        {d.admission.enrollmentDocuments.length > 0 && (<>
+          <h3>Документи за записване (след класиране)</h3>
+          <ul>{d.admission.enrollmentDocuments.map((x) => <li>{x}</li>)}</ul>
+        </>)}
+      </section>
+    )}
+
+    <section class="section">
+      <h2>Специалности ({d.programs.length})</h2>
+      {d.programs.length === 0 && <p class="empty">Все още няма въведени специалности.</p>}
+      {[...byFaculty].map(([faculty, list]) => (
+        <div class="faculty-block">
+          <h3>{faculty}</h3>
+          <table>
+            <thead><tr><th>Специалност</th><th>Степен</th><th>Форма</th><th>Изпити</th></tr></thead>
+            <tbody>
+              {list.map((p) => (
+                <tr>
+                  <td>{p.name}{p.language !== 'български' && <span class="tag" style="margin-left:.4rem">на {p.language}</span>}
+                    {p.notes && <div class="meta">{p.notes}</div>}</td>
+                  <td>{degreeLabel[p.degree]}</td>
+                  <td>{p.forms.map((f) => formLabel[f]).join(', ')}</td>
+                  <td>{p.exams.length > 0 ? p.exams.join('; ') : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+    </section>
+
+    <section class="section sources" data-pagefind-ignore>
+      <strong>Източници</strong> (проверено на {verified}):
+      <ul>{d.sources.map((s) => <li><a href={s} rel="noopener">{s}</a></li>)}</ul>
+    </section>
+  </article>
+</Base>

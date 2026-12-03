@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "unilist-bg",
+  "compatibility_date": "2026-12-01",
+  // Static-only Worker: no script, so every request is a free static-asset request.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

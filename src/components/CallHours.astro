@@ -1,0 +1,10 @@
+---
+import { formatDays } from '../lib/labels';
+interface Props { hours: { days: number[]; from: string; to: string; source: string } }
+const { hours } = Astro.props;
+const sourceNote = { default: 'обичайно време', official: 'официално работно време', observed: 'проверено от нас' }[hours.source];
+---
+<div class="hours" data-call-hours data-days={hours.days.join(',')} data-from={hours.from} data-to={hours.to}>
+  <span class="status">Часове за обаждане</span>
+  Звънете {formatDays(hours.days)}, {hours.from}–{hours.to} ч. <span title="Източник на часовете">({sourceNote})</span>
+</div>

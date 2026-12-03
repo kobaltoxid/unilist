@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { typeLabel, completenessLabel } from '../lib/labels';
+
+const universities = (await getCollection('universities')).sort((a, b) => a.data.name.localeCompare(b.data.name, 'bg'));
+const cities = [...new Set(universities.map((u) => u.data.city))].sort((a, b) => a.localeCompare(b, 'bg'));
+---
+<Base title="unilist.bg">
+  <h1>Университетите в България на едно място</h1>
+  <p class="lead">Специалности, документи за кандидатстване и телефони за връзка за всеки университет, събрани от официалните им източници.</p>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="Търси университет…" aria-label="Търси университет" />
+    <select id="city" aria-label="Град">
+      <option value="">Всички градове</option>
+      {cities.map((c) => <option value={c}>{c}</option>)}
+    </select>
+    <select id="type" aria-label="Вид">
+      <option value="">Държавни и частни</option>
+      <option value="public">Държавни</option>
+      <option value="private">Частни</option>
+    </select>
+  </div>
+
+  <div class="grid" id="list">
+    {universities.map((u) => (
+      <a class="card" href={`/universities/${u.id}/`}
+        data-name={`${u.data.name} ${u.data.shortName ?? ''} ${u.data.nameEn ?? ''}`.toLowerCase()}
+        data-city={u.data.city} data-type={u.data.type}>
+        <h3>{u.data.name}</h3>
+        <div class="meta">{u.data.city}{u.data.branches.length > 0 && ` · филиали: ${u.data.branches.join(', ')}`}</div>
+        <div class="tags">
+          <span class="tag">{typeLabel[u.data.type]}</span>
+          <span class="tag">{u.data.programs.length} специалности</span>
+          <span class="tag">{completenessLabel[u.data.completeness]}</span>
+        </div>
+      </a>
+    ))}
+  </div>
+  <p class="empty" id="empty" hidden>Няма намерени университети.</p>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const city = document.getElementById('city') as HTMLSelectElement;
+    const type = document.getElementById('type') as HTMLSelectElement;
+    const cards = [...document.querySelectorAll<HTMLElement>('#list .card')];
+    function apply() {
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const c of cards) {
+        const ok = (!term || c.dataset.name!.includes(term)) && (!city.value || c.dataset.city === city.value) && (!type.value || c.dataset.type === type.value);
+        c.hidden = !ok;
+        if (ok) shown++;
+      }
+      document.getElementById('empty')!.hidden = shown > 0;
+    }
+    [q, city, type].forEach((el) => el.addEventListener('input', apply));
+  </script>
+</Base>

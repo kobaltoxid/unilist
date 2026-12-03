@@ -1,0 +1,63 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string }
+const { title, description = 'Всички университети в България на едно място: специалности, документи за кандидатстване и телефони за връзка.' } = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === 'unilist.bg' ? title : `${title} · unilist.bg`}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="/">unilist<span>.bg</span></a>
+        <nav>
+          <a href="/" aria-current={path === '/' ? 'page' : undefined}>Университети</a>
+          <a href="/programs/" aria-current={path.startsWith('/programs') ? 'page' : undefined}>Специалности</a>
+          <a href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined}>Търсене</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>unilist.bg е независим справочник. Кандидатстването става директно в съответния университет.
+        Винаги проверявайте сроковете на официалния сайт на университета.</p>
+      </div>
+    </footer>
+    <script>
+      // Live "answering now" badges. Office hours are evaluated in Bulgarian time
+      // regardless of the visitor's own time zone.
+      function sofiaNow() {
+        const parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Sofia', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false,
+        }).formatToParts(new Date());
+        const get = (t: string) => parts.find((p) => p.type === t)?.value ?? '';
+        const day = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(get('weekday')) + 1;
+        return { day, minutes: Number(get('hour')) * 60 + Number(get('minute')) };
+      }
+      const toMin = (s: string) => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+      function update() {
+        const now = sofiaNow();
+        document.querySelectorAll<HTMLElement>('[data-call-hours]').forEach((el) => {
+          const days = (el.dataset.days ?? '').split(',').map(Number);
+          const open = days.includes(now.day) && now.minutes >= toMin(el.dataset.from!) && now.minutes < toMin(el.dataset.to!);
+          el.classList.toggle('open', open);
+          el.classList.toggle('closed', !open);
+          const label = el.querySelector('.status');
+          if (label) label.textContent = open ? 'Сега е подходящо да звъните' : 'Извън часовете за обаждане';
+        });
+      }
+      update();
+      setInterval(update, 60_000);
+    </script>
+  </body>
+</html>

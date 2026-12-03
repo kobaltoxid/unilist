@@ -1,0 +1,58 @@
+{
+  "name": "Софийски университет „Св. Климент Охридски“",
+  "nameEn": "Sofia University St. Kliment Ohridski",
+  "shortName": "СУ",
+  "type": "public",
+  "city": "София",
+  "address": "бул. „Цар Освободител“ 15, 1504 София",
+  "website": "https://www.uni-sofia.bg",
+  "applyOnlineUrl": "https://online.uni-sofia.bg",
+  "contacts": [
+    {
+      "label": "Учебен отдел – прием в бакалавърска степен",
+      "phones": [
+        "02 9308 400"
+      ]
+    },
+    {
+      "label": "Прием на чуждестранни студенти",
+      "phones": [
+        "02 9308 522"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "documents": [
+      "Документите се подават онлайн през online.uni-sofia.bg след регистрация с лични данни и имейл"
+    ]
+  },
+  "programs": [
+    {
+      "name": "Информатика",
+      "faculty": "Факултет по математика и информатика"
+    },
+    {
+      "name": "Компютърни науки",
+      "faculty": "Факултет по математика и информатика"
+    },
+    {
+      "name": "Софтуерно инженерство",
+      "faculty": "Факултет по математика и информатика"
+    },
+    {
+      "name": "Информационни системи",
+      "faculty": "Факултет по математика и информатика"
+    },
+    {
+      "name": "Математика",
+      "faculty": "Факултет по математика и информатика"
+    }
+  ],
+  "completeness": "stub",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.uni-sofia.bg/index.php/eng/the_university/administration/department_of_education",
+    "https://www.phys.uni-sofia.bg/wp-content/uploads/2023/09/обява-доп.-прием-2023.pdf"
+  ]
+}

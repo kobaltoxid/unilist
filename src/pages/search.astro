@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Търсене">
+  <h1>Търсене</h1>
+  <p class="lead">Търсете в цялата информация: специалности, документи, изпити, контакти.</p>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <div id="search"></div>
+  <p class="meta" id="dev-note" hidden>Търсенето работи след <code>npm run build</code> (индексът се генерира от Pagefind).</p>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    if (window.PagefindUI) {
+      new PagefindUI({
+        element: '#search', showSubResults: true, showImages: false,
+        translations: { placeholder: 'Търси…', zero_results: 'Няма резултати за [SEARCH_TERM]', clear_search: 'Изчисти' },
+      });
+      const p = new URLSearchParams(location.search).get('q');
+      if (p) { const i = document.querySelector('#search input'); if (i) { i.value = p; i.dispatchEvent(new Event('input')); } }
+    } else {
+      document.getElementById('dev-note').hidden = false;
+    }
+  </script>
+</Base>
