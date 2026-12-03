@@ -3,18 +3,23 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { translateMessage, localizeText, cityName, localePath, degreeLabel, languageName, type Language } from '../i18n';
 import { degrees } from '../data/schema';
+import { findSharedProgramUrls, programHref } from '../lib/program-link';
 
 interface Props { lang: Language }
 const { lang } = Astro.props;
 
 const universities = await getCollection('universities');
 const rows = universities
-  .flatMap((u) => u.data.programs.map((p) => ({
-    program: p,
-    uni: lang === 'en' ? (u.data.shortNameEn ?? u.data.nameEn) : (u.data.shortName ?? u.data.name),
-    uniId: u.id,
-    city: u.data.city,
-  })))
+  .flatMap((u) => {
+    const sharedUrls = findSharedProgramUrls(u.data.programs);
+    return u.data.programs.map((p) => ({
+      program: p,
+      href: programHref(p, sharedUrls),
+      uni: lang === 'en' ? (u.data.shortNameEn ?? u.data.nameEn) : (u.data.shortName ?? u.data.name),
+      uniId: u.id,
+      city: u.data.city,
+    }));
+  })
   .sort((a, b) => localizeText(a.program.name, lang).localeCompare(localizeText(b.program.name, lang), lang));
 const cityKeys = [...new Set(rows.map((r) => r.city))].sort((a, b) => cityName(a, lang).localeCompare(cityName(b, lang), lang));
 const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree === d));
@@ -37,10 +42,10 @@ const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree =
     <table>
       <thead><tr><th>{translateMessage(lang, 'colProgram')}</th><th>{translateMessage(lang, 'colUniversity')}</th><th>{translateMessage(lang, 'colCity')}</th><th>{translateMessage(lang, 'colDegree')}</th></tr></thead>
       <tbody id="rows">
-        {rows.map(({ program: p, uni, uniId, city }) => (
+        {rows.map(({ program: p, href, uni, uniId, city }) => (
           <tr data-text={`${p.name.bg} ${p.name.en} ${p.faculty?.bg ?? ''} ${p.faculty?.en ?? ''} ${uni}`.toLowerCase()} data-city={city} data-degree={p.degree}>
             <td>
-              {p.url ? <a href={p.url} rel="noopener">{localizeText(p.name, lang)}</a> : localizeText(p.name, lang)}
+              {href ? <a href={href} rel="noopener">{localizeText(p.name, lang)}</a> : localizeText(p.name, lang)}
               {p.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(p.language, lang) })}</span>}
             </td>
             <td><a href={localePath(lang, `/universities/${uniId}/#${p.degree}`)}>{uni}</a></td>

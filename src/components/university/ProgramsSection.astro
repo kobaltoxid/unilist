@@ -1,6 +1,7 @@
 ---
 import { degrees, type University } from '../../data/schema';
 import { translateMessage, localizeText, languageName, degreeLabel, formLabel, type Language } from '../../i18n';
+import { findSharedProgramUrls, programHref } from '../../lib/program-link';
 
 interface Props {
   programs: University['programs'];
@@ -8,6 +9,7 @@ interface Props {
 }
 
 const { programs, lang } = Astro.props;
+const sharedUrls = findSharedProgramUrls(programs);
 const groups = degrees.map((degree) => {
   const degreePrograms = programs.filter((program) => program.degree === degree);
   return { degree, faculties: groupProgramsByFaculty(degreePrograms), count: degreePrograms.length };
@@ -59,7 +61,7 @@ function searchText(program: University['programs'][number], faculty: string): s
                 const details = programDetails(program);
                 return (
                   <li data-text={searchText(program, faculty)}>
-                    {program.url ? <a href={program.url} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
+                    {program.url ? <a href={programHref(program, sharedUrls)} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
                     {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
                     {details && <span class="program-details">{details}</span>}
                     {program.notes && <span class="program-details">{localizeText(program.notes, lang)}</span>}
