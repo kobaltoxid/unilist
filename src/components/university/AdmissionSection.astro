@@ -1,0 +1,33 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Language } from '../../i18n';
+import { translateMessage, localizeText } from '../../i18n';
+
+type University = CollectionEntry<'universities'>['data'];
+type AdmissionTrack = NonNullable<NonNullable<University['admission']>['bachelor']>;
+type Track = { label: string; track: AdmissionTrack };
+interface Props { admission: NonNullable<University['admission']>; lang: Language; tracks: Track[] }
+const { admission, lang, tracks } = Astro.props;
+---
+{admission && tracks.map(({ label, track }) => (
+  <section class="section">
+    <h2>{translateMessage(lang, 'admissionTitle', { campaign: track.campaign ?? admission.campaign })} · {label}</h2>
+    {(track.url || track.programsUrl) && (
+      <p class="meta" data-pagefind-ignore>
+        {track.url && <a href={track.url} rel="noopener">{translateMessage(lang, 'admissionPage')}</a>}
+        {track.url && track.programsUrl && ' · '}
+        {track.programsUrl && <a href={track.programsUrl} rel="noopener">{translateMessage(lang, 'programList')}</a>}
+      </p>
+    )}
+    {track.notes && <p>{localizeText(track.notes, lang)}</p>}
+    {track.keyDates.length > 0 && (<>
+      <h3>{translateMessage(lang, 'keyDates')}</h3>
+      <table><tbody>{track.keyDates.map((keyDate) => <tr><td>{localizeText(keyDate.label, lang)}</td><td class="nowrap">{typeof keyDate.date === 'string' ? keyDate.date : localizeText(keyDate.date, lang)}</td></tr>)}</tbody></table>
+    </>)}
+    {track.documents.length > 0 && (<><h3>{translateMessage(lang, 'documents')}</h3><ul>{track.documents.map((item) => <li>{localizeText(item, lang)}</li>)}</ul></>)}
+    {track.exams.length > 0 && (<><h3>{translateMessage(lang, 'exams')}</h3><ul>{track.exams.map((item) => <li>{localizeText(item, lang)}</li>)}</ul></>)}
+    {track.scoring && (<><h3>{translateMessage(lang, 'scoring')}</h3><p>{localizeText(track.scoring, lang)}</p></>)}
+    {track.fees.length > 0 && (<><h3>{translateMessage(lang, 'fees')}</h3><ul>{track.fees.map((item) => <li>{localizeText(item, lang)}</li>)}</ul></>)}
+    {track.enrollmentDocuments.length > 0 && (<><h3>{translateMessage(lang, 'enrollmentDocuments')}</h3><ul>{track.enrollmentDocuments.map((item) => <li>{localizeText(item, lang)}</li>)}</ul></>)}
+  </section>
+))}

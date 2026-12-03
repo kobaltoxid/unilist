@@ -1,0 +1,420 @@
+{
+  "name": "Тракийски университет – Стара Загора",
+  "nameEn": "Trakia University – Stara Zagora",
+  "shortName": "ТрУ",
+  "shortNameEn": "TrU",
+  "type": "public",
+  "city": "stara-zagora",
+  "branchCities": ["haskovo", "yambol"],
+  "branches": [
+    {
+      "bg": "Филиал Хасково",
+      "en": "Haskovo branch"
+    },
+    {
+      "bg": "Факултет „Техника и технологии“ – Ямбол",
+      "en": "Faculty of Technics and Technologies – Yambol"
+    }
+  ],
+  "address": {
+    "bg": "Студентски град, Стара Загора",
+    "en": "Studentski grad, Stara Zagora"
+  },
+  "website": "https://trakia-uni.bg/",
+  "admissionsUrl": "https://trakia-uni.bg/bg/admission/campaign-2026/",
+  "applyOnlineUrl": "https://trakia-uni.bg/bg/admission/campaign-2026/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Кандидатстудентски прием",
+        "en": "Admissions"
+      },
+      "phones": [
+        "042 699 208",
+        "042 699 209",
+        "042 699 210"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://trakia-uni.bg/bg/admission/campaign-2026/",
+      "programsUrl": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/",
+      "deadline": {
+        "date": "2026-06-19",
+        "note": {
+          "bg": "Основен прием след средно образование.",
+          "en": "Main admissions round after secondary school."
+        },
+        "sourceUrl": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2026-08-21",
+          "note": {
+            "bg": "Кандидати от ЕС и ЕИП за англоезичните Медицинa и Ветеринарна медицина.",
+            "en": "EU and EEA applicants for English-taught Medicine and Veterinary Medicine."
+          },
+          "sourceUrl": "https://trakia-uni.bg/bg/admission/international-students/euapplications/"
+        }
+      ]
+    },
+    "master": {
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/",
+      "programsUrl": "https://trakia-uni.bg/bg/admission/specialnosti-magistar/",
+      "deadline": {
+        "date": "2026-09-30",
+        "note": {
+          "bg": "Редовен прием за магистърски програми.",
+          "en": "Main master’s admission round."
+        },
+        "sourceUrl": "https://trakia-uni.bg/bg/тракийски-университет-стара-загора-17/"
+      }
+    },
+    "doctor": {
+      "url": "https://trakia-uni.bg/bg/admission/doctor/announced-competitions-doctorate/",
+      "programsUrl": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/medicine/"
+    },
+    {
+      "name": {
+        "bg": "Ветеринарна медицина",
+        "en": "Veterinary Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/veterinary-medicine/"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Аграрно инженерство",
+        "en": "Agricultural Engineering"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/agriculture-engineering/"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по физическо възпитание",
+        "en": "Physical Education Teaching"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Екология на селищни системи",
+        "en": "Ecology of Settlement Systems"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Опазване и управление на околната среда",
+        "en": "Environmental Protection and Management"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Екотуризъм",
+        "en": "Ecotourism"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Зелени биотехнологии",
+        "en": "Green Biotechnology"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Бизнес информационни технологии",
+        "en": "Business Information Technologies"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на бизнеса",
+        "en": "Business Economics and Management"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Предприемачество и стратегически маркетинг",
+        "en": "Entrepreneurship and Strategic Marketing"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Финанси и счетоводство на фирмата",
+        "en": "Corporate Finance and Accounting"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност и бизнес мениджмънт",
+        "en": "Cybersecurity and Business Management"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Топлоенергийни и екологични технологии и системи",
+        "en": "Thermal Energy and Environmental Technologies and Systems"
+      },
+      "degree": "master",
+      "url": "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/"
+    },
+    {
+      "name": {
+        "bg": "Агрономство (Етерично-маслени култури)",
+        "en": "Agronomy (Essential Oil Crops)"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/agronomy-essential-oil-crops/"
+    },
+    {
+      "name": {
+        "bg": "Агрономство (Полевъдство)",
+        "en": "Agronomy (Field Crops)"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/agronomy-agriculture/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/ecology-and-environmental-protection/"
+    },
+    {
+      "name": {
+        "bg": "Зооинженерство",
+        "en": "Animal Science"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Рибовъдство и аквакултура",
+        "en": "Aquaculture"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/fisheries-and-aquaculture/"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по изобразително изкуство и графичен дизайн",
+        "en": "Teaching Visual Arts and Graphic Design"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в икономиката и управлението",
+        "en": "Information Technologies in Economics and Management"
+      },
+      "degree": "bachelor",
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
+    },
+    {
+      "name": {
+        "bg": "Микробиология",
+        "en": "Microbiology"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Генетика",
+        "en": "Genetics"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на екосистемите",
+        "en": "Ecology and Ecosystem Protection"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Ветеринарна хирургия",
+        "en": "Veterinary Surgery"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Патология на животните",
+        "en": "Animal Pathology"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Анатомия, хистология и цитология",
+        "en": "Anatomy, Histology and Cytology"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Педиатрия",
+        "en": "Paediatrics"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Обща хирургия",
+        "en": "General Surgery"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Теория на възпитанието и дидактика",
+        "en": "Theory of Education and Didactics"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Education"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на аграрния бизнес",
+        "en": "Organization and Management of Agrarian Business"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Регионално стопанство и развитие",
+        "en": "Regional Economy and Development"
+      },
+      "degree": "doctor",
+      "url": "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+    },
+    {
+      "name": {
+        "bg": "Медицински козметик",
+        "en": "Medical Cosmetician"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/medical-cosmetician/"
+    },
+    {
+      "name": {
+        "bg": "Медицински лаборант",
+        "en": "Medical Laboratory Technician"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/medical-laboratory-assistant/"
+    },
+    {
+      "name": {
+        "bg": "Рехабилитатор",
+        "en": "Rehabilitation Therapist"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/rehabilitation-therapist/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://trakia-uni.bg/bg/admission/campaign-2026/",
+    "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/",
+    "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf",
+    "https://trakia-uni.bg/bg/admission/international-students/euapplications/",
+    "https://trakia-uni.bg/bg/admission/campaign-masters-degree-2026/",
+    "https://trakia-uni.bg/bg/admission/specialnosti-magistar/",
+    "https://trakia-uni.bg/bg/тракийски-университет-стара-загора-17/",
+    "https://trakia-uni.bg/bg/admission/doctor/announced-competitions-doctorate/",
+    "https://trakia-uni.bg/bg/admission/doktorski-programi/"
+  ]
+}

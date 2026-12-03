@@ -1,10 +1,17 @@
 ---
-import { formatDays } from '../lib/labels';
-interface Props { hours: { days: number[]; from: string; to: string; source: string } }
-const { hours } = Astro.props;
-const sourceNote = { default: 'обичайно време', official: 'официално работно време', observed: 'проверено от нас' }[hours.source];
+import { translateMessage, formatWeekdays, type Language } from '../i18n';
+interface Props { hours: { days: number[]; from: string; to: string; source: string }; lang: Language }
+const { hours, lang } = Astro.props;
+const sourceTranslationKeys = {
+  default: 'hoursDefault',
+  official: 'hoursOfficial',
+  observed: 'hoursObserved',
+} as const;
+const sourceKey = sourceTranslationKeys[hours.source as keyof typeof sourceTranslationKeys];
 ---
-<div class="hours" data-call-hours data-days={hours.days.join(',')} data-from={hours.from} data-to={hours.to}>
-  <span class="status">Часове за обаждане</span>
-  Звънете {formatDays(hours.days)}, {hours.from}–{hours.to} ч. <span title="Източник на часовете">({sourceNote})</span>
+<div class="hours" data-call-hours data-days={hours.days.join(',')} data-from={hours.from} data-to={hours.to}
+  data-open-text={translateMessage(lang, 'callNow')} data-closed-text={translateMessage(lang, 'callLater')}>
+  <span class="status">{translateMessage(lang, 'callHours')}</span>
+  {translateMessage(lang, 'callWindow', { days: formatWeekdays(hours.days, lang), from: hours.from, to: hours.to })}
+  <span title={translateMessage(lang, 'hoursSourceTitle')}>({translateMessage(lang, sourceKey)})</span>
 </div>

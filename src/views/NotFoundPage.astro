@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { translateMessage, localePath, type Language } from '../i18n';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+---
+<Base title={translateMessage(lang, 'notFoundTitle')} lang={lang}>
+  <h1>{translateMessage(lang, 'notFoundTitle')}</h1>
+  <p><a href={localePath(lang, '/')}>{translateMessage(lang, 'notFoundBack')}</a></p>
+</Base>

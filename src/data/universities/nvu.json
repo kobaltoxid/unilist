@@ -1,0 +1,2072 @@
+{
+  "name": "Национален военен университет „Васил Левски“",
+  "nameEn": "Vasil Levski National Military University",
+  "shortName": "НВУ",
+  "shortNameEn": "NMU",
+  "type": "public",
+  "city": "veliko-tarnovo",
+  "branchCities": ["shumen"],
+  "branches": [
+    {
+      "bg": "Шумен (Факултет „Артилерия, ПВО и КИС“)",
+      "en": "Shumen (Faculty of Artillery, Air Defence and CIS)"
+    }
+  ],
+  "address": {
+    "bg": "бул. „България“ № 76, 5000 Велико Търново",
+    "en": "76 Bulgaria Blvd, 5000 Veliko Tarnovo"
+  },
+  "website": "https://nvu.bg",
+  "admissionsUrl": "https://nvu.bg/bg/priem",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Централа",
+        "en": "Switchboard"
+      },
+      "phones": [
+        "062 618 822"
+      ],
+      "email": "nvu@nvu.bg"
+    },
+    {
+      "label": {
+        "bg": "Прием на курсанти – отдел „Учебна дейност“",
+        "en": "Cadet admissions – Academic Affairs Department"
+      },
+      "phones": [
+        "062 618 846"
+      ],
+      "email": "priem-kursanti@nvu.bg"
+    },
+    {
+      "label": {
+        "bg": "Прием на студенти (бакалаври)",
+        "en": "Student admissions (bachelor’s)"
+      },
+      "phones": [
+        "062 618 837"
+      ],
+      "email": "priem-studenti@nvu.bg"
+    },
+    {
+      "label": {
+        "bg": "Магистри – Факултет „Сигурност и отбрана“",
+        "en": "Master’s – Faculty of Security and Defence"
+      },
+      "phones": [
+        "062 618 857"
+      ],
+      "email": "msvladimirova@nvu.bg"
+    },
+    {
+      "label": {
+        "bg": "Магистри – Факултет „Логистика и технологии“",
+        "en": "Master’s – Faculty of Logistics and Technologies"
+      },
+      "phones": [
+        "062 618 716"
+      ],
+      "email": "vpaleksandrova@nvu.bg"
+    },
+    {
+      "label": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "phones": [
+        "054 801 040",
+        "054 877 463",
+        "0889 802 699",
+        "0888 746 735"
+      ],
+      "email": "nvu-sh@aadcf.nvu.bg"
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://nvu.bg/bg/priem-kursanti/podavane-na-dokumenti-za-kandidatstvane",
+      "programsUrl": "https://nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar",
+      "deadline": {
+        "date": "2026-06-26",
+        "note": {
+          "bg": "Редовен прием на студенти с ДЗИ. За явяване на общообразователния тест документите се подават до 15 юни 2026 г.",
+          "en": "Regular student admission based on matriculation results. Applicants taking the entrance test submit documents by 15 June 2026."
+        },
+        "sourceUrl": "https://nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar"
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Курсанти: подаване на документи",
+            "en": "Cadets: document submission"
+          },
+          "date": {
+            "bg": "1 декември 2026 – 22 януари 2027 г.",
+            "en": "1 December 2026 – 22 January 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: психологична оценка",
+            "en": "Cadets: psychological assessment"
+          },
+          "date": {
+            "bg": "6 януари – 12 февруари 2027 г.",
+            "en": "6 January – 12 February 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: тест по чужд език",
+            "en": "Cadets: foreign language test"
+          },
+          "date": {
+            "bg": "10 март 2027 г.",
+            "en": "10 March 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: общообразователен тест",
+            "en": "Cadets: general knowledge test"
+          },
+          "date": {
+            "bg": "11 март 2027 г.",
+            "en": "11 March 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: изпит по математика („Инженерни войски“)",
+            "en": "Cadets: mathematics exam (Engineer Troops)"
+          },
+          "date": {
+            "bg": "12 март 2027 г.",
+            "en": "12 March 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: изпит за физическа годност",
+            "en": "Cadets: physical fitness exam"
+          },
+          "date": {
+            "bg": "10 – 12 март 2027 г.",
+            "en": "10 – 12 March 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти: класиране",
+            "en": "Cadets: ranking"
+          },
+          "date": {
+            "bg": "до 16 март 2027 г.",
+            "en": "until 16 March 2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026: общообразователен тест",
+            "en": "Students 2026: general knowledge test"
+          },
+          "date": {
+            "bg": "17 юни 2026 г., 13:00 ч.",
+            "en": "17 June 2026, 13:00"
+          }
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026: край на подаването на документи (с ДЗИ)",
+            "en": "Students 2026: end of document submission (with DZI)"
+          },
+          "date": {
+            "bg": "26 юни 2026 г.",
+            "en": "26 June 2026"
+          }
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026: първо класиране / записване",
+            "en": "Students 2026: first ranking / enrolment"
+          },
+          "date": {
+            "bg": "2 юли / 3, 6 и 7 юли 2026 г.",
+            "en": "2 July / 3, 6 and 7 July 2026"
+          }
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026: второ класиране / записване",
+            "en": "Students 2026: second ranking / enrolment"
+          },
+          "date": {
+            "bg": "8 юли / 9 и 10 юли 2026 г.",
+            "en": "8 July / 9 and 10 July 2026"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Курсанти: заявление до началника на университета, копие на диплома за средно образование (2 бр.), автобиография (2 бр.), удостоверение за липса на психични заболявания, състезателен картон и декларации по образец.",
+          "en": "Cadets: application to the head of the university, copies of the secondary school diploma (2), curriculum vitae (2), certificate of no mental illness, competition card and declarations on the official forms."
+        },
+        {
+          "bg": "Студенти: заявление, състезателен картон, медицинско свидетелство от Областния диспансер за психични заболявания и копие и оригинал на дипломата за средно образование.",
+          "en": "Students: application, competition card, medical certificate from the regional mental health dispensary, and a copy and the original of the secondary school diploma."
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Курсанти: общообразователен тест (математика за „Инженерни войски“), тест по английски или френски език, изпит за физическа годност, психологична оценка и медицинско освидетелстване.",
+          "en": "Cadets: general knowledge test (mathematics for Engineer Troops), English or French language test, physical fitness exam, psychological assessment and medical examination."
+        },
+        {
+          "bg": "Студенти: общообразователен тест със 100 въпроса по математика, история, география, български език, физика и химия (4 часа). Приема се и оценка от втори задължителен ДЗИ.",
+          "en": "Students: general knowledge test of 100 questions in mathematics, history, geography, Bulgarian, physics and chemistry (4 hours). The grade from a second compulsory matriculation exam is also accepted."
+        }
+      ],
+      "scoring": {
+        "bg": "Курсанти: сбор от утроената оценка от конкурсния изпит (или ДЗИ), ДЗИ по български език и литература, ДЗИ по математика, единици от теста по чужд език и от изпита за физическа годност; минимален бал 21,00. Студенти: утроената оценка от конкурсния изпит плюс оценките по математика и ДЗИ по български език от дипломата.",
+        "en": "Cadets: sum of the exam (or DZI) grade tripled, the DZI grade in Bulgarian, the DZI grade in mathematics, units from the foreign language test and from the physical fitness exam; minimum score 21.00. Students: the entrance exam grade tripled plus the mathematics grade and the Bulgarian DZI grade from the diploma."
+      },
+      "fees": [
+        {
+          "bg": "Курсанти: 30 евро за първи изпит и 20 евро за всеки следващ.",
+          "en": "Cadets: 30 euro for the first exam and 20 euro for each further exam."
+        },
+        {
+          "bg": "Студенти: 25,56 евро за изпит и 10,23 евро за обработване на документи.",
+          "en": "Students: 25.56 euro for the exam and 10.23 euro for document processing."
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Студенти: оригинал на диплома за средно образование, снимки и комплект документи за записване по образец.",
+          "en": "Students: original secondary school diploma, photographs and the enrolment document set on the official form."
+        }
+      ],
+      "notes": {
+        "bg": "Курсантите са на пълна държавна издръжка. Броят на местата за ранния прием се обявява със заповед на министъра на отбраната.",
+        "en": "Cadets are fully supported by the state. The number of places for the early intake is announced by order of the Minister of Defence."
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2027-01-22",
+          "note": {
+            "bg": "Ранен прием за курсанти за 2027/2028 г.",
+            "en": "Early cadet admission for 2027/2028."
+          },
+          "sourceUrl": "https://nvu.bg/bg/priem-kursanti/podavane-na-dokumenti-za-kandidatstvane"
+        }
+      ],
+      "campaign": "2026/2027"
+    },
+    "master": {
+      "url": "https://nvu.bg/bg/priem-za-obuchenie-v-oks-magistar",
+      "programsUrl": "https://nvu.bg/bg/priem-za-obuchenie-v-oks-magistar",
+      "deadline": {
+        "date": "2026-09-04",
+        "note": {
+          "bg": "Кампания 2026/2027: срок за кандидатстване от 20 юли до 4 септември 2026 г.",
+          "en": "2026/2027 campaign: applications from 20 July to 4 September 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи",
+            "en": "Document submission"
+          },
+          "date": {
+            "bg": "20 юли – 4 септември 2026 г.",
+            "en": "20 July – 4 September 2026"
+          }
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": {
+            "bg": "до 11 септември 2026 г.",
+            "en": "until 11 September 2026"
+          }
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": {
+            "bg": "14 – 18 септември 2026 г.",
+            "en": "14 – 18 September 2026"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление по образец за съответния факултет.",
+          "en": "Application on the form of the relevant faculty."
+        },
+        {
+          "bg": "Копие на диплома за висше образование, академична справка или уверение със средния успех.",
+          "en": "Copy of the higher-education diploma, or an academic transcript or certificate with the average grade."
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване.",
+          "en": "Proof of payment of the application fee."
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 10 евро.",
+          "en": "Application fee: 10 euro."
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Копие на диплома за средно образование, снимки, документ за платена семестриална такса, копие на лична карта и декларация за лични данни.",
+          "en": "Copy of the secondary school diploma, photographs, proof of payment of the semester fee, copy of the ID card and a personal data declaration."
+        }
+      ],
+      "notes": {
+        "bg": "Данните са за кампания 2026/2027; условията за 2027/2028 още не са публикувани.",
+        "en": "The data are from the 2026/2027 campaign; the 2027/2028 conditions are not yet published."
+      },
+      "campaign": "2026/2027"
+    },
+    "doctor": {
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "programsUrl": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за редовна и задочна докторантура се обявяват ежегодно и еднократно със заповед на министъра на отбраната. Срок за кандидатстване не е публикуван.",
+        "en": "Topics for full-time and part-time doctoral study are announced once a year by order of the Minister of Defence. No application deadline is published."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Стопанска логистика",
+        "en": "Business Logistics"
+      },
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-stopanska-logistika"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-industrialen-menidzhmant"
+    },
+    {
+      "name": {
+        "bg": "Защита на населението и инфраструктурата",
+        "en": "Protection of the Population and Infrastructure"
+      },
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-zashtita-na-naselenieto-i-infrastrukturata"
+    },
+    {
+      "name": {
+        "bg": "Автомобилна техника и транспортна логистика",
+        "en": "Automotive Engineering and Transport Logistics"
+      },
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-avtomobilna-tehnika-i-transportna-logistika"
+    },
+    {
+      "name": {
+        "bg": "Национална и регионална сигурност",
+        "en": "National and Regional Security"
+      },
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-nacionalna-i-regionalna-sigurnost"
+    },
+    {
+      "name": {
+        "bg": "Защита на населението от бедствия, аварии и катастрофи",
+        "en": "Protection of the Population from Disasters, Accidents and Catastrophes"
+      },
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-zashtita-na-naselenieto-ot-bedstviya-avarii-i"
+    },
+    {
+      "name": {
+        "bg": "Административна и информационна сигурност",
+        "en": "Administrative and Information Security"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8/grazhdanska-specialnost-administrativna-i-informacionna-sigurnost",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Телекомуникации",
+        "en": "Telecommunications"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/specialnost/bakalavri/grazhdanska-specialnost-telekomunikacii",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и киберсигурност",
+        "en": "Computer Systems and Cybersecurity"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/specialnost/bakalavri/grazhdanska-specialnost-kompyutarni-sistemi-i-kibersigurnost",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Сигурност на електронното управление",
+        "en": "E-Government Security"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/specialnost/bakalavri/grazhdanska-specialnost-sigurnost-na-elektronnoto-upravlenie",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Мехатроника",
+        "en": "Mechatronics"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/specialnost/bakalavri/grazhdanska-specialnost-mekhatronika",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Взривни вещества и боеприпаси",
+        "en": "Explosives and Ammunition"
+      },
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 4.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или оценка от втори задължителен ДЗИ)",
+          "en": "General knowledge test (or the grade from a second compulsory matriculation exam)"
+        }
+      ],
+      "url": "https://nvu.bg/bg/specialnost/bakalavri/grazhdanska-specialnost-vzrivni-veshtestva-i-boepripasi",
+      "notes": {
+        "bg": "Обучение във Факултет „Артилерия, ПВО и КИС“ в Шумен.",
+        "en": "Studied at the Faculty of Artillery, Air Defence and CIS in Shumen."
+      }
+    },
+    {
+      "name": {
+        "bg": "Артилерийско и зенитно въоръжение, стрелково оръжие, оптика и бойни припаси",
+        "en": "Artillery and Anti-Aircraft Armament, Small Arms, Optics and Combat Ammunition"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/artileriysko-i-zenitno-vorzhenie-strelkovo-orzhie-optika-i-boyni-pripasi"
+    },
+    {
+      "name": {
+        "bg": "Артилерийско инструментално разузнаване",
+        "en": "Artillery Instrument Reconnaissance"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/artileriysko-instrumentalno-razuznavane"
+    },
+    {
+      "name": {
+        "bg": "Военна полиция",
+        "en": "Military Police"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/voenna-policiya"
+    },
+    {
+      "name": {
+        "bg": "Военни комуникационни и информационни системи (Комуникационна техника и технологии)",
+        "en": "Military Communication and Information Systems (Communication Equipment and Technologies)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/voenni-komunikacionna-tehnika-i-technologii"
+    },
+    {
+      "name": {
+        "bg": "Военни комуникационни и информационни системи (Компютърни системи и киберсигурност)",
+        "en": "Military Communication and Information Systems (Computer Systems and Cybersecurity)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/voenni-kompyutarni-sistemi-i-kibersigurnost"
+    },
+    {
+      "name": {
+        "bg": "Войски за ядрена, химическа, биологическа защита и екология",
+        "en": "Nuclear, Chemical and Biological Protection and Ecology Troops"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/voyski-za-yadrena-himicheska-biologicheska-zashtita-i-ekologiya"
+    },
+    {
+      "name": {
+        "bg": "Електронно разузнаване и електронна война",
+        "en": "Electronic Intelligence and Electronic Warfare"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/elektronno-razuznavane-i-elektronna-voyna"
+    },
+    {
+      "name": {
+        "bg": "Инженерни войски",
+        "en": "Engineer Troops"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/inzhenerni-voyski"
+    },
+    {
+      "name": {
+        "bg": "Материални ресурси, придвижване и транспорт",
+        "en": "Material Resources, Movement and Transport"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/materialni-resursi-pridvizhvane-i-transport"
+    },
+    {
+      "name": {
+        "bg": "Мотопехотни и танкови войски",
+        "en": "Motorised Infantry and Tank Troops"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/motopehotni-i-tankovi-voyski"
+    },
+    {
+      "name": {
+        "bg": "Наземно базирани средства за противовъздушна отбрана и противоракетна отбрана",
+        "en": "Ground-Based Air Defence and Missile Defence Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/nazemno-bazirani-sredstva-za-protivovzdushna-otbrana-i-protivoraketna-otbrana"
+    },
+    {
+      "name": {
+        "bg": "Полева артилерия",
+        "en": "Field Artillery"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/poleva-artileriya"
+    },
+    {
+      "name": {
+        "bg": "Противовъздушна отбрана на войските",
+        "en": "Air Defence of the Troops"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/protivovzdushna-otbrana-na-voyskite"
+    },
+    {
+      "name": {
+        "bg": "Радиотехнически войски",
+        "en": "Radar Troops"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/radiotekhnicheski-voyski"
+    },
+    {
+      "name": {
+        "bg": "Разузнаване",
+        "en": "Reconnaissance"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/razuznavane"
+    },
+    {
+      "name": {
+        "bg": "Танкова и автомобилна техника",
+        "en": "Tank and Automotive Equipment"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5.0,
+      "exams": [
+        {
+          "bg": "Общообразователен тест (за „Инженерни войски“ – изпит по математика)",
+          "en": "General knowledge test (mathematics exam for Engineer Troops)"
+        },
+        {
+          "bg": "Тест по английски или френски език",
+          "en": "English or French language test"
+        },
+        {
+          "bg": "Изпит за физическа годност",
+          "en": "Physical fitness exam"
+        },
+        {
+          "bg": "Психологична оценка и медицинско освидетелстване",
+          "en": "Psychological assessment and medical examination"
+        }
+      ],
+      "notes": {
+        "bg": "Военна специализация за курсанти; завършилите получават и гражданска специалност.",
+        "en": "Military specialisation for cadets; graduates also receive a civilian specialisation."
+      },
+      "url": "https://nvu.bg/bg/voenna-specialnost/tankova-i-avtomobilna-tehnika"
+    },
+    {
+      "name": {
+        "bg": "Аутсорсинг и киберсигурност",
+        "en": "Outsourcing and Cybersecurity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/autsorsing-i-kibersigurnost",
+      "years": 1.0,
+      "notes": {
+        "bg": "Съвместна програма с Югозападен университет „Неофит Рилски“.",
+        "en": "Joint programme with South-West University “Neofit Rilski”."
+      }
+    },
+    {
+      "name": {
+        "bg": "Технологично предприемачество",
+        "en": "Technological Entrepreneurship"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/tehnologichno-predpriemachestvo",
+      "years": 1.0,
+      "notes": {
+        "bg": "Съвместна програма с Югозападен университет „Неофит Рилски“.",
+        "en": "Joint programme with South-West University “Neofit Rilski”."
+      }
+    },
+    {
+      "name": {
+        "bg": "Защита на населението и инфраструктурата",
+        "en": "Protection of the Population and Infrastructure"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/zaschita-na-naselenieto-i-infrastrukturata",
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      }
+    },
+    {
+      "name": {
+        "bg": "Защита на населението при бедствия, аварии и катастрофи",
+        "en": "Protection of the Population in Disasters, Accidents and Catastrophes"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/zaschita-na-naselenieto-pri-bedstviya-avarii-i-katastrofi",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Защита от опасни вещества и лъчения",
+        "en": "Protection from Hazardous Substances and Radiation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/zaschita-ot-opasni-veschestva-i-lcheniya",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Национална и регионална сигурност - Защита на класифицираната информация",
+        "en": "National and Regional Security: Protection of Classified Information"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/nacionalna-i-regionalna-sigurnost-zashtita-na-klasificiranata-informaciya-1",
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      },
+      "years": 1.5
+    },
+    {
+      "name": {
+        "bg": "Национална и регионална сигурност - Управление на кризи",
+        "en": "National and Regional Security: Crisis Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/nacionalna-i-regionalna-sigurnost-upravlenie-na-krizi",
+      "faculty": {
+        "bg": "Факултет „Сигурност и отбрана“",
+        "en": "Faculty of Security and Defence"
+      },
+      "years": 1.5
+    },
+    {
+      "name": {
+        "bg": "Автомобилна техника и транспортна логистика",
+        "en": "Automotive Engineering and Transport Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/avtomobilna-tehnika-i-transportna-logistika",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/industrialen-menidzhmant",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Социална сигурност",
+        "en": "Social Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/socialna-sigurnost",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Стопанска логистика",
+        "en": "Business Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/stopanska-logistika",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление",
+        "en": "Business Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/stopansko-upravlenie",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Управление на обществените поръчки",
+        "en": "Public Procurement Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/upravlenie-na-obshtestvenite-porachki",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      }
+    },
+    {
+      "name": {
+        "bg": "Социална логистика",
+        "en": "Social Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/socialna-logistika",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Корпоративна сигурност",
+        "en": "Corporate Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/korporativna-sigurnost",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Комуникационни технологии в сигурността",
+        "en": "Communication Technologies in Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/komunikacionni-tehnologii-v-sigurnostta",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“",
+        "en": "Faculty of Logistics and Technologies"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Административна и информационна сигурност",
+        "en": "Administrative and Information Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/administrativna-i-informacionna-sigurnost",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Изкуствен интелект",
+        "en": "Artificial Intelligence"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/izkustven-intelekt",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност",
+        "en": "Cybersecurity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/kibersigurnost",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/kompyutarni-sistemi-i-tehnologii",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Компютърно моделиране в индустрията",
+        "en": "Computer Modelling in Industry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/kompyutrno-modelirane-v-industriyata",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Човешки ресурси и връзки с обществеността в сигурността и отбраната",
+        "en": "Human Resources and Public Relations in Security and Defence"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/choveshki-resursi-i-vrazki-s-obshtestvenostta-v-sigurnostta-i-otbranata",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Мехатронно инженерство",
+        "en": "Mechatronic Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/mekhatronno-inzhenerstvo",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Телекомуникации",
+        "en": "Telecommunications"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/telekomunikacii",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Обработка, анализ и интерпретация на аерокосмически изображения",
+        "en": "Processing, Analysis and Interpretation of Aerospace Images"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/obrabotka-analiz-i-interpretaciya-na-aerokosmicheski-izobrazheniya",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "years": 1.0
+    },
+    {
+      "name": {
+        "bg": "Сигурност на електронното управление",
+        "en": "E-Government Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/sigurnost-na-elektronnoto-upravlenie",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Компютърно проектиране на изделия със специално предназначение",
+        "en": "Computer Design of Special-Purpose Products"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/specialnost/magistri/kompyutrno-proektirane-na-izdeliya-ss-specialno-prednaznachenie",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Геодезия",
+        "en": "Geodesy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8/geodeziya",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      }
+    },
+    {
+      "name": {
+        "bg": "Организация и управление извън сферата на материалното производство (сигурност и отбрана)",
+        "en": "Organisation and Management outside the Sphere of Material Production (Security and Defence)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Радиолокация и радионавигация",
+        "en": "Radar and Radio Navigation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Комуникационни мрежи и системи",
+        "en": "Communication Networks and Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност",
+        "en": "Cybersecurity"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Автоматизирани системи за обработка на информация и управление",
+        "en": "Automated Information Processing and Control Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Картография и географски информационни системи",
+        "en": "Cartography and Geographic Information Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Обща висша и приложна геодезия",
+        "en": "General Higher and Applied Geodesy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Земеустройство (включително Кадастър и оценка на недвижими имоти)",
+        "en": "Land Management (including Cadastre and Real Estate Valuation)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фотограметрия и дистанционни методи",
+        "en": "Photogrammetry and Remote Sensing Methods"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Защита от опасни вещества и лъчения",
+        "en": "Protection from Hazardous Substances and Radiation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Строителни, пътни и специални машини",
+        "en": "Construction, Road and Special Machinery"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Колесни, верижни машини и логистика",
+        "en": "Wheeled and Tracked Vehicles and Logistics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на взривните работи",
+        "en": "Blasting Equipment and Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Техника и технологии за защита на населението и критичната инфраструктура",
+        "en": "Equipment and Technologies for Protecting the Population and Critical Infrastructure"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Динамика, балистика и управление на полета на летателни апарати",
+        "en": "Dynamics, Ballistics and Flight Control of Aircraft"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на въоръжените сили",
+        "en": "Organisation and Management of the Armed Forces"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Организация и управление извън сферата на материалното производство (национална сигурност)",
+        "en": "Organisation and Management outside the Sphere of Material Production (National Security)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Управление на системи за сигурност",
+        "en": "Security Systems Management"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    },
+    {
+      "name": {
+        "bg": "Военнополитически аспекти на сигурността",
+        "en": "Military-Political Aspects of Security"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+      "notes": {
+        "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
+        "en": "Admission topics are announced each year by order of the Minister of Defence."
+      }
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://nvu.bg/bg/priem",
+    "https://nvu.bg/bg/priem-kursanti/podavane-na-dokumenti-za-kandidatstvane",
+    "https://nvu.bg/bg/priem-kursanti/konkursni-izpiti-po-voenni-specializacii",
+    "https://nvu.bg/bg/priem-kursanti/baloobrazuvane-i-klasirane",
+    "https://nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar",
+    "https://nvu.bg/bg/priem-za-obuchenie-v-oks-magistar",
+    "https://nvu.bg/bg/obuchenie-po-ons-doktor",
+    "https://nvu.bg/bg/kontakti",
+    "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar"
+  ]
+}

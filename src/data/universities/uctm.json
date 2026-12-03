@@ -1,0 +1,2479 @@
+{
+  "name": "Химикотехнологичен и металургичен университет",
+  "nameEn": "University of Chemical Technology and Metallurgy",
+  "shortName": "ХТМУ",
+  "shortNameEn": "UCTM",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Климент Охридски“ 8, София 1797",
+    "en": "8 Kliment Ohridski Blvd., Sofia 1797"
+  },
+  "website": "https://uctm.edu",
+  "admissionsUrl": "https://uctm.edu/bg/case-study/bakalavur",
+  "applyOnlineUrl": "https://applicants.uctm.edu/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Кандидатстудентска кампания (сграда А, ет. 2, стая 201)",
+        "en": "Admissions office (Building A, 2nd floor, room 201)"
+      },
+      "room": {
+        "bg": "сграда А, ет. 2, стая 201",
+        "en": "Building A, 2nd floor, room 201"
+      },
+      "phones": [
+        "02 816 3181",
+        "02 816 3135",
+        "02 816 3264",
+        "0877 070 108"
+      ],
+      "email": "ksd@uctm.edu",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:00",
+        "to": "15:30",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Централа на университета",
+        "en": "University switchboard"
+      },
+      "phones": [
+        "02 816 3110"
+      ],
+      "email": "info@uctm.edu"
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://uctm.edu/bg/case-study/bakalavur",
+      "programsUrl": "https://uctm.edu/bg/case-study/bakalavur",
+      "deadline": {
+        "date": "2026-07-01",
+        "note": {
+          "bg": "Подаване на документи за редовната сесия от 01.06 до 01.07.2026 г. (онлайн). Предварителна сесия до 23.04.2026 г.; допълнителна сесия до 10.09.2026 г.",
+          "en": "Applications for the regular session from 1 June to 1 July 2026 (online). Preliminary session until 23 April 2026; additional session until 10 September 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи (предварителна сесия)",
+            "en": "Applications (preliminary session)"
+          },
+          "date": {"bg": "01.04 – 23.04.2026 г.", "en": "01.04 – 23.04.2026"}
+        },
+        {
+          "label": {
+            "bg": "Предварителен изпит / резултати",
+            "en": "Preliminary exam / results"
+          },
+          "date": {"bg": "25.04 / 27.04.2026 г.", "en": "25.04 / 27.04.2026"}
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (редовна сесия)",
+            "en": "Applications (regular session)"
+          },
+          "date": {"bg": "01.06 – 01.07.2026 г.", "en": "01.06 – 01.07.2026"}
+        },
+        {
+          "label": {
+            "bg": "Редовен изпит / резултати",
+            "en": "Regular exam / results"
+          },
+          "date": {"bg": "03.07 / 06.07.2026 г.", "en": "03.07 / 06.07.2026"}
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": {"bg": "до 07.07.2026 г.", "en": "until 07.07.2026"}
+        },
+        {
+          "label": {
+            "bg": "Записване след първо класиране",
+            "en": "Enrolment after the first ranking"
+          },
+          "date": {"bg": "08.07 – 24.07.2026 г.", "en": "08.07 – 24.07.2026"}
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (допълнителна сесия)",
+            "en": "Applications (additional session)"
+          },
+          "date": {"bg": "01.08 – 10.09.2026 г.", "en": "01.08 – 10.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Допълнителен изпит / резултати",
+            "en": "Additional exam / results"
+          },
+          "date": {"bg": "11.09 / 14.09.2026 г.", "en": "11.09 / 14.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Документи и записване за свободни места",
+            "en": "Applications and enrolment for vacant places"
+          },
+          "date": {"bg": "14.09 – 25.09.2026 г.", "en": "14.09 – 25.09.2026"}
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Сканирана диплома за средно образование и удостоверение за първи гимназиален етап",
+          "en": "Scanned secondary school diploma and certificate of the first upper secondary stage"
+        },
+        {
+          "bg": "Сканиран документ за платена кандидатстудентска такса",
+          "en": "Scanned proof of payment of the application fee"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ, започва в 10:00 ч. в сграда А, зала 201",
+          "en": "Chemistry or mathematics exam at UCTM, starting at 10:00 in Building A, room 201"
+        },
+        {
+          "bg": "Приемат се и ДЗИ по математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ и профилиращи предмети",
+          "en": "Matura results in mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, Bulgarian and profile subjects are also accepted"
+        },
+        {
+          "bg": "За специалностите на чужд език е нужен минимум 278 часа по езика в дипломата или тест за ниво",
+          "en": "Programmes taught in a foreign language require at least 278 hours of the language in the diploma or a level test"
+        }
+      ],
+      "scoring": {
+        "bg": "Бал = удвоената конкурсна оценка + оценката по химия и опазване на околната среда + оценката по математика от дипломата + оценката по физика и астрономия или биология и здравно образование от удостоверението за първи гимназиален етап. Максимум 30,00 точки.",
+        "en": "Score = double the competition grade + grade in chemistry and environmental protection + diploma grade in mathematics + grade in physics and astronomy or biology and health education from the first-stage certificate. Maximum 30.00 points."
+      },
+      "fees": [
+        {
+          "bg": "Таксата за кандидатстване е определена със заповед на университета; сумата не е посочена на страницата за прием",
+          "en": "The application fee is set by a university order; the amount is not stated on the admissions page"
+        },
+        {
+          "bg": "Освободени от такса: кръгли сираци до 26 г., лица с 70%+ намалена работоспособност, военноинвалиди, отгледани в домове за деца, майки с три и повече деца",
+          "en": "Exempt from the fee: orphans under 26, people with a work capacity reduction of 70% or more, disabled war veterans, children raised in care homes, mothers of three or more children"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Документи за записване по образец (на място)",
+          "en": "Enrolment forms in the approved format (on site)"
+        },
+        {
+          "bg": "Диплома за средно образование – оригинал",
+          "en": "Secondary school diploma, original"
+        },
+        {
+          "bg": "Удостоверение за завършен първи гимназиален етап",
+          "en": "Certificate of completed first upper secondary stage"
+        },
+        {
+          "bg": "Две снимки 3,5 × 4,5 см",
+          "en": "Two photographs, 3.5 x 4.5 cm"
+        },
+        {
+          "bg": "Медицинско удостоверение от личен лекар",
+          "en": "Medical certificate from a GP"
+        },
+        {
+          "bg": "Декларация за здравно осигуряване (на място)",
+          "en": "Health insurance declaration (on site)"
+        },
+        {
+          "bg": "Документ за завършено друго висше образование, ако има такова",
+          "en": "Proof of any other completed higher education"
+        },
+        {
+          "bg": "Документ за платена семестриална такса",
+          "en": "Proof of payment of the semester fee"
+        }
+      ],
+      "notes": {
+        "bg": "Кандидатстването за бакалавър и магистър след средно образование е през онлайн платформата applicants.uctm.edu. Част от специалностите са освободени от семестриална такса.",
+        "en": "Applications for bachelor and master-after-secondary programmes go through the online platform applicants.uctm.edu. Several programmes are exempt from the semester fee."
+      }
+    },
+    "master": {
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "programsUrl": "https://uctm.edu/bg/case-study/magister",
+      "deadline": {
+        "date": "2026-09-11",
+        "note": {
+          "bg": "Подаване на документи от 03.08 до 11.09.2026 г., на място (сграда А, стая 201) или онлайн през magapp.uctm.edu",
+          "en": "Applications from 3 August to 11 September 2026, on site (Building A, room 201) or online at magapp.uctm.edu"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи",
+            "en": "Applications"
+          },
+          "date": {"bg": "03.08 – 11.09.2026 г.", "en": "03.08 – 11.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": {"bg": "14.09.2026 г.", "en": "14.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": {"bg": "15.09 – 18.09.2026 г.", "en": "15.09 – 18.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Запълване на свободни места",
+            "en": "Vacant places"
+          },
+          "date": {"bg": "от 21.09.2026 г.", "en": "from 21.09.2026"}
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Диплома за бакалавърска степен – оригинал и копие, или академична справка / студентско уверение, ако дипломата още не е издадена",
+          "en": "Bachelor diploma, original and copy, or an academic transcript / student certificate if the diploma has not yet been issued"
+        },
+        {
+          "bg": "Документ за платена кандидатстудентска такса",
+          "en": "Proof of payment of the application fee"
+        }
+      ],
+      "scoring": {
+        "bg": "Бал = среден успех от следването + оценка от държавния изпит или дипломната защита. Средният успех се умножава с 1,5 за завършилите ХТМУ, с 1,2 за завършилите друго ВУ в направления 4 и 5 (и 3.8 само за Индустриален мениджмънт) и с 1,0 за останалите.",
+        "en": "Score = average grade of the course + state exam or thesis defence grade. The course average is multiplied by 1.5 for UCTM graduates, 1.2 for graduates of other universities in fields 4 and 5 (and 3.8 for Industrial Management only) and 1.0 for all others."
+      },
+      "fees": [
+        {
+          "bg": "Таксата за кандидатстване за магистър предстои да бъде актуализирана",
+          "en": "The master's application fee is due to be updated"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Комплект документи за записване по образец",
+          "en": "Enrolment forms in the approved format"
+        },
+        {
+          "bg": "Оригинал и копие от дипломата за висше образование или уверение",
+          "en": "Higher education diploma, original and copy, or certificate"
+        },
+        {
+          "bg": "Копие от дипломата за средно образование",
+          "en": "Copy of the secondary school diploma"
+        },
+        {
+          "bg": "Две снимки 3,5 × 4,5 см",
+          "en": "Two photographs, 3.5 x 4.5 cm"
+        }
+      ],
+      "notes": {
+        "bg": "Всички магистърски специалности в задочна форма са платени. За платено обучение се изисква успех от дипломата поне Добър.",
+        "en": "All part-time master programmes are fee-paying. Fee-paying study requires a diploma grade of at least Good."
+      }
+    },
+    "doctor": {
+      "url": "https://uctm.edu/bg/case-study/doctor",
+      "programsUrl": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf",
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Конкурсни изпити по специалността и чужд език",
+            "en": "Competition exams in the specialty and a foreign language"
+          },
+          "date": {"bg": "месец февруари", "en": "February"}
+        },
+        {
+          "label": {
+            "bg": "Зачисляване от факултетния / департаментния съвет",
+            "en": "Enrolment by the faculty / department council"
+          },
+          "date": {"bg": "от 1 март", "en": "from 1 March"}
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до ректора по образец",
+          "en": "Application to the rector in the approved format"
+        },
+        {
+          "bg": "Автобиография",
+          "en": "Curriculum vitae"
+        },
+        {
+          "bg": "Диплома за ОКС „магистър“ с приложение",
+          "en": "Master's diploma with supplement"
+        },
+        {
+          "bg": "Диплома за ОКС „бакалавър“ с приложение",
+          "en": "Bachelor's diploma with supplement"
+        },
+        {
+          "bg": "Две препоръки от хабилитирани лица",
+          "en": "Two recommendations from habilitated academics"
+        },
+        {
+          "bg": "Списък на научните публикации и постижения, ако има такива",
+          "en": "List of scientific publications and achievements, if any"
+        },
+        {
+          "bg": "Медицинско свидетелство",
+          "en": "Medical certificate"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване",
+          "en": "Proof of payment of the application fee"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по специалността и по един западен език (английски, френски или немски по избор)",
+          "en": "Competition exam in the specialty and in one Western language (English, French or German, by choice)"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Годишните такси за обучение се определят всяка година с постановление на Министерския съвет",
+          "en": "Annual tuition fees are set every year by a Council of Ministers decree"
+        }
+      ],
+      "notes": {
+        "bg": "Срокът за подаване на документи не е по-кратък от два месеца след обявяване на конкурса в Държавен вестник. Не е открита обява за прием за 2026/2027 г., затова крайна дата не е посочена. Редовната докторантура е 3 години, задочната – 4 години. Списъкът на програмите е от документа със специализиращите дисциплини за докторанти.",
+        "en": "Applications must stay open for at least two months after the competition is announced in the State Gazette. No announcement for 2026/2027 was found, so no deadline is given. Full-time doctoral study lasts 3 years and part-time study 4 years. The programme list comes from the document on specialised disciplines for doctoral students."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Автоматика и информационни технологии",
+        "en": "Automation and Information Technologies"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или профилиращ предмет Информатика или Информационни технологии",
+          "en": "or the profile subject Informatics or Information Technologies"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/automation-and-information-technology"
+    },
+    {
+      "name": {
+        "bg": "Биоматериали за приложения в медицината",
+        "en": "Biomaterials for Medical Applications"
+      },
+      "faculty": {
+        "bg": "Факултет по металургия и материалознание",
+        "en": "Faculty of Metallurgy and Materials Science"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/biomaterials-for-medical-applications"
+    },
+    {
+      "name": {
+        "bg": "Биопродуктово инженерство, хартия и опаковки",
+        "en": "Bioproduct Engineering, Paper and Packaging"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/bio-product-engineering-paper-and-packaging"
+    },
+    {
+      "name": {
+        "bg": "Биотехнологии",
+        "en": "Biotechnology"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/biotechnology",
+      "notes": {
+        "bg": "Предлага се и на английски език (ДЗИ по английски език; изисква се документ за ниво на владеене)",
+        "en": "Also taught in English (English matura accepted; proof of language level required)"
+      }
+    },
+    {
+      "name": {
+        "bg": "Биомедицинско инженерство",
+        "en": "Biomedical Engineering"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/biomedical-engineering",
+      "notes": {
+        "bg": "Предлага се и на английски език (ДЗИ по английски език; изисква се документ за ниво на владеене)",
+        "en": "Also taught in English (English matura accepted; proof of language level required)"
+      }
+    },
+    {
+      "name": {
+        "bg": "Горива и биоенергийни технологии",
+        "en": "Fuels and Bioenergy Technologies"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/fuels-and-bioenergy-technologies"
+    },
+    {
+      "name": {
+        "bg": "Дигитални и конвенционални печатни технологии и дизайн",
+        "en": "Digital and Conventional Printing Technologies and Design"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/digital-and-conventional-printing-technologies-and-design"
+    },
+    {
+      "name": {
+        "bg": "Енергийна и екологична ефективност",
+        "en": "Energy and Environmental Efficiency"
+      },
+      "faculty": {
+        "bg": "Факултет по металургия и материалознание",
+        "en": "Faculty of Metallurgy and Materials Science"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по география и икономика",
+          "en": "or a matura in geography and economics"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/energy-and-environmental-performance-in-metallurgy"
+    },
+    {
+      "name": {
+        "bg": "Зелени технологии",
+        "en": "Green Technologies"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=500",
+      "notes": {
+        "bg": "Съвместна програма с Университет „Проф. д-р Асен Златаров“ – Бургас",
+        "en": "Joint programme with Prof. Dr. Assen Zlatarov University, Burgas"
+      }
+    },
+    {
+      "name": {
+        "bg": "Индустриална безопасност",
+        "en": "Industrial Safety"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/industrial-safety"
+    },
+    {
+      "name": {
+        "bg": "Индустриална фармация",
+        "en": "Industrial Pharmacy"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=783"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по география и икономика",
+          "en": "or a matura in geography and economics"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/industrial-management"
+    },
+    {
+      "name": {
+        "bg": "Интелигентни системи и изкуствен интелект",
+        "en": "Intelligent Systems and Artificial Intelligence"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или профилиращ предмет Информатика",
+          "en": "or the profile subject Informatics"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur",
+      "notes": {
+        "bg": "Съвместна програма с ТУ – София по проект ИННОТЕХ ПРО",
+        "en": "Joint programme with the Technical University of Sofia under the INNOTECH PRO project"
+      }
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология и опазване на околната среда",
+        "en": "Engineering Ecology and Environmental Protection"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по география и икономика",
+          "en": "or a matura in geography and economics"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/engineering-ecology-and-environmental-protection"
+    },
+    {
+      "name": {
+        "bg": "Инженерна електрохимия и корозия",
+        "en": "Engineering Electrochemistry and Corrosion"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=477"
+    },
+    {
+      "name": {
+        "bg": "Инженерна информатика",
+        "en": "Engineering Informatics"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или профилиращ предмет Информатика или Информационни технологии",
+          "en": "or the profile subject Informatics or Information Technologies"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/engineering-informatics"
+    },
+    {
+      "name": {
+        "bg": "Инженерни материали и материалознание",
+        "en": "Engineering Materials and Materials Science"
+      },
+      "faculty": {
+        "bg": "Факултет по металургия и материалознание",
+        "en": "Faculty of Metallurgy and Materials Science"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/engineering-materials-and-materials-science"
+    },
+    {
+      "name": {
+        "bg": "Металургия",
+        "en": "Metallurgy"
+      },
+      "faculty": {
+        "bg": "Факултет по металургия и материалознание",
+        "en": "Faculty of Metallurgy and Materials Science"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по география и икономика",
+          "en": "or a matura in geography and economics"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/metallurgy"
+    },
+    {
+      "name": {
+        "bg": "Неорганични технологии",
+        "en": "Inorganic Technologies"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=478"
+    },
+    {
+      "name": {
+        "bg": "Парфюмерия и козметика",
+        "en": "Perfumery and Cosmetics"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/toiletry-and-perfumery"
+    },
+    {
+      "name": {
+        "bg": "Полимерно инженерство",
+        "en": "Polymer Engineering"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/polymer-engineering"
+    },
+    {
+      "name": {
+        "bg": "Технологичен дизайн на текстила и кожите",
+        "en": "Technological Design of Textiles and Leather"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=446"
+    },
+    {
+      "name": {
+        "bg": "Технология на стъклото, керамиката и свързващите вещества",
+        "en": "Technology of Glass, Ceramics and Binders"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/technology-of-glassceramics-and-binders"
+    },
+    {
+      "name": {
+        "bg": "Фин органичен синтез",
+        "en": "Fine Organic Synthesis"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/fine-organic-synthesis"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство",
+        "en": "Chemical Engineering"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/chemical-engineering-bg"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство (на немски език)",
+        "en": "Chemical Engineering (in German)"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "bachelor",
+      "language": "de",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по немски език; изисква се и документ за ниво на владеене на езика",
+          "en": "or a matura in German; proof of language level is also required"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/chemical-engineering-de"
+    },
+    {
+      "name": {
+        "bg": "Чиста енергия и устойчиво развитие",
+        "en": "Clean Energy and Sustainable Development"
+      },
+      "faculty": {
+        "bg": "Факултет по химични технологии",
+        "en": "Faculty of Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/clean-energy-and-sustainable-development"
+    },
+    {
+      "name": {
+        "bg": "Химично и биохимично инженерство (на френски език)",
+        "en": "Chemical and Biochemical Engineering (in French)"
+      },
+      "faculty": {
+        "bg": "Факултет по химично и системно инженерство",
+        "en": "Faculty of Chemical and Systems Engineering"
+      },
+      "degree": "master-after-secondary",
+      "language": "fr",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5,
+      "exams": [
+        {
+          "bg": "Изпит по химия или математика в ХТМУ или ДЗИ (математика, химия и опазване на околната среда, физика и астрономия, биология и здравно образование, БЕЛ)",
+          "en": "Chemistry or mathematics exam at UCTM, or a matura (mathematics, chemistry and environmental protection, physics and astronomy, biology and health education, or Bulgarian language and literature)"
+        },
+        {
+          "bg": "или ДЗИ по френски език; изисква се и документ за ниво на владеене на езика",
+          "en": "or a matura in French; proof of language level is also required"
+        }
+      ],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/chemical-and-biochemical-engineering",
+      "notes": {
+        "bg": "Петгодишен курс; диплома с международна акредитация от Комисията за инженерните звания на Франция (CTI)",
+        "en": "Five-year course; the diploma is accredited by the French Commission des Titres d'Ingénieur (CTI)"
+      }
+    },
+    {
+      "name": {
+        "bg": "Автоматика и информационни технологии",
+        "en": "Automation and Information Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/automation-and-information-technology"
+    },
+    {
+      "name": {
+        "bg": "Биоенергийни технологии и биопродукти",
+        "en": "Bioenergy Technologies and Bioproducts"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=313"
+    },
+    {
+      "name": {
+        "bg": "Биомедицинско инженерство",
+        "en": "Biomedical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/biomedical-engineering",
+      "years": 1
+    },
+    {
+      "name": {
+        "bg": "Биохимично инженерство (на английски език)",
+        "en": "Biochemical Engineering (in English)"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=846"
+    },
+    {
+      "name": {
+        "bg": "Биотехнологии",
+        "en": "Biotechnology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/biotechnology"
+    },
+    {
+      "name": {
+        "bg": "Водородни технологии",
+        "en": "Hydrogen Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/hydrogen-technology"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/ecology-and-environmental-protection"
+    },
+    {
+      "name": {
+        "bg": "Електрохимия и защита от корозия",
+        "en": "Electrochemistry and Corrosion Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/electrochemistry-and-corrosion-protection",
+      "years": 1.5
+    },
+    {
+      "name": {
+        "bg": "Енергийна и екологична ефективност в металургията",
+        "en": "Energy and Environmental Efficiency in Metallurgy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/energy-and-environmental-performance-in-metallurgy"
+    },
+    {
+      "name": {
+        "bg": "Индустриална безопасност",
+        "en": "Industrial Safety"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/industrial-safety-management"
+    },
+    {
+      "name": {
+        "bg": "Индустриална логистика",
+        "en": "Industrial Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Кръгова икономика",
+        "en": "Circular Economy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "notes": {
+        "bg": "съвместна програма с БСУ и МВБУ",
+        "en": "shared with two partner institutions (БСУ and МВБУ)"
+      }
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/industrial-management"
+    },
+    {
+      "name": {
+        "bg": "Индустриални решения за зелената сделка",
+        "en": "Industrial Solutions for the Green Deal"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Индустриални дисперсни системи",
+        "en": "Industrial Dispersed Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=897"
+    },
+    {
+      "name": {
+        "bg": "Иновативни технологии за възобновяема енергия",
+        "en": "Innovative Technologies for Renewable Energy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Инженерно материалознание (на английски език)",
+        "en": "Engineering Materials Science (in English)"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии",
+        "en": "Information Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/information-technology"
+    },
+    {
+      "name": {
+        "bg": "Консервация и реставрация на хартия и книги",
+        "en": "Conservation and Restoration of Paper and Books"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/preservation-and-restoration-of-paper-and-books"
+    },
+    {
+      "name": {
+        "bg": "CAD/CAE и 3D технологии",
+        "en": "CAD/CAE and 3D Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/cad-cae-in-chemical-technology"
+    },
+    {
+      "name": {
+        "bg": "Медицински текстил",
+        "en": "Medical Textiles"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=275"
+    },
+    {
+      "name": {
+        "bg": "Материали и технологии за опто- и микроелектрониката",
+        "en": "Materials and Technologies for Opto- and Microelectronics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/opto-and-microelectronics-materials-and-technologies"
+    },
+    {
+      "name": {
+        "bg": "Метални материали",
+        "en": "Metal Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Металознание и термично обработване на металите",
+        "en": "Physical Metallurgy and Heat Treatment of Metals"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Металолеене",
+        "en": "Metal Casting"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/casting-of-metal"
+    },
+    {
+      "name": {
+        "bg": "Металургия на цветните и благородните метали",
+        "en": "Metallurgy of Non-Ferrous and Precious Metals"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/metallurgy-of-non-ferrous-metals-and-alloys"
+    },
+    {
+      "name": {
+        "bg": "Металургия на черните метали",
+        "en": "Metallurgy of Ferrous Metals"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/metallurgy-of-ferrous-metals"
+    },
+    {
+      "name": {
+        "bg": "Метрология, акредитация и сертифициране",
+        "en": "Metrology, Accreditation and Certification"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/metrology"
+    },
+    {
+      "name": {
+        "bg": "Нанотехнологии и наноматериали",
+        "en": "Nanotechnology and Nanomaterials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/nanotechnology-and-nanomaterials"
+    },
+    {
+      "name": {
+        "bg": "Неорганични вещества",
+        "en": "Inorganic Substances"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/inorganic-substances",
+      "years": 1.5
+    },
+    {
+      "name": {
+        "bg": "Обработка на металите чрез пластична деформация",
+        "en": "Metal Working by Plastic Deformation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Повърхностно обработване на инженерни материали (Surface Engineering)",
+        "en": "Surface Engineering of Engineering Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "notes": {
+        "bg": "Съвместна програма с ТУ – София по проект ИННОТЕХ ПРО",
+        "en": "Joint programme with the Technical University of Sofia under the INNOTECH PRO project"
+      }
+    },
+    {
+      "name": {
+        "bg": "Полиграфия",
+        "en": "Printing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/printing"
+    },
+    {
+      "name": {
+        "bg": "Полимерно инженерство",
+        "en": "Polymer Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/polymer-engineering"
+    },
+    {
+      "name": {
+        "bg": "Приложна аналитика",
+        "en": "Applied Analytics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/applied-analytics"
+    },
+    {
+      "name": {
+        "bg": "Природни и синтетични горива",
+        "en": "Natural and Synthetic Fuels"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/natural-and-synthetic-fuels"
+    },
+    {
+      "name": {
+        "bg": "Рециклиране на метални материали",
+        "en": "Recycling of Metal Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/recycling-of-metal-materials"
+    },
+    {
+      "name": {
+        "bg": "Сигурност на стратегически инфраструктури и производства",
+        "en": "Security of Strategic Infrastructure and Production"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "notes": {
+        "bg": "съвместна програма с БСУ и МВБУ",
+        "en": "shared with two partner institutions (БСУ and МВБУ)"
+      }
+    },
+    {
+      "name": {
+        "bg": "Силикатни материали",
+        "en": "Silicate Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/silicate-materials"
+    },
+    {
+      "name": {
+        "bg": "Системи за възобновяема енергия",
+        "en": "Renewable Energy Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/renewable-energy-systems",
+      "notes": {
+        "bg": "Предлага се на български и на английски език",
+        "en": "Taught in Bulgarian and in English"
+      }
+    },
+    {
+      "name": {
+        "bg": "Системи и устройства за опазване на околната среда в металургията",
+        "en": "Environmental Protection Systems and Devices in Metallurgy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/environmental-protection-systems-and-devices"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление",
+        "en": "Business Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/business-administration",
+      "notes": {
+        "bg": "Само задочна платена форма",
+        "en": "Part-time, fee-paying only"
+      }
+    },
+    {
+      "name": {
+        "bg": "Строителни материали",
+        "en": "Building Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Стъкло, керамика и свързващи вещества",
+        "en": "Glass, Ceramics and Binders"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/glass,-ceramics-and-binders"
+    },
+    {
+      "name": {
+        "bg": "Технология на високоенергийните материали",
+        "en": "Technology of High-Energy Materials"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=276"
+    },
+    {
+      "name": {
+        "bg": "Технологии за оползотворяване на възобновяеми енергийни източници",
+        "en": "Technologies for Utilisation of Renewable Energy Sources"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "notes": {
+        "bg": "Съвместна програма с ТУ – София по проект ИННОТЕХ ПРО",
+        "en": "Joint programme with the Technical University of Sofia under the INNOTECH PRO project"
+      }
+    },
+    {
+      "name": {
+        "bg": "Технологично предприемачество",
+        "en": "Technology Entrepreneurship"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister",
+      "notes": {
+        "bg": "Съвместна програма с ТУ – София по проект ИННОТЕХ ПРО",
+        "en": "Joint programme with the Technical University of Sofia under the INNOTECH PRO project"
+      }
+    },
+    {
+      "name": {
+        "bg": "Текстил и кожи и изделия от тях",
+        "en": "Textiles, Leather and Leather Products"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/component/sppagebuilder/?view=page&id=265"
+    },
+    {
+      "name": {
+        "bg": "Управление на качеството",
+        "en": "Quality Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/quality-management"
+    },
+    {
+      "name": {
+        "bg": "Фин органичен синтез",
+        "en": "Fine Organic Synthesis"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/fine-organic-synthesis",
+      "years": 1.5
+    },
+    {
+      "name": {
+        "bg": "Химично и екологично инженерство (на английски език)",
+        "en": "Chemical and Environmental Engineering (in English)"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство",
+        "en": "Chemical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/bakalavur/chemical-engineering-bg"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство (на немски език)",
+        "en": "Chemical Engineering (in German)"
+      },
+      "degree": "master",
+      "language": "de",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/chemical-engineering-in-bulgarian-and-german"
+    },
+    {
+      "name": {
+        "bg": "Химични технологии в ядрената енергетика",
+        "en": "Chemical Technologies in Nuclear Energy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/chemical-technology-in-nuclear-energy"
+    },
+    {
+      "name": {
+        "bg": "Целулоза, хартия и опаковки",
+        "en": "Cellulose, Paper and Packaging"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://uctm.edu/bg/case-study/magister/cellulose,-paper-and-packaging"
+    },
+    {
+      "name": {
+        "bg": "Автоматизация на инженерния труд и системи за автоматизирано проектиране",
+        "en": "Automation of Engineering Work and Computer-Aided Design Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автоматизация на производството",
+        "en": "Production Automation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автоматизирани системи за обработка на информация и управление",
+        "en": "Automated Information Processing and Control Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Аналитична химия",
+        "en": "Analytical Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление",
+        "en": "Economics and Management"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информатика",
+        "en": "Informatics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Материалознание и технология на машиностроителните материали",
+        "en": "Materials Science and Technology of Mechanical Engineering Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Металознание и термична обработка",
+        "en": "Physical Metallurgy and Heat Treatment"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Неорганична химия",
+        "en": "Inorganic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Органична химия",
+        "en": "Organic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна механика",
+        "en": "Applied Mechanics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Промишлена топлотехника",
+        "en": "Industrial Thermal Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Процеси и апарати в химичната и биохимичната технология",
+        "en": "Processes and Apparatus in Chemical and Biochemical Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Системи и устройства за опазване на околната среда",
+        "en": "Environmental Protection Systems and Devices"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Системи с изкуствен интелект",
+        "en": "Artificial Intelligence Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Теория на автоматичното управление",
+        "en": "Automatic Control Theory"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Техника на безопасността на труда и противопожарна техника",
+        "en": "Occupational Safety Engineering and Fire Protection Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технологии, машини и системи за леярното производство",
+        "en": "Technologies, Machines and Systems for Foundry Production"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технологии, машини и системи за обработка чрез пластично деформиране",
+        "en": "Technologies, Machines and Systems for Plastic Deformation Processing"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология за оползотворяване и третиране на отпадъците",
+        "en": "Waste Utilisation and Treatment Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология за пречистване на водите",
+        "en": "Water Purification Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология за пречистване на въздуха",
+        "en": "Air Purification Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология и преработка на пластмаси и стъклопласти",
+        "en": "Technology and Processing of Plastics and Fibreglass"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на електрохимичните производства",
+        "en": "Technology of Electrochemical Production"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на биологично активните вещества",
+        "en": "Technology of Biologically Active Substances"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на каучук и гума",
+        "en": "Rubber and Elastomer Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на кожарските и кожухарските изделия и дъбилните вещества",
+        "en": "Technology of Leather and Fur Products and Tanning Agents"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на композитните материали",
+        "en": "Technology of Composite Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на неорганичните вещества",
+        "en": "Technology of Inorganic Substances"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на обувното производство",
+        "en": "Footwear Production Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на полиграфическото производство",
+        "en": "Printing Production Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на полупроводниковите материали и електронните елементи",
+        "en": "Technology of Semiconductor Materials and Electronic Components"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на природните и синтетичните горива",
+        "en": "Technology of Natural and Synthetic Fuels"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на силикатите, свързващите вещества и труднотопимите неметални материали",
+        "en": "Technology of Silicates, Binders and Refractory Non-Metallic Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на финия органичен и биохимичен синтез",
+        "en": "Technology of Fine Organic and Biochemical Synthesis"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология, механизация и автоматизация на лесохимичните производства",
+        "en": "Technology, Mechanisation and Automation of Wood Chemical Production"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология, механизация и автоматизация на целулозната и хартиената промишленост",
+        "en": "Technology, Mechanisation and Automation of the Pulp and Paper Industry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Химична технология на влакнестите материали",
+        "en": "Chemical Technology of Fibrous Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Химична технология на лакобояджийските материали и адхезивите",
+        "en": "Chemical Technology of Paints, Varnishes and Adhesives"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Химично съпротивление на материалите и защита от корозия",
+        "en": "Chemical Resistance of Materials and Corrosion Protection"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Химия на високомолекулярните съединения",
+        "en": "Chemistry of High-Molecular Compounds"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Физика на кондензираната материя",
+        "en": "Condensed Matter Physics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    },
+    {
+      "name": {
+        "bg": "Физикохимия",
+        "en": "Physical Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [],
+      "url": "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://uctm.edu/bg/case-study/bakalavur",
+    "https://uctm.edu/bg/case-study/magister",
+    "https://uctm.edu/bg/case-study/doctor",
+    "https://mmu2.uctm.edu/uctm/umo/priem/Spravochnik_26-27.pdf",
+    "https://mmu2.uctm.edu/uctm/downloads/NS_AD/docs/2026/08052026/spec_disc.pdf"
+  ]
+}

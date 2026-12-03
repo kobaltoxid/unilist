@@ -1,0 +1,29 @@
+{
+  "name": "Висше военноморско училище „Никола Йонков Вапцаров“",
+  "nameEn": "Nikola Vaptsarov Naval Academy",
+  "shortName": "ВВМУ",
+  "shortNameEn": "NVA",
+  "type": "public",
+  "city": "varna",
+  "branches": [],
+  "address": { "bg": "ул. „Васил Друмев“ 73, Варна", "en": "73 Vasil Drumev St., Varna" },
+  "website": "https://www.nvna.eu/",
+  "admissionsUrl": "https://fees.nvna.eu/",
+  "contacts": [],
+  "admission": { "campaign": "2026/2027", "bachelor": { "url": "https://fees.nvna.eu/admission/regular-admission/adm-bsc/", "programsUrl": "https://fees.nvna.eu/admission/regular-admission/adm-bsc/" }, "master": { "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/", "programsUrl": "https://fees.nvna.eu/admission/regular-admission/adm-msc/", "deadline": { "date": "2026-09-30", "note": { "bg": "Електронната форма за кандидатстване за магистър се подава до 30 септември.", "en": "The electronic master's application form is due by 30 September." } } }, "doctor": { "url": "https://fees.nvna.eu/", "programsUrl": "https://fees.nvna.eu/" } },
+  "programs": [
+    { "name": { "bg": "Корабоводене", "en": "Navigation" }, "degree": "bachelor", "url": "https://fees.nvna.eu/admission/regular-admission/adm-bsc/" },
+    { "name": { "bg": "Корабни машини и механизми", "en": "Ship Machinery and Mechanisms" }, "degree": "bachelor", "url": "https://fees.nvna.eu/admission/regular-admission/adm-bsc/" },
+    { "name": { "bg": "Електрообзавеждане на кораба", "en": "Ship Electrical Equipment" }, "degree": "bachelor", "url": "https://fees.nvna.eu/admission/regular-admission/adm-bsc/" },
+    { "name": { "bg": "Изкуствен интелект", "en": "Artificial Intelligence" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Дигитална трансформация в бизнеса", "en": "Digital Transformation in Business" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Симулаторно инженерство", "en": "Simulator Engineering" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Корабен технически суперинтендант", "en": "Ship Technical Superintendent" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Енергиен преход в корабоплаването", "en": "Energy Transition in Shipping" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Киберсигурност", "en": "Cybersecurity" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" },
+    { "name": { "bg": "Информационни и комуникационни технологии", "en": "Information and Communication Technologies" }, "degree": "master", "url": "https://fees.nvna.eu/admission/regular-admission/adm-msc/" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa", "https://fees.nvna.eu/", "https://fees.nvna.eu/admission/regular-admission/adm-bsc/"]
+}

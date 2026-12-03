@@ -1,0 +1,20 @@
+{
+  "name": "Театрален колеж „Любен Гройс“",
+  "nameEn": "Lyuben Groys Theatre College",
+  "shortName": "ТК „Любен Гройс“",
+  "shortNameEn": "Lyuben Groys TC",
+  "type": "private",
+  "city": "sofia",
+  "branchCities": ["burgas"],
+  "branches": [{"bg": "Филиал Бургас", "en": "Burgas branch"}],
+  "address": { "bg": "София", "en": "Sofia" },
+  "website": "https://www.lgroys-college.com/",
+  "admissionsUrl": "https://www.lgroys-college.com/new/news.html",
+  "programs": [
+    { "name": { "bg": "Актьорско майсторство – драматичен театър", "en": "Acting – Dramatic Theatre" }, "degree": "professional-bachelor", "forms": ["full-time"], "url": "https://www.lgroys-college.com/new/news.html" },
+    { "name": { "bg": "Актьорско майсторство – кино", "en": "Acting – Film" }, "degree": "professional-bachelor", "forms": ["full-time"], "url": "https://www.lgroys-college.com/new/news.html" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://www.lgroys-college.com/new/news.html", "https://neaa.government.bg/homepage/105-akreditirani-institucii/visshi-uchilischa/324-teatralen-kolezh-ljuben-grojs-sofija", "https://www.neaa.government.bg/homepage/129-profesionalni-napravlenija/447-akreditirani-profesionalni-napravlenija-v-tk-ljuben-grojs", "https://www.burgas.bg/bg/novini/stsenata-te-ochakva-teatralen-kolezh-lyuben-groys-otvarya-vrati-za-novi-talanti"]
+}

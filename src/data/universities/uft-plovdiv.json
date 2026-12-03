@@ -1,0 +1,487 @@
+{
+  "name": "Университет по хранителни технологии – Пловдив",
+  "nameEn": "University of Food Technologies – Plovdiv",
+  "shortName": "УХТ",
+  "shortNameEn": "UFT",
+  "type": "public",
+  "city": "plovdiv",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Марица“ 26, 4002 Пловдив",
+    "en": "26 Maritsa Blvd., 4002 Plovdiv"
+  },
+  "website": "https://uft-plovdiv.bg/",
+  "admissionsUrl": "https://uft-plovdiv.bg/bakalavri/",
+  "programs": [
+    {
+      "name": {
+        "bg": "Технология и качество на храни",
+        "en": "Food Technology and Quality"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на месото и рибата",
+        "en": "Meat and Fish Technology"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на млякото и млечните продукти",
+        "en": "Milk and Dairy Technology"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на продуктите от плодове и зеленчуци",
+        "en": "Fruit and Vegetable Products Technology"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология и качество на парфюмерията, козметиката, растителните масла, шоколадовите и тютюневите изделия",
+        "en": "Technology and Quality of Perfumery, Cosmetics, Vegetable Oils, Chocolate and Tobacco Products"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на зърнените, хлебните и сладкарските продукти",
+        "en": "Cereal, Bakery and Confectionery Technology"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология, контрол и качество на напитките",
+        "en": "Beverage Technology, Control and Quality"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Анализ и контрол на храни и хранителни добавки",
+        "en": "Analysis and Control of Foods and Food Supplements"
+      },
+      "degree": "bachelor",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Корпоративен бизнес и предприемачество",
+        "en": "Corporate Business and Entrepreneurship"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Управление на човешкия капитал",
+        "en": "Human Capital Management"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Туризъм",
+        "en": "Tourism"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Машини и апарати за хранително-вкусовата промишленост",
+        "en": "Machinery and Equipment for the Food and Beverage Industry"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Автоматика, информационна и управляваща техника",
+        "en": "Automation, Information and Control Engineering"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Енергийна ефективност и мениджмънт",
+        "en": "Energy Efficiency and Management"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Топлотехника",
+        "en": "Thermal Engineering"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Индустриални и фармацевтични биотехнологии",
+        "en": "Industrial and Pharmaceutical Biotechnology"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на продуктите от месо, риба и яйца",
+        "en": "Technology of Meat, Fish and Egg Products"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология и управление при производството на млечни продукти",
+        "en": "Dairy Processing Technology and Management"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Преработка и хладилна технология на плодовете и зеленчуците",
+        "en": "Processing and Refrigeration Technology of Fruits and Vegetables"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на зърнените, фуражните, хлебните и сладкарските продукти",
+        "en": "Cereal, Feed, Bakery and Confectionery Technology"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на виното и пивото",
+        "en": "Wine and Beer Technology"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на тютюна и тютюневите изделия",
+        "en": "Tobacco and Tobacco Products Technology"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на мазнините, етеричните масла, парфюмерията и козметиката",
+        "en": "Technology of Fats, Essential Oils, Perfumery and Cosmetics"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на захарта, захарните изделия, нишестето и нишестените хидролизати",
+        "en": "Technology of Sugar, Confectionery, Starch and Starch Hydrolysates"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Анализ и контрол на хранителните продукти",
+        "en": "Analysis and Control of Food Products"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология и зелени технологии",
+        "en": "Environmental Engineering and Green Technologies"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Безопасност на храните",
+        "en": "Food Safety"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Функционални храни",
+        "en": "Functional Foods"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Кетъринг",
+        "en": "Catering"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Храни, хранене и диететика",
+        "en": "Foods, Nutrition and Dietetics"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Дигитални технологии в храните и персонализираното хранене",
+        "en": "Digital Technologies in Food and Personalised Nutrition"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Фитохимия и технология на билки и подправки",
+        "en": "Phytochemistry and Technology of Herbs and Spices"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология, контрол и експертизи на акцизни стоки",
+        "en": "Technology, Control and Assessment of Excise Goods"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология и мениджмънт на кафето и чая",
+        "en": "Coffee and Tea Technology and Management"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "master",
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf#page=5",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на захарта и захарните изделия",
+        "en": "Sugar and Confectionery Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на млякото и млечните продукти",
+        "en": "Milk and Dairy Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на месните и рибните продукти",
+        "en": "Meat and Fish Products Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на алкохолните и безалкохолните напитки",
+        "en": "Alcoholic and Non-Alcoholic Beverage Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на тютюна и тютюневите изделия",
+        "en": "Tobacco and Tobacco Products Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на животинските и растителните мазнини, сапуните, етеричните масла и парфюмерийно-козметичните препарати",
+        "en": "Technology of Animal and Vegetable Fats, Soaps, Essential Oils, Perfumery and Cosmetics"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на плодовите и зеленчуковите консерви",
+        "en": "Fruit and Vegetable Canning Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Хладилна технология на хранителните продукти",
+        "en": "Food Refrigeration Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на продуктите за обществено хранене",
+        "en": "Food Service Products Technology"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Технология на преработката и съхранението на зърното, на зърнените продукти и на смесите",
+        "en": "Processing and Storage Technology of Grain, Grain Products and Blends"
+      },
+      "degree": "doctor",
+      "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
+      "forms": []
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://uft-plovdiv.bg/",
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://uft-plovdiv.bg/bakalavri/",
+    "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf",
+    "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+    "https://uft-plovdiv.bg/magistri/",
+    "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf",
+    "https://acad.uft-plovdiv.bg/konkurs",
+    "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/"
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://uft-plovdiv.bg/bakalavri/",
+      "programsUrl": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=6",
+      "deadline": {
+        "date": "2026-06-30",
+        "sourceUrl": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_F.pdf#page=20",
+        "note": {
+          "bg": "Документи за окончателната сесия и класирането.",
+          "en": "Applications for the final session and ranking."
+        }
+      }
+    },
+    "master": {
+      "url": "https://uft-plovdiv.bg/magistri/",
+      "programsUrl": "https://uft-plovdiv.bg/site_files/file/KSK2026/Справочник%20КСК_2026_М.pdf",
+      "deadline": {
+        "date": "2026-10-06",
+        "note": {
+          "bg": "Последен ден за електронно подаване и подаване на място.",
+          "en": "Final day for online and in-person applications."
+        }
+      }
+    },
+    "doctor": {
+      "url": "https://acad.uft-plovdiv.bg/konkurs",
+      "programsUrl": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/"
+    }
+  },
+  "contacts": [
+    {
+      "label": {
+        "bg": "Студентски информационен център",
+        "en": "Student Information Centre"
+      },
+      "phones": [
+        "032 603 892",
+        "032 603 893"
+      ],
+      "email": "student_info@uft-plovdiv.bg"
+    }
+  ]
+}

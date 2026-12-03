@@ -1,0 +1,2293 @@
+{
+  "name": "Технически университет – Варна",
+  "nameEn": "Technical University of Varna",
+  "shortName": "ТУ – Варна",
+  "shortNameEn": "TU – Varna",
+  "type": "public",
+  "city": "varna",
+  "branchCities": ["dobrich"],
+  "branches": [
+    {
+      "bg": "Добрич (колеж ДТК)",
+      "en": "Dobrich (DTK college)"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Студентска“ 1, Варна",
+    "en": "1 Studentska St., Varna"
+  },
+  "website": "https://tu-varna.bg",
+  "admissionsUrl": "https://ksp.tu-varna.bg/",
+  "applyOnlineUrl": "https://kspbakalavri.tu-varna.bg/login.php",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Център за кандидатстудентски прием (понеделник–четвъртък 8:00–16:30, петък 9:30–16:30)",
+        "en": "Admissions Center (Monday to Thursday 8:00–16:30, Friday 9:30–16:30)"
+      },
+      "phones": [
+        "052 383 441",
+        "052 302 440",
+        "0899 904989"
+      ],
+      "email": "ksp@tu-varna.bg",
+      "room": {
+        "bg": "Машинно-технологичен факултет",
+        "en": "Mechanical Technology Faculty building"
+      },
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "from": "08:00",
+        "to": "16:30",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Докторантски център",
+        "en": "Doctoral Center"
+      },
+      "phones": [
+        "052 383 242",
+        "052 383 427",
+        "0899 905 043"
+      ],
+      "room": {
+        "bg": "стая 319, Научно-учебен комплекс",
+        "en": "room 319, Scientific and Educational Complex"
+      }
+    },
+    {
+      "label": {
+        "bg": "Колеж в структурата на ТУ – Варна",
+        "en": "College within the university"
+      },
+      "phones": [
+        "052 383 293"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Колеж ДТК – Добрич",
+        "en": "DTK college – Dobrich"
+      },
+      "phones": [
+        "058 605 378",
+        "058 604 712"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/kandidatstvane",
+      "programsUrl": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti",
+      "deadline": {
+        "date": "2027-06-16",
+        "note": {
+          "bg": "Основен етап: документи до 16:30 ч. на 16 юни 2027 г. Преди това има пет ранни етапа, първият от 12.10 до 26.11.2026 г.",
+          "en": "Main stage: documents until 16:30 on 16 June 2027. Five early stages come first, the first one from 12.10 to 26.11.2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Ранен етап 1: документи / класиране / записване",
+            "en": "Early stage 1: documents / ranking / enrolment"
+          },
+          "date": "12.10–26.11.2026 / 27.11.2026 / 30.11–04.12.2026"
+        },
+        {
+          "label": {
+            "bg": "Ранен етап 2: документи / класиране / записване",
+            "en": "Early stage 2: documents / ranking / enrolment"
+          },
+          "date": "27.11.2026–28.01.2027 / 29.01.2027 / 01–05.02.2027"
+        },
+        {
+          "label": {
+            "bg": "Ранен етап 3: документи / класиране / записване",
+            "en": "Early stage 3: documents / ranking / enrolment"
+          },
+          "date": "29.01–25.02.2027 / 26.02.2027 / 01–05.03.2027"
+        },
+        {
+          "label": {
+            "bg": "Ранен етап 4: документи / класиране / записване",
+            "en": "Early stage 4: documents / ranking / enrolment"
+          },
+          "date": "26.02–25.03.2027 / 26.03.2027 / 29.03–02.04.2027"
+        },
+        {
+          "label": {
+            "bg": "Ранен етап 5: документи / класиране / записване",
+            "en": "Early stage 5: documents / ranking / enrolment"
+          },
+          "date": "26.03–20.05.2027 / 21.05.2027 / 25–28.05.2027"
+        },
+        {
+          "label": {
+            "bg": "Изпит по рисуване (Индустриален дизайн)",
+            "en": "Drawing exam (Industrial Design)"
+          },
+          "date": "14.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Основен етап: документи до 16:30 ч.",
+            "en": "Main stage: documents until 16:30"
+          },
+          "date": "16.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Основен етап: класиране",
+            "en": "Main stage: ranking"
+          },
+          "date": "18.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Основен етап: записване",
+            "en": "Main stage: enrolment"
+          },
+          "date": "21–28.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Попълване на свободните места",
+            "en": "Filling vacant places"
+          },
+          "date": {
+            "bg": "от 21.06.2027",
+            "en": "from 21.06.2027"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Диплома за средно образование или удостоверение за завършен първи гимназиален етап",
+          "en": "Secondary school diploma or a certificate of the completed first stage of upper secondary school"
+        },
+        {
+          "bg": "Академична справка с годишните оценки от 11. клас",
+          "en": "School transcript with the yearly grades from 11th grade"
+        },
+        {
+          "bg": "Документ за самоличност (за справка)",
+          "en": "ID document (for checking)"
+        },
+        {
+          "bg": "Декларация, че кандидатът е информиран за заболяванията, противопоказни за желаните специалности",
+          "en": "Declaration that the applicant knows the medical conditions that rule out the chosen programs"
+        },
+        {
+          "bg": "Документ за платена такса",
+          "en": "Proof of payment of the fee"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Електронен кандидатстудентски изпит в университета (математика, физика, общотехническа подготовка, български език, биология за Агрономство) или резултати от ДЗИ",
+          "en": "Electronic entrance exam at the university (mathematics, physics, general technical knowledge, Bulgarian, biology for Agronomy) or matriculation exam results"
+        },
+        {
+          "bg": "Рисуване (4 часа) само за Индустриален дизайн",
+          "en": "Drawing (4 hours) for Industrial Design only"
+        },
+        {
+          "bg": "Приемат се ДЗИ, положени през 2008–2027 г.",
+          "en": "Matriculation exams from 2008 to 2027 are accepted"
+        }
+      ],
+      "scoring": {
+        "bg": "Бал = най-високата конкурсна оценка (тест по математика, физика или общотехническа подготовка и ДЗИ по математика-ООП или физика ×3; ДЗИ по математика-профил ×3,5; тест или ДЗИ по български език ×2) + оценката по математика от дипломата + среден успех от дипломата. За Инженерна екология, Социален мениджмънт, Агрономство и Индустриален дизайн балът се образува по различен предмет.",
+        "en": "Score = the highest competition grade (test in mathematics, physics or general technical knowledge, and matriculation exam in mathematics (basic level) or physics ×3; matriculation exam in mathematics (advanced) ×3.5; Bulgarian test or exam ×2) + the diploma grade in mathematics + the diploma average. Environmental Engineering, Social Management, Agronomy and Industrial Design use a different subject in the score."
+      },
+      "fees": [
+        {
+          "bg": "Такса за обработка на документи: 9 евро",
+          "en": "Document processing fee: 9 euro"
+        },
+        {
+          "bg": "Такса за електронен тест и изпит по рисуване: 30 евро",
+          "en": "Fee for the electronic test and the drawing exam: 30 euro"
+        },
+        {
+          "bg": "Такса за участие с оценка от ДЗИ: 20 евро",
+          "en": "Fee for applying with a matriculation exam grade: 20 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Кандидатите за Корабоводене, Корабни машини и механизми и Електрообзавеждане на кораба трябва да отговарят на здравните изисквания на Наредба Н-11 за морските лица.",
+        "en": "Applicants for Navigation, Ship Machinery and Mechanisms and Ship Electrical Equipment must meet the health requirements of Ordinance N-11 for seafarers."
+      }
+    },
+    "master": {
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/kandidatstvane",
+      "programsUrl": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti",
+      "deadline": {
+        "date": "2026-09-23",
+        "note": {
+          "bg": "Приемане на документи за учебната 2026/2027 г. от 11.05.2026 до 23.09.2026 г.; свободни места се попълват след 29.09.2026 г.",
+          "en": "Applications for the 2026/2027 academic year from 11.05.2026 to 23.09.2026; vacant places are filled from 29.09.2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Приемане на документи (2026/2027)",
+            "en": "Application period (2026/2027)"
+          },
+          "date": "11.05.2026 – 23.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": "28.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": "29.09 – 02.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Попълване на свободните места",
+            "en": "Filling vacant places"
+          },
+          "date": {
+            "bg": "от 29.09.2026",
+            "en": "from 29.09.2026"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление по образец и състезателен картон",
+          "en": "Application form and competition card"
+        },
+        {
+          "bg": "Диплома за висше образование с приложение – оригинал и копие (или уверение с успеха)",
+          "en": "Higher education diploma with transcript, original and copy (or a certificate with the grade average)"
+        },
+        {
+          "bg": "Декларация за завършената последна степен",
+          "en": "Declaration about the last completed degree"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурс по документи, без изпит. Минимален успех от дипломата: Добър",
+          "en": "Competition by documents, no exam. Minimum diploma grade: Good"
+        }
+      ],
+      "scoring": {
+        "bg": "Класирането е по успеха от дипломата за висше образование (средно от учебния план и от държавните изпити или дипломната работа), плюс допълнителни критерии на програмата.",
+        "en": "Ranking is by the diploma average (the mean of the curriculum grades and the state exam or thesis grades), plus extra criteria of the program."
+      },
+      "fees": [
+        {
+          "bg": "Такса за обработка на документи: 29 евро",
+          "en": "Document processing fee: 29 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Четири снимки 3,5 × 4,5 см",
+          "en": "Four photos, 3.5 × 4.5 cm"
+        },
+        {
+          "bg": "Документи за записване по образец",
+          "en": "Enrolment forms"
+        },
+        {
+          "bg": "Диплома за висше образование – оригинал и копие",
+          "en": "Higher education diploma, original and copy"
+        },
+        {
+          "bg": "Документ за платена семестриална такса",
+          "en": "Proof of payment of the semester fee"
+        }
+      ],
+      "notes": {
+        "bg": "Приемът за 2027/2028 г. още не е публикуван; данните са за 2026/2027 г.",
+        "en": "The 2027/2028 admission is not published yet; the data is for 2026/2027."
+      },
+      "campaign": "2026/2027"
+    },
+    "doctor": {
+      "url": "http://www.tu-varna.bg/tu-varnafdd/",
+      "programsUrl": "http://www.tu-varna.bg/tu-varnafdd/",
+      "documents": [
+        {
+          "bg": "Заявление (типов образец) и автобиография в европейски формат",
+          "en": "Application form and CV in the European format"
+        },
+        {
+          "bg": "Диплома за ОКС „магистър“ с приложението – оригинал и копие",
+          "en": "Master's diploma with transcript, original and copy"
+        },
+        {
+          "bg": "Удостоверение за призната степен, ако дипломата е от чуждестранно висше училище",
+          "en": "Recognition certificate if the diploma is foreign"
+        },
+        {
+          "bg": "Декларации по образец",
+          "en": "Declarations on the official forms"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по специалността и изпит по чужд език",
+          "en": "Competition exam in the specialty and a foreign-language exam"
+        }
+      ],
+      "notes": {
+        "bg": "Обявен е конкурсът за прием по държавна поръчка за 2026/2027 г. (сесия I). Крайният срок за документи не е посочен на страницата. Приемът е за редовна, задочна и самостоятелна форма.",
+        "en": "The competition for state-funded places for 2026/2027 (session I) is announced. The page does not give the closing date for documents. Admission covers full-time, part-time and independent study."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Автоматика, информационни и управляващи компютърни системи",
+        "en": "Automation, Information and Control Computer Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/79-aiuks",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Автомобилна техника",
+        "en": "Automotive Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/80-at"
+    },
+    {
+      "name": {
+        "bg": "Агрономство",
+        "en": "Agronomy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Тест по биология, математика, физика или общотехническа подготовка (×3) или ДЗИ по биология и здравно образование (×3)",
+          "en": "Test in biology, mathematics, physics or general technical knowledge (×3), or the matriculation exam in biology (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/81-a",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Възобновяеми енергийни източници",
+        "en": "Renewable Energy Sources"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/83-vei",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Електроенергетика",
+        "en": "Electric Power Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/84-ee",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/85-e",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Електрообзавеждане на кораба",
+        "en": "Ship Electrical Equipment"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/86-eok",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Електроснабдяване и електрообзавеждане",
+        "en": "Electricity Supply and Electrical Equipment"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/87-eseo",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Електротехника и електротехнологии",
+        "en": "Electrical Engineering and Electrotechnologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/88-etet",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Защита на населението при бедствия и аварии",
+        "en": "Population Protection in Disasters and Accidents"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/89-znba",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Изкуствен интелект",
+        "en": "Artificial Intelligence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/173-ii"
+    },
+    {
+      "name": {
+        "bg": "Индустриален дизайн",
+        "en": "Industrial Design"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Изпит по рисуване (×2) или оценки от държавни изпити за професионална квалификация от училище по изкуства",
+          "en": "Drawing exam (×2), or state professional qualification exam grades from an art school"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/90-id"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/91-im"
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология",
+        "en": "Environmental Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/92-ie",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Интелигентни транспортни системи",
+        "en": "Intelligent Transport Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti",
+      "notes": {
+        "bg": "Страница за специалността още няма; специалността е в списъка на университета.",
+        "en": "The program has no page of its own yet; it is in the university's list of programs."
+      }
+    },
+    {
+      "name": {
+        "bg": "Информационни и комуникационни технологии",
+        "en": "Information and Communication Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/93-ikt"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност",
+        "en": "Cybersecurity"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/174-ks"
+    },
+    {
+      "name": {
+        "bg": "Компютъризирани технологии в машиностроенето",
+        "en": "Computerized Technologies in Mechanical Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/94-ktm",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/95-kst"
+    },
+    {
+      "name": {
+        "bg": "Корабни машини и механизми",
+        "en": "Ship Machinery and Mechanisms"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/96-kmm",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Корабоводене",
+        "en": "Navigation"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        },
+        {
+          "bg": "Владеене на английски език",
+          "en": "English proficiency"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/97-kv",
+      "notes": {
+        "bg": "Задочна форма: 5 години. Изисква се владеене на английски език (оценка в дипломата, сертификат или тест).",
+        "en": "Part-time study takes 5 years. English proficiency is required (diploma grade, certificate or a test)."
+      }
+    },
+    {
+      "name": {
+        "bg": "Корабостроене и морска техника",
+        "en": "Shipbuilding and Marine Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/98-kmt"
+    },
+    {
+      "name": {
+        "bg": "Логистика на водния транспорт",
+        "en": "Water Transport Logistics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        },
+        {
+          "bg": "Владеене на английски език",
+          "en": "English proficiency"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/99-lvt",
+      "notes": {
+        "bg": "Изисква се владеене на английски език (оценка в дипломата, сертификат или тест).",
+        "en": "English proficiency is required (diploma grade, certificate or a test)."
+      }
+    },
+    {
+      "name": {
+        "bg": "Машиностроителна техника и технологии",
+        "en": "Mechanical Engineering Equipment and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/100-mtt",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Роботика и мехатроника",
+        "en": "Robotics and Mechatronics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/102-rm"
+    },
+    {
+      "name": {
+        "bg": "Софтуерни и интернет технологии",
+        "en": "Software and Internet Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/103-sit"
+    },
+    {
+      "name": {
+        "bg": "Социален мениджмънт",
+        "en": "Social Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Тест по български език и литература, ДЗИ по български език и литература или ДЗИ по история и цивилизация (×2)",
+          "en": "Test in Bulgarian language and literature, or the matriculation exam in Bulgarian or in history and civilization (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/104-sm"
+    },
+    {
+      "name": {
+        "bg": "Строителен мениджмънт",
+        "en": "Construction Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/175-stm",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Технологично предприемачество и иновации",
+        "en": "Technological Entrepreneurship and Innovation"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/105-tpi"
+    },
+    {
+      "name": {
+        "bg": "Топлотехника и инвестиционно проектиране",
+        "en": "Heat Engineering and Investment Design"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/106-tip",
+      "notes": {
+        "bg": "Задочна форма: 5 години.",
+        "en": "Part-time study takes 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Транспортна техника и технологии",
+        "en": "Transport Equipment and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Електронен изпит в ТУ – Варна (тест по математика, физика или общотехническа подготовка, ×3) или ДЗИ по математика или физика (×3)",
+          "en": "Electronic exam at the university (test in mathematics, physics or general technical knowledge, ×3) or a state matriculation exam in mathematics or physics (×3)"
+        },
+        {
+          "bg": "Тест по български език и литература или ДЗИ по български език и литература (×2)",
+          "en": "Test in Bulgarian language and literature or the matriculation exam in it (×2)"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti/item/107-ttt"
+    },
+    {
+      "name": {
+        "bg": "Автомобилна и транспортна техника",
+        "en": "Automotive and Transport Equipment"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Тест по общотехническа подготовка или конкурс по документи с оценки от ДЗИ",
+          "en": "General technical knowledge test, or a competition by documents using matriculation exam grades"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/tu-varna/item/171-ttt",
+      "notes": {
+        "bg": "Колеж в структурата на ТУ – Варна. Приемът е с тест по общотехническа подготовка, математика, физика, български език или по документи.",
+        "en": "College within the structure of the university. Admission is by a test in general technical knowledge, mathematics, physics or Bulgarian, or by documents."
+      }
+    },
+    {
+      "name": {
+        "bg": "Земеделска техника и технологии",
+        "en": "Agricultural Machinery and Technologies"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Тест по общотехническа подготовка или конкурс по документи с оценки от ДЗИ",
+          "en": "General technical knowledge test, or a competition by documents using matriculation exam grades"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/dtk-dobrich/item/164-ztt",
+      "notes": {
+        "bg": "Обучението е в колеж ДТК в Добрич. Задочната форма е 4 години.",
+        "en": "Study takes place at the DTK college in Dobrich. Part-time study takes 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Ремонт и експлоатация на транспортна техника",
+        "en": "Repair and Operation of Transport Equipment"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Тест по общотехническа подготовка или конкурс по документи с оценки от ДЗИ",
+          "en": "General technical knowledge test, or a competition by documents using matriculation exam grades"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/dtk-dobrich/item/165-rett",
+      "notes": {
+        "bg": "Обучението е в колеж ДТК в Добрич. Задочната форма е 4 години.",
+        "en": "Study takes place at the DTK college in Dobrich. Part-time study takes 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Ремонт и експлоатация на мехатронни устройства",
+        "en": "Repair and Operation of Mechatronic Devices"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Тест по общотехническа подготовка или конкурс по документи с оценки от ДЗИ",
+          "en": "General technical knowledge test, or a competition by documents using matriculation exam grades"
+        }
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/dtk-dobrich/item/166-remu",
+      "notes": {
+        "bg": "Обучението е в колеж ДТК в Добрич. Задочната форма е 4 години.",
+        "en": "Study takes place at the DTK college in Dobrich. Part-time study takes 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Анализ на данни и мрежови технологии",
+        "en": "Data Analysis and Network Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/186-vei"
+    },
+    {
+      "name": {
+        "bg": "Авиационна техника и технологии",
+        "en": "Aviation Equipment and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/189-att"
+    },
+    {
+      "name": {
+        "bg": "Безопасни и здравословни условия на труд",
+        "en": "Safe and Healthy Working Conditions"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/113-bzut"
+    },
+    {
+      "name": {
+        "bg": "Възобновяеми енергийни източници",
+        "en": "Renewable Energy Sources"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/114-vei"
+    },
+    {
+      "name": {
+        "bg": "Електроенергийни системи",
+        "en": "Electric Power Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/118-ees"
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/119-e"
+    },
+    {
+      "name": {
+        "bg": "Електрообзавеждане на кораба",
+        "en": "Ship Electrical Equipment"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/120-eok"
+    },
+    {
+      "name": {
+        "bg": "Електроснабдяване и електрообзавеждане на водния транспорт",
+        "en": "Electricity Supply and Electrical Equipment of Water Transport"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/121-eseovt"
+    },
+    {
+      "name": {
+        "bg": "Електроснабдяване и електрообзавеждане на промишлеността",
+        "en": "Electricity Supply and Electrical Equipment of Industry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/122-eseop"
+    },
+    {
+      "name": {
+        "bg": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/123-et"
+    },
+    {
+      "name": {
+        "bg": "Индустриален дизайн",
+        "en": "Industrial Design"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/125-id"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/126-im"
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология",
+        "en": "Environmental Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/128-ie"
+    },
+    {
+      "name": {
+        "bg": "Интелигентни градове (Smart Cities)",
+        "en": "Smart Cities"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/178-ie"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност",
+        "en": "Cybersecurity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/130-ks"
+    },
+    {
+      "name": {
+        "bg": "Компютъризирани технологии в машиностроенето",
+        "en": "Computerized Technologies in Mechanical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/132-ktm"
+    },
+    {
+      "name": {
+        "bg": "Компютърни мрежи и комуникации",
+        "en": "Computer Networks and Communications"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/133-kmk"
+    },
+    {
+      "name": {
+        "bg": "Корабни машини и механизми",
+        "en": "Ship Machinery and Mechanisms"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/134-kmm"
+    },
+    {
+      "name": {
+        "bg": "Корабоводене",
+        "en": "Navigation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/135-kv"
+    },
+    {
+      "name": {
+        "bg": "Корабостроене и морска техника",
+        "en": "Shipbuilding and Marine Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/136-kmt"
+    },
+    {
+      "name": {
+        "bg": "Корпоративен мениджмънт",
+        "en": "Corporate Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/137-km"
+    },
+    {
+      "name": {
+        "bg": "Логистика на водния транспорт",
+        "en": "Water Transport Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/138-lvt"
+    },
+    {
+      "name": {
+        "bg": "Машиностроителна техника и технологии",
+        "en": "Mechanical Engineering Equipment and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/139-mtt"
+    },
+    {
+      "name": {
+        "bg": "Проектиране на съоръжения за ВЕИ",
+        "en": "Design of Renewable Energy Facilities"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/140-psvei"
+    },
+    {
+      "name": {
+        "bg": "Семепроизводство и растителна защита",
+        "en": "Seed Production and Plant Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/142-sprz"
+    },
+    {
+      "name": {
+        "bg": "Системи за автоматизация на сгради",
+        "en": "Building Automation Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/143-sas"
+    },
+    {
+      "name": {
+        "bg": "Системи за изкуствен интелект",
+        "en": "Artificial Intelligence Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/144-sii"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно инженерство",
+        "en": "Software Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/145-si"
+    },
+    {
+      "name": {
+        "bg": "Социален мениджмънт",
+        "en": "Social Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/146-sm"
+    },
+    {
+      "name": {
+        "bg": "Строителен инженеринг",
+        "en": "Construction Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/188"
+    },
+    {
+      "name": {
+        "bg": "Съвременни технологии в земеделието",
+        "en": "Modern Agricultural Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/150-stz"
+    },
+    {
+      "name": {
+        "bg": "Телекомуникации и мобилни технологии",
+        "en": "Telecommunications and Mobile Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/151-tmt"
+    },
+    {
+      "name": {
+        "bg": "Техника и технологии за обработване на материали",
+        "en": "Materials Processing Equipment and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/152-ttom"
+    },
+    {
+      "name": {
+        "bg": "Техническа и застрахователна експертиза в транспорта",
+        "en": "Technical and Insurance Expertise in Transport"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/183-tzet"
+    },
+    {
+      "name": {
+        "bg": "Топлотехника и ВЕИ",
+        "en": "Heat Engineering and Renewable Energy Sources"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/154-tvei"
+    },
+    {
+      "name": {
+        "bg": "Транспортна техника и технологии",
+        "en": "Transport Equipment and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/155-ttt"
+    },
+    {
+      "name": {
+        "bg": "Химическо машиностроене",
+        "en": "Chemical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/157-hm"
+    },
+    {
+      "name": {
+        "bg": "Siemens PLC технологии за управление",
+        "en": "Siemens PLC Control Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://ksp.tu-varna.bg/index.php/magistri/specialnosti/item/159-siemens"
+    },
+    {
+      "name": {
+        "bg": "Социална работа, психологически изследвания и социална политика",
+        "en": "Social Work, Psychological Studies and Social Policy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.4 Социални дейности. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 3.4 Социални дейности. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Технология на машиностроителните материали",
+        "en": "Technology of Mechanical Engineering Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.1 Машинно инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Машинознание и машинни елементи",
+        "en": "Machine Science and Machine Elements"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.1 Машинно инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Технология на машиностроенето",
+        "en": "Mechanical Engineering Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.1 Машинно инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Двигатели с вътрешно горене",
+        "en": "Internal Combustion Engines"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.1 Машинно инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Приложна механика",
+        "en": "Applied Mechanics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.1 Машинно инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Автоматизация на производството",
+        "en": "Production Automation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електрически машини и апарати",
+        "en": "Electrical Machines and Apparatus"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електроснабдяване и електрообзавеждане",
+        "en": "Electricity Supply and Electrical Equipment"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електронизация",
+        "en": "Electronization"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Теория на автоматичното управление",
+        "en": "Automatic Control Theory"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Теоретична и измервателна електротехника",
+        "en": "Theoretical and Measurement Electrical Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електротехнологии и нанотехнологии в електротехниката",
+        "en": "Electrotechnologies and Nanotechnologies in Electrical Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника, електроника и автоматика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.2 Електротехника, електроника и автоматика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Системно програмиране",
+        "en": "System Programming"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Изкуствен интелект",
+        "en": "Artificial Intelligence"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи, комплекси и мрежи",
+        "en": "Computer Systems, Complexes and Networks"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Автоматизирани системи за обработка на информация и управление",
+        "en": "Automated Information Processing and Control Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Теоретични основи на комуникационната техника",
+        "en": "Theoretical Foundations of Communication Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Комуникационни мрежи и системи",
+        "en": "Communication Networks and Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.3 Комуникационна и компютърна техника. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Топлотехника",
+        "en": "Heat Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.4 Енергетика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.4 Енергетика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електроенергийни системи",
+        "en": "Electric Power Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.4 Енергетика. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.4 Енергетика. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Корабни силови уредби, машини и механизми",
+        "en": "Ship Power Plants, Machines and Mechanisms"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Автомобилна техника и транспорт",
+        "en": "Automotive Engineering and Transport"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Управление и организация на промишления транспорт (воден транспорт)",
+        "en": "Management and Organization of Industrial Transport (Water Transport)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Управление на кораби и корабоводене",
+        "en": "Ship Management and Navigation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Системи и устройства за опазване на околната среда",
+        "en": "Environmental Protection Systems and Devices"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Корабостроене и кораборемонт",
+        "en": "Shipbuilding and Ship Repair"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Електрообзавеждане на кораба",
+        "en": "Ship Electrical Equipment"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.5 Транспорт, корабоплаване и авиация. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.5 Транспорт, корабоплаване и авиация. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Ергономия и промишлен дизайн",
+        "en": "Ergonomics and Industrial Design"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.13 Общо инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.13 Общо инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на производството (индустрия)",
+        "en": "Production Organization and Management (Industry)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.13 Общо инженерство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 5.13 Общо инженерство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    },
+    {
+      "name": {
+        "bg": "Растениевъдство",
+        "en": "Plant Production"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 6.1 Растениевъдство. Възможна е и самостоятелна подготовка.",
+        "en": "Professional field 6.1 Растениевъдство. Independent study is also possible."
+      },
+      "url": "http://www.tu-varna.bg/tu-varnafdd/"
+    }
+  ],
+  "completeness": "complete",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://ksp.tu-varna.bg/",
+    "https://ksp.tu-varna.bg/index.php/bakalavri/kandidatstvane",
+    "https://ksp.tu-varna.bg/index.php/bakalavri/specialnosti",
+    "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+    "https://ksp.tu-varna.bg/index.php/magistri/kandidatstvane",
+    "https://ksp.tu-varna.bg/index.php/magistri/specialnosti",
+    "https://ksp.tu-varna.bg/images/PDF/Masters/2026/36_Pravilnik_priem_magistri_2025-2026.pdf",
+    "https://ksp.tu-varna.bg/index.php/kontakti",
+    "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/tu-varna",
+    "https://ksp.tu-varna.bg/index.php/bakalavri/koleji/dtk-dobrich",
+    "http://www.tu-varna.bg/tu-varnafdd/"
+  ]
+}

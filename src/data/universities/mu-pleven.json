@@ -1,0 +1,1199 @@
+{
+  "name": "Медицински университет – Плевен",
+  "nameEn": "Medical University – Pleven",
+  "shortName": "МУ – Плевен",
+  "shortNameEn": "MU-Pleven",
+  "type": "public",
+  "city": "pleven",
+  "branches": [],
+  "address": {
+    "bg": "ул. „Св. Климент Охридски“ 1, 5800 Плевен",
+    "en": "1 St. Kliment Ohridski St., 5800 Pleven"
+  },
+  "website": "https://www.mu-pleven.bg",
+  "admissionsUrl": "https://www.mu-pleven.bg/index.php/bg/admission/bulgarian-students",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Учебен отдел",
+        "en": "Academic Affairs Office"
+      },
+      "phones": [
+        "064 884 120",
+        "064 884 130",
+        "064 884 310"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Техническа комисия за прием след средно образование",
+        "en": "Technical commission for admission after secondary school"
+      },
+      "phones": [
+        "064 884 237"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Център за работа с докторанти (Научноизследователска дейност)",
+        "en": "Doctoral students centre (Research Office)"
+      },
+      "phones": [
+        "064 884 343"
+      ],
+      "email": "center_sci@mu-pleven.bg"
+    },
+    {
+      "label": {
+        "bg": "Ректорат",
+        "en": "Rectorate"
+      },
+      "phones": [
+        "064 884 101"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://www.mu-pleven.bg/index.php/bg/admission/bulgarian-students",
+      "programsUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/3411-2016-02-03-13-57-11",
+      "deadline": {
+        "date": "2027-06-25",
+        "note": {
+          "bg": "Документи за участие в класирането след средно образование. Регистрацията за конкурсните изпити приключва по-рано.",
+          "en": "Applications for the ranking after secondary education. Entrance exam registration closes earlier."
+        },
+        "sourceUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2"
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Бакалавърски и професионални бакалавърски програми: подаване на документи / изпит по биология (1)",
+            "en": "Bachelor and professional bachelor: documents / biology exam (1)"
+          },
+          "date": "08.02 – 16.02.2027 / 20.02.2027"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи / изпит по биология (2)",
+            "en": "Documents / biology exam (2)"
+          },
+          "date": "08.03 – 16.03.2027 / 21.03.2027"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи / изпит по биология (3)",
+            "en": "Documents / biology exam (3)"
+          },
+          "date": "25.05 – 01.06.2027 / 05.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Магистърски програми след средно образование (Медицина, Фармация, Ветеринарна медицина): документи / изпит (1)",
+            "en": "Master's after secondary school (Medicine, Pharmacy, Veterinary Medicine): documents / exam (1)"
+          },
+          "date": "22.03 – 05.04.2027 / 10.04.2027"
+        },
+        {
+          "label": {
+            "bg": "Магистърски програми след средно образование: документи / изпит (2)",
+            "en": "Master's after secondary school: documents / exam (2)"
+          },
+          "date": "10.06 – 25.06.2027 / 01.07.2027"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Бакалавърски програми: изпит по биология (присъствен) или втори ДЗИ",
+          "en": "Bachelor programmes: biology exam (on site) or a second state matriculation exam"
+        },
+        {
+          "bg": "Медицина и Фармация: конкурсни изпити по биология и химия",
+          "en": "Medicine and Pharmacy: entrance exams in biology and chemistry"
+        },
+        {
+          "bg": "Ветеринарна медицина: изпит по биология (или ДЗИ по биология, или държавен изпит за „ветеринарен техник“)",
+          "en": "Veterinary Medicine: biology exam (or biology matriculation exam, or the state exam for veterinary technician)"
+        }
+      ],
+      "scoring": {
+        "bg": "Медицина и Фармация: оценка от ДЗИ по български език и литература + 3 × оценките от конкурсните изпити по биология и химия. Ветеринарна медицина: ДЗИ по български + 3 × оценка по биология. Бакалавърски програми: ДЗИ по български (коеф. 1) + 3 × оценка от изпит по биология; ако е ДЗИ по биология – коеф. 1, по друг предмет – коеф. 0,7.",
+        "en": "Medicine and Pharmacy: Bulgarian language and literature matriculation grade + 3 × the grades from the biology and chemistry entrance exams. Veterinary Medicine: Bulgarian matriculation grade + 3 × the biology grade. Bachelor programmes: Bulgarian matriculation grade (coefficient 1) + 3 × the biology exam grade; a biology matriculation grade counts with coefficient 1, a matriculation grade in another subject with coefficient 0.7."
+      },
+      "fees": [
+        {
+          "bg": "Таксите за кандидатстване и обучение за 2026/2027 са в официалния PDF на университета.",
+          "en": "Application and tuition fees for 2026/2027 are in the university's official PDF."
+        }
+      ],
+      "notes": {
+        "bg": "Таксите: https://www.mu-pleven.bg/forms/ksk2026/taksi_za_kandidatstvane_obuchenie_2026_2027.pdf. Здравни ограничения и онлайн подготовка има на сайта на приема.",
+        "en": "Fees: https://www.mu-pleven.bg/forms/ksk2026/taksi_za_kandidatstvane_obuchenie_2026_2027.pdf. The admissions site also lists health restrictions and online preparation courses."
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2027-02-16",
+          "note": {
+            "bg": "Регистрация за първата изпитна сесия по биология.",
+            "en": "Registration for the first Biology entrance exam session."
+          },
+          "sourceUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2"
+        },
+        {
+          "date": "2027-03-16",
+          "note": {
+            "bg": "Регистрация за втората изпитна сесия по биология.",
+            "en": "Registration for the second Biology entrance exam session."
+          },
+          "sourceUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2"
+        },
+        {
+          "date": "2027-06-01",
+          "note": {
+            "bg": "Регистрация за третата изпитна сесия по биология.",
+            "en": "Registration for the third Biology entrance exam session."
+          },
+          "sourceUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2"
+        }
+      ]
+    },
+    "master": {
+      "url": "https://www.mu-pleven.bg/index.php/bg/admission/bulgarian-students",
+      "programsUrl": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/3411-2016-02-03-13-57-11",
+      "deadline": {
+        "date": "2027-07-19",
+        "note": {
+          "bg": "Управление на здравните грижи (задочно): документи 01.06 – 19.07.2027; Обществено здраве и здравен мениджмънт и Опазване на общественото здраве: 01.09 – 30.09.2027",
+          "en": "Health Care Management (part-time): documents 1 June – 19 July 2027; Public Health and Health Management and Safety of Public Health: 1 – 30 September 2027"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Управление на здравните грижи (бакалавър и магистър): документи / писмен изпит",
+            "en": "Health Care Management (bachelor and master): documents / written exam"
+          },
+          "date": "01.06 – 19.07.2027 / 22.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Обществено здраве и здравен мениджмънт: документи / устен изпит",
+            "en": "Public Health and Health Management: documents / oral exam"
+          },
+          "date": "01.09 – 30.09.2027 / 07.10.2027"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://www.mu-pleven.bg/index.php/bg/scientific-activity-mobile/doctoral-programs/6462-2020-06-17-14-20-24",
+      "programsUrl": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf",
+      "deadline": {
+        "date": "2026-10-07",
+        "note": {
+          "bg": "Два месеца след обнародването в „Държавен вестник“ бр. 71 от 07.08.2026 г.",
+          "en": "Two months after publication in State Gazette issue 71 of 7 August 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обнародване на обявата в „Държавен вестник“ бр. 71",
+            "en": "Announcement published in State Gazette issue 71"
+          },
+          "date": "07.08.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до Ректора",
+          "en": "Application to the Rector"
+        },
+        {
+          "bg": "Нотариално заверено копие на дипломата за ОКС „магистър“ с приложението (или уверение за положени държавни изпити)",
+          "en": "Notarised copy of the master's diploma with its supplement (or a certificate of passed state exams)"
+        },
+        {
+          "bg": "Автобиография (европейски формат)",
+          "en": "CV (European format)"
+        },
+        {
+          "bg": "Списък с публикации (ако има)",
+          "en": "List of publications (if any)"
+        },
+        {
+          "bg": "Апликационен формуляр",
+          "en": "Application form"
+        },
+        {
+          "bg": "Документ за платена такса за изпит по специалността и по чужд език",
+          "en": "Proof of payment of the specialty and foreign language exam fees"
+        },
+        {
+          "bg": "Две снимки",
+          "en": "Two photos"
+        }
+      ],
+      "notes": {
+        "bg": "Обявата за 2026/2027 предлага 9 места, редовна форма, в 7 програми: Кардиология, Пневмология и фтизиатрия, Акушерство и гинекология, Педиатрия, Патофизиология, Дерматология и венерология, Нефрология. Документи се подават в Центъра за работа с докторанти.",
+        "en": "The 2026/2027 announcement offers 9 full-time places in 7 programmes: Cardiology, Pulmonology and Phthisiatry, Obstetrics and Gynaecology, Paediatrics, Pathophysiology, Dermatology and Venereology, Nephrology. Documents are submitted to the Doctoral Students Centre."
+      },
+      "campaign": "2026/2027"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medicine",
+      "faculty": {
+        "bg": "Факултет „Медицина“",
+        "en": "Faculty of Medicine"
+      }
+    },
+    {
+      "name": {
+        "bg": "Фармация",
+        "en": "Pharmacy"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/farmacy",
+      "faculty": {
+        "bg": "Факултет „Фармация“",
+        "en": "Faculty of Pharmacy"
+      }
+    },
+    {
+      "name": {
+        "bg": "Ветеринарна медицина",
+        "en": "Veterinary Medicine"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/veterinary-medicine",
+      "faculty": {
+        "bg": "Факултет „Ветеринарна медицина“",
+        "en": "Faculty of Veterinary Medicine"
+      }
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medical-rehabilitation-and-occupational-therapy-bachelor-2"
+    },
+    {
+      "name": {
+        "bg": "Опазване и контрол на общественото здраве",
+        "en": "Public Health Protection and Control"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/protection-and-control-of-public-health"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing (Medical Nurse)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medical-nurse"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/midwife"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/health-care-management-bachelor",
+      "notes": {
+        "bg": "Само задочна форма, след завършено висше образование.",
+        "en": "Part-time only, after a higher education degree."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицински лаборант",
+        "en": "Medical Laboratory Assistant"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medical-laboratory-assistant"
+    },
+    {
+      "name": {
+        "bg": "Рентгенов лаборант",
+        "en": "X-ray Laboratory Assistant"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/x-ray-laboratory-assistant"
+    },
+    {
+      "name": {
+        "bg": "Медико-социални дейности",
+        "en": "Medico-Social Activities"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/social-activities"
+    },
+    {
+      "name": {
+        "bg": "Помощник-фармацевт",
+        "en": "Assistant Pharmacist"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/assistant-pharmacist"
+    },
+    {
+      "name": {
+        "bg": "Медицинска козметика",
+        "en": "Medical Cosmetics"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medical-cosmetics"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/health-care-management-master",
+      "notes": {
+        "bg": "Само задочна форма.",
+        "en": "Part-time only."
+      }
+    },
+    {
+      "name": {
+        "bg": "Обществено здраве и здравен мениджмънт",
+        "en": "Public Health and Health Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/public-health-and-health-management",
+      "notes": {
+        "bg": "Задочна и дистанционна форма, платено обучение.",
+        "en": "Part-time and distance learning, fee-paying."
+      }
+    },
+    {
+      "name": {
+        "bg": "Опазване на общественото здраве",
+        "en": "Safety of Public Health"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/safety-public-health",
+      "notes": {
+        "bg": "Само задочна форма.",
+        "en": "Part-time only."
+      }
+    },
+    {
+      "name": {
+        "bg": "Офталмология",
+        "en": "Ophthalmology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Гастроентерология",
+        "en": "Gastroenterology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Нефрология",
+        "en": "Nephrology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Обща хирургия",
+        "en": "General Surgery"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Кардиология",
+        "en": "Cardiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска генетика",
+        "en": "Medical Genetics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска микробиология",
+        "en": "Medical Microbiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска паразитология и хелминтология",
+        "en": "Medical Parasitology and Helminthology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска биология",
+        "en": "Medical Biology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Имунология",
+        "en": "Immunology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Психиатрия",
+        "en": "Psychiatry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Дерматология и венерология",
+        "en": "Dermatology and Venereology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Неврология",
+        "en": "Neurology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Анестезиология и интензивно лечение",
+        "en": "Anaesthesiology and Intensive Care"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Имунопатология и алергология",
+        "en": "Immunopathology and Allergology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Физиология на човека",
+        "en": "Human Physiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Епидемиология",
+        "en": "Epidemiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Фармакология (вкл. фармакокинетика и химиотерапия)",
+        "en": "Pharmacology (including Pharmacokinetics and Chemotherapy)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Урология",
+        "en": "Urology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ревматология",
+        "en": "Rheumatology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска биофизика",
+        "en": "Medical Biophysics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Хематология и преливане на кръв",
+        "en": "Haematology and Blood Transfusion"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Анатомия, хистология и цитология",
+        "en": "Anatomy, Histology and Cytology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ото-рино-ларингология",
+        "en": "Otorhinolaryngology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Патологоанатомия и цитопатология",
+        "en": "Pathological Anatomy and Cytopathology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Клинична лаборатория",
+        "en": "Clinical Laboratory"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Социална медицина и организация на здравеопазването и фармацията",
+        "en": "Social Medicine and Organisation of Healthcare and Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Образна диагностика",
+        "en": "Diagnostic Imaging"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педиатрия",
+        "en": "Paediatrics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Патофизиология",
+        "en": "Pathophysiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Обща медицина",
+        "en": "General Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ортопедия и травматология",
+        "en": "Orthopaedics and Traumatology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Хигиена (вкл. трудова, комунална, училищна, радиационна, хранене и др.)",
+        "en": "Hygiene (including Occupational, Communal, School, Radiation, Nutrition and others)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Токсикология",
+        "en": "Toxicology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ендокринология и болести на обмяната",
+        "en": "Endocrinology and Metabolic Diseases"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Акушерство и гинекология",
+        "en": "Obstetrics and Gynaecology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Пневмология и фтизиатрия",
+        "en": "Pulmonology and Phthisiatry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Инфекциозни болести",
+        "en": "Infectious Diseases"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Съдебна медицина и деонтология",
+        "en": "Forensic Medicine and Deontology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Вътрешни болести",
+        "en": "Internal Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Неврохирургия",
+        "en": "Neurosurgery"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Акредитирана докторска програма.",
+        "en": "Professional field 7.1 Medicine. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Фармакоикономика и фармацевтична регулация",
+        "en": "Pharmacoeconomics and Pharmaceutical Regulation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Акредитирана докторска програма.",
+        "en": "Professional field 7.3 Pharmacy. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на лекарствените форми и биофармация",
+        "en": "Technology of Dosage Forms and Biopharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Акредитирана докторска програма.",
+        "en": "Professional field 7.3 Pharmacy. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Фармакогнозия и фитохимия",
+        "en": "Pharmacognosy and Phytochemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Акредитирана докторска програма.",
+        "en": "Professional field 7.3 Pharmacy. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.4 Обществено здраве. Акредитирана докторска програма.",
+        "en": "Professional field 7.4 Public Health. Accredited doctoral programme."
+      },
+      "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.mu-pleven.bg/index.php/bg/admission/bulgarian-students",
+    "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2",
+    "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/4722-2018",
+    "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/3411-2016-02-03-13-57-11",
+    "https://www.mu-pleven.bg/index.php/bg/about-mu-pleven/contacts/addresses-phone-numbers-and-e-mail",
+    "https://www.mu-pleven.bg/index.php/bg/scientific-activity-mobile/doctoral-programs/6462-2020-06-17-14-20-24",
+    "https://www.mu-pleven.bg/forms/doktoranturi_2026_27.pdf",
+    "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+  ]
+}

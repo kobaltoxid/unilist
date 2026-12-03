@@ -1,26 +1,39 @@
 ---
 import '../styles/global.css';
-interface Props { title: string; description?: string }
-const { title, description = 'Всички университети в България на едно място: специалности, документи за кандидатстване и телефони за връзка.' } = Astro.props;
+import '../styles/site-header.css';
+import { translateMessage, localePath, alternatePath, type Language } from '../i18n';
+interface Props { title: string; description?: string; lang: Language }
+const { title, lang, description = translateMessage(lang, 'siteDescription') } = Astro.props;
 const path = Astro.url.pathname;
+const local = lang === 'en' ? path.replace(/^\/en/, '') || '/' : path;
+const other = path === '/en/404/'
+  ? { lang: 'bg', href: '/404.html' }
+  : alternatePath(path);
+const nav = [
+  { href: '/', key: 'navUniversities', active: local === '/' || local.startsWith('/universities') },
+  { href: '/programs/', key: 'navPrograms', active: local.startsWith('/programs') },
+  { href: '/search/', key: 'navSearch', active: local.startsWith('/search') },
+] as const;
 ---
 <!doctype html>
-<html lang="bg">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title === 'unilist.bg' ? title : `${title} · unilist.bg`}</title>
     <meta name="description" content={description} />
+    <link rel="alternate" hreflang={other.lang} href={other.href} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="logo" href="/">unilist<span>.bg</span></a>
+        <a class="logo" href={localePath(lang, '/')}>unilist<span class="brand-suffix">.bg</span></a>
         <nav>
-          <a href="/" aria-current={path === '/' ? 'page' : undefined}>Университети</a>
-          <a href="/programs/" aria-current={path.startsWith('/programs') ? 'page' : undefined}>Специалности</a>
-          <a href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined}>Търсене</a>
+          {nav.map((item) => (
+            <a href={localePath(lang, item.href)} aria-current={item.active ? 'page' : undefined}>{translateMessage(lang, item.key)}</a>
+          ))}
+          <a class="lang-switch" href={other.href} hreflang={other.lang} lang={other.lang}>{translateMessage(lang, 'switchLabel')}</a>
         </nav>
       </div>
     </header>
@@ -28,36 +41,16 @@ const path = Astro.url.pathname;
       <slot />
     </main>
     <footer class="site-footer">
-      <div class="wrap">
-        <p>unilist.bg е независим справочник. Кандидатстването става директно в съответния университет.
-        Винаги проверявайте сроковете на официалния сайт на университета.</p>
-      </div>
+      <div class="wrap"><p>{translateMessage(lang, 'footer')}</p></div>
     </footer>
     <script>
-      // Live "answering now" badges. Office hours are evaluated in Bulgarian time
-      // regardless of the visitor's own time zone.
-      function sofiaNow() {
-        const parts = new Intl.DateTimeFormat('en-GB', {
-          timeZone: 'Europe/Sofia', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false,
-        }).formatToParts(new Date());
-        const get = (t: string) => parts.find((p) => p.type === t)?.value ?? '';
-        const day = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(get('weekday')) + 1;
-        return { day, minutes: Number(get('hour')) * 60 + Number(get('minute')) };
-      }
-      const toMin = (s: string) => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
-      function update() {
-        const now = sofiaNow();
-        document.querySelectorAll<HTMLElement>('[data-call-hours]').forEach((el) => {
-          const days = (el.dataset.days ?? '').split(',').map(Number);
-          const open = days.includes(now.day) && now.minutes >= toMin(el.dataset.from!) && now.minutes < toMin(el.dataset.to!);
-          el.classList.toggle('open', open);
-          el.classList.toggle('closed', !open);
-          const label = el.querySelector('.status');
-          if (label) label.textContent = open ? 'Сега е подходящо да звъните' : 'Извън часовете за обаждане';
-        });
-      }
-      update();
-      setInterval(update, 60_000);
+      import { initializeCallHours } from '../browser/call-hours';
+      import { initializeApplicationDeadlines } from '../browser/application-deadlines';
+
+      initializeCallHours();
+      initializeApplicationDeadlines();
+      const languageSwitch = document.querySelector<HTMLAnchorElement>('.lang-switch');
+      if (languageSwitch) languageSwitch.href += location.search + location.hash;
     </script>
   </body>
 </html>

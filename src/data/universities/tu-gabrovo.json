@@ -1,0 +1,78 @@
+{
+  "name": "Технически университет – Габрово",
+  "nameEn": "Technical University of Gabrovo",
+  "shortName": "ТУ – Габрово",
+  "shortNameEn": "TU Gabrovo",
+  "type": "public",
+  "city": "gabrovo",
+  "branchCities": ["lovech"],
+  "branches": [{"bg": "Технически колеж – Ловеч", "en": "Technical College – Lovech"}],
+  "address": {
+    "bg": "ул. „Хаджи Димитър“ 4, 5300 Габрово",
+    "en": "4 Hadzhi Dimitar St., 5300 Gabrovo"
+  },
+  "website": "https://www.tugab.bg",
+  "admissionsUrl": "https://www.tugab.bg/priem/kandidatstudentski-priem",
+  "applyOnlineUrl": "https://umis.tugab.bg/",
+  "contacts": [
+    {
+      "label": { "bg": "Кандидатстудентски прием", "en": "Admissions" },
+      "phones": ["066 827 219", "066 827 229"],
+      "email": "info@tugab.bg"
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://www.tugab.bg/priem/kandidatstudentski-priem",
+      "programsUrl": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti",
+      "deadline": {
+        "date": "2026-06-27",
+        "note": {
+          "bg": "Кандидатстудентските документи за 2026/2027 се приемат до 27 юни 2026 г. включително.",
+          "en": "Applications for 2026/2027 are accepted through 27 June 2026 inclusive."
+        }
+      },
+      "keyDates": [
+        { "label": { "bg": "Конкурсни изпити", "en": "Entrance examinations" }, "date": "01–02.07.2026" },
+        { "label": { "bg": "Първо класиране", "en": "First ranking" }, "date": "06.07.2026" }
+      ],
+      "documents": [],
+      "exams": [
+        { "bg": "Конкурсни изпити по български език и литература, география, математика и общотехническа подготовка.", "en": "Entrance examinations in Bulgarian language and literature, geography, mathematics and general technical preparation." }
+      ],
+      "notes": { "bg": "Графикът за прием 2027/2028 още не е публикуван; проверете официалната страница преди кандидатстване.", "en": "The 2027/2028 schedule has not yet been published; check the official page before applying." }
+    }
+  },
+  "programs": [
+    { "name": { "bg": "Автоматика, роботика и компютърни управляващи системи", "en": "Automation, Robotics and Computer Control Systems" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Електроенергетика и електрообзавеждане", "en": "Electrical Power Engineering and Electrical Equipment" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Компютърни системи и технологии", "en": "Computer Systems and Technologies" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Софтуерно и компютърно инженерство", "en": "Software and Computer Engineering" }, "degree": "bachelor", "forms": ["full-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Комуникационни технологии и киберсигурност", "en": "Communication Technologies and Cybersecurity" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Промишлена и автомобилна електроника", "en": "Industrial and Automotive Electronics" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Дизайн, техника и технологии в текстила", "en": "Design, Engineering and Textile Technologies" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Компютърни технологии в машиностроенето", "en": "Computer Technologies in Mechanical Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Мехатроника", "en": "Mechatronics" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Индустриални топлинни и газови системи", "en": "Industrial Thermal and Gas Systems" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Технология на материалите и материалознание", "en": "Materials Technology and Materials Science" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Компютърен дизайн", "en": "Computer Design" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" },
+    { "name": { "bg": "Техническа безопасност", "en": "Technical Safety" }, "degree": "bachelor", "forms": ["full-time"], "years": 4, "url": "https://www.tugab.bg/priem/bakalavarski-spetzialnosti" }
+    ,{ "name": { "bg": "Електроенергетика и електрообзавеждане", "en": "Electrical Power Engineering and Electrical Equipment" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Отоплителна, вентилационна, климатична и газова техника", "en": "Heating, Ventilation, Air-Conditioning and Gas Engineering" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Отопление, вентилация и климатизация на индустриални обекти", "en": "Heating, Ventilation and Air-Conditioning of Industrial Sites" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Текстилна техника и технологии", "en": "Textile Engineering and Technologies" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Технология на материалите и материалознание", "en": "Materials Technology and Materials Science" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Индустриален мениджмънт", "en": "Industrial Management" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Публична администрация", "en": "Public Administration" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Социални дейности", "en": "Social Work" }, "degree": "master", "forms": ["full-time", "part-time"], "years": 1, "url": "https://www.tugab.bg/priem/magistarski-spetzialnosti" }
+    ,{ "name": { "bg": "Строителна механика, съпротивление на материалите", "en": "Structural Mechanics and Strength of Materials" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.tugab.bg/priem/doktorski-programi" }
+    ,{ "name": { "bg": "Микроелектроника", "en": "Microelectronics" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.tugab.bg/priem/doktorski-programi" }
+    ,{ "name": { "bg": "Електронизация", "en": "Electronic Systems" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.tugab.bg/priem/doktorski-programi" }
+    ,{ "name": { "bg": "Автоматизирани системи за обработка на информация и управление", "en": "Automated Information Processing and Control Systems" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.tugab.bg/priem/doktorski-programi" }
+    ,{ "name": { "bg": "Организация и управление на социалните дейности", "en": "Organisation and Management of Social Work" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.tugab.bg/priem/doktorski-programi" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://www.tugab.bg/priem/kandidatstudentski-priem", "https://www.tugab.bg/priem/bakalavarski-spetzialnosti", "https://www.tugab.bg/images/ksp/2026/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B5%D0%B4.%20%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8%202026.pdf", "https://www.tugab.bg/za-nas/tehnicheski-kolezh-lovech"]
+}

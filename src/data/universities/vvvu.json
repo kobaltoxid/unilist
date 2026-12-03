@@ -1,0 +1,775 @@
+{
+  "name": "Висше военновъздушно училище „Георги Бенковски“",
+  "nameEn": "Georgi Benkovski Air Force Academy",
+  "shortName": "ВВВУ",
+  "shortNameEn": "Air Force Academy",
+  "type": "public",
+  "city": "dolna-mitropolia",
+  "branchCities": ["pleven"],
+  "branches": [
+    {
+      "bg": "Плевен (обучение по граждански специалности, изпити и записване)",
+      "en": "Pleven (civilian programs, exams and enrolment)"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Св. Св. Кирил и Методий“ 1, 5855 Долна Митрополия",
+    "en": "1 Sv. Sv. Kiril i Metodiy St., 5855 Dolna Mitropolia"
+  },
+  "website": "https://www.af-acad.bg",
+  "admissionsUrl": "https://www.af-acad.bg/cadets_admission",
+  "applyOnlineUrl": "https://www.af-acad.bg/speciality/candidates/register-cadet",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Приемна комисия (курсанти и студенти)",
+        "en": "Admissions (cadets and students)"
+      },
+      "phones": [
+        "0882 347 791"
+      ],
+      "email": "priemvvvu@af-acad.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:30",
+        "to": "16:00",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Централа",
+        "en": "Main line"
+      },
+      "phones": [
+        "064 837 217"
+      ],
+      "email": "info@af-acad.bg"
+    },
+    {
+      "label": {
+        "bg": "Връзки с обществеността",
+        "en": "Public relations"
+      },
+      "phones": [
+        "0884 716 755"
+      ],
+      "email": "VVVU@af-acad.bg"
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://www.af-acad.bg/cadets_admission",
+      "programsUrl": "https://www.af-acad.bg/academia_bachelor_and_master_degree",
+      "deadline": {
+        "date": "2026-07-30",
+        "note": {
+          "bg": "Редовен прием за студенти в гражданските специалности.",
+          "en": "Regular student intake for civilian programs."
+        },
+        "sourceUrl": "https://www.af-acad.bg/students_admission"
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Курсанти 2027: подаване на документи",
+            "en": "Cadets 2027: submitting documents"
+          },
+          "date": "08.12.2026 – 01.04.2027"
+        },
+        {
+          "label": {
+            "bg": "Курсанти 2027: общообразователен тест, тест по английски, психологическо изследване (ИКАО, Плевен)",
+            "en": "Cadets 2027: general education test, English test, psychological assessment (Pleven)"
+          },
+          "date": "25.01 – 16.04.2027"
+        },
+        {
+          "label": {
+            "bg": "Курсанти 2027: медицинско и психологическо изследване – пилоти и ръководители на полети (ВМА, София)",
+            "en": "Cadets 2027: medical and psychological assessment for pilots and flight controllers (Sofia)"
+          },
+          "date": {
+            "bg": "22–26.02 и 29.03–02.04.2027",
+            "en": "22–26.02 and 29.03–02.04.2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Курсанти 2027: медицинско и психологическо изследване – наземни специализации (ВМА, София)",
+            "en": "Cadets 2027: medical and psychological assessment for ground specialisations (Sofia)"
+          },
+          "date": "08.02 – 02.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026/2027: ранен прием",
+            "en": "Students 2026/2027: early admission"
+          },
+          "date": "05.01 – 09.04.2026"
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026/2027: редовен прием",
+            "en": "Students 2026/2027: regular admission"
+          },
+          "date": "14.04 – 30.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026/2027: първо класиране",
+            "en": "Students 2026/2027: first ranking"
+          },
+          "date": "07.08.2026"
+        },
+        {
+          "label": {
+            "bg": "Студенти 2026/2027: второ класиране",
+            "en": "Students 2026/2027: second ranking"
+          },
+          "date": "21.08.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление за кандидатстване и състезателен картон (по образец)",
+          "en": "Application form and competition card (on the school's templates)"
+        },
+        {
+          "bg": "Копие от диплома за средно образование",
+          "en": "Copy of the secondary school diploma"
+        },
+        {
+          "bg": "Копие от акт за раждане, автобиография",
+          "en": "Copy of the birth certificate and a CV"
+        },
+        {
+          "bg": "Удостоверение от центъра за психично здраве",
+          "en": "Certificate from the regional mental health centre"
+        },
+        {
+          "bg": "Декларации (без образувани наказателни производства, без дисциплинарно уволнение, само българско гражданство, не се обучава в държавна субсидирана специалност, данъчна, за лични данни)",
+          "en": "Declarations (no pending criminal proceedings, no disciplinary dismissal, Bulgarian citizenship only, no state-funded study elsewhere, tax procedure, personal data)"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване и опис на документите",
+          "en": "Proof of payment of the application fee and a document inventory"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Общообразователен тест (или ДЗИ по математика)",
+          "en": "General education test (or the state matriculation exam in mathematics)"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "Физическа подготовка по Единния армейски тест",
+          "en": "Physical fitness under the Unified Army Test"
+        },
+        {
+          "bg": "Тест по английски език; медицински и психологически изследвания",
+          "en": "English test; medical and psychological assessments"
+        }
+      ],
+      "scoring": {
+        "bg": "Курсанти: оценка от общообразователния тест (или ДЗИ по математика) × 3,5 + ДЗИ по български език × 1 + физическа подготовка × 1 (плюс до 6 бонус точки); отрицателен резултат от теста по английски отнема 0,5 точки. Студенти (2026/2027): 2 × общообразователен тест + ДЗИ по български + оценка по профилиращ предмет.",
+        "en": "Cadets: general education test (or mathematics matriculation exam) × 3.5 + Bulgarian matriculation exam × 1 + physical fitness × 1 (plus up to 6 bonus points); a failed English test subtracts 0.5 points. Students (2026/2027): 2 × general education test + Bulgarian matriculation exam + the grade in the profile subject."
+      },
+      "fees": [
+        {
+          "bg": "Кандидатстване на курсанти: 40 евро за всички изпити, 20 евро за всеки допълнителен изпит",
+          "en": "Cadet applicants: 40 euro for all exams, 20 euro for each additional exam"
+        },
+        {
+          "bg": "Кандидатстване на студенти (2026/2027): 20 евро; такса за семестър: 225 евро държавна поръчка, 825 евро платено редовно, 425 евро платено задочно",
+          "en": "Student applicants (2026/2027): 20 euro; per semester: 225 euro state-funded, 825 euro fee-paying full-time, 425 euro fee-paying part-time"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Диплома за средно образование",
+          "en": "Secondary school diploma"
+        },
+        {
+          "bg": "Платежни документи (15 евро комплект, 10 евро библиотека, 225 евро семестриална такса)",
+          "en": "Payment receipts (15 euro enrolment package, 10 euro library, 225 euro semester fee)"
+        },
+        {
+          "bg": "Снимки и копие от личната карта",
+          "en": "Photos and a copy of the ID card"
+        }
+      ],
+      "notes": {
+        "bg": "Курсантите са граждански лица, приети за 4-годишно обучение във военно училище; за 2026/2027 ВВВУ има 66 места за курсанти (заповед на министъра на отбраната ОХ-41/19.01.2026 г.).",
+        "en": "Cadets are civilians admitted to a 4-year course at a military school; for 2026/2027 the Academy has 66 cadet places (Minister of Defence order ОХ-41 of 19 January 2026)."
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2027-04-01",
+          "note": {
+            "bg": "Ранен прием за курсанти за 2027/2028 г.",
+            "en": "Early cadet admission for 2027/2028."
+          },
+          "sourceUrl": "https://www.af-acad.bg/cadets_admission"
+        }
+      ],
+      "campaign": "2026/2027"
+    },
+    "master": {
+      "url": "https://www.af-acad.bg/master_admission",
+      "programsUrl": "https://www.af-acad.bg/academia_bachelor_and_master_degree",
+      "deadline": {
+        "date": "2026-09-04",
+        "note": {
+          "bg": "Задочна форма, прием 2026/2027",
+          "en": "Part-time, 2026/2027 intake"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": "16.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване и плащане на първия семестър",
+            "en": "Enrolment and first-semester payment"
+          },
+          "date": "21.09 – 24.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до ректора",
+          "en": "Application to the rector"
+        },
+        {
+          "bg": "Диплома или удостоверение за успеха и държавните изпити",
+          "en": "Diploma or a certificate of the average grade and state exams"
+        },
+        {
+          "bg": "Декларация за съгласие за обработка на лични данни",
+          "en": "Personal data consent declaration"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване",
+          "en": "Proof of payment of the application fee"
+        }
+      ],
+      "scoring": {
+        "bg": "Класиране по успех от предишната степен.",
+        "en": "Ranking by the average grade of the previous degree."
+      },
+      "fees": [
+        {
+          "bg": "Кандидатстване: 20 евро",
+          "en": "Application: 20 euro"
+        },
+        {
+          "bg": "Годишна такса 2026/2027 (задочно, платено): 850 евро",
+          "en": "Annual tuition 2026/2027 (part-time, fee-paying): 850 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Завършено висше образование с успех най-малко „добър“. Страницата дава две различни периоди за записване (21–24.09 и 23–30.09.2026); потвърдете в училището.",
+        "en": "A completed higher education degree with at least a Good grade is required. The pages give two different enrolment periods (21–24 and 23–30 September 2026), so confirm with the school."
+      },
+      "campaign": "2026/2027"
+    },
+    "doctor": {
+      "url": "https://www.af-acad.bg/phd_admission",
+      "programsUrl": "https://www.af-acad.bg/phd_admission",
+      "notes": {
+        "bg": "На страницата няма публикувана обява с срок за кандидатстване; обявите са в раздел „Обяви“.",
+        "en": "The page has no announcement with an application deadline; announcements are in the Announcements section."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/av_el_bak"
+    },
+    {
+      "name": {
+        "bg": "Въздухоплавателни средства и авиационни двигатели",
+        "en": "Aircraft and Aviation Engines"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/vs_ad"
+    },
+    {
+      "name": {
+        "bg": "Роботехнически авиационни системи",
+        "en": "Robotic Aviation Systems"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/rt_as"
+    },
+    {
+      "name": {
+        "bg": "Автоматика, информационна и управляваща техника",
+        "en": "Automation, Information and Control Equipment"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/aiut_bak"
+    },
+    {
+      "name": {
+        "bg": "Авиационен мениджмънт",
+        "en": "Aviation Management"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/av_management",
+      "notes": {
+        "bg": "Задочна форма; групата се сформира при поне 10 записани студенти.",
+        "en": "Part-time; the group is formed only with at least 10 enrolled students."
+      }
+    },
+    {
+      "name": {
+        "bg": "Авиационни електронни системи за управление на въздушното движение",
+        "en": "Aviation Electronic Systems for Air Traffic Control"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://www.af-acad.bg/bach/aesuvd_bak",
+      "notes": {
+        "bg": "Не е в списъка за прием 2026/2027 на страницата за прием на студенти.",
+        "en": "Not in the 2026/2027 intake list on the student admissions page."
+      }
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Летец-пилот",
+        "en": "Cadets: Pilot"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 22 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 22 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Ръководител на полети (Щурман-УВД)",
+        "en": "Cadets: Flight Controller (Navigator, Air Traffic Control)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 5 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 5 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Радиоелектронно оборудване на летателни апарати",
+        "en": "Cadets: Radio-electronic Equipment of Aircraft"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 5 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 5 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Летателни апарати и авиационни двигатели",
+        "en": "Cadets: Aircraft and Aviation Engines"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 6 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 6 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Авиационно въоръжение",
+        "en": "Cadets: Aviation Armament"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 5 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 5 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Комуникационни, информационни и навигационни системи",
+        "en": "Cadets: Communication, Information and Navigation Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 5 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 5 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Авиационни, електроприборни и автоматични системи",
+        "en": "Cadets: Aviation, Electrical Instrument and Automatic Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 6 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 6 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Логистика на формированията от Военновъздушните сили",
+        "en": "Cadets: Logistics of Air Force Formations"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 5 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 5 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Курсанти: Системи за въздушно наблюдение, разузнаване и контрол",
+        "en": "Cadets: Air Surveillance, Reconnaissance and Control Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Специализация от специалността „Организация и управление на военни формирования на тактическо ниво“ (професионално направление „Военно дело“); 7 места за 2026/2027 за граждански лица. Само за български граждани.",
+        "en": "Specialisation of the programme Organisation and Management of Military Formations at the Tactical Level (professional field Military Affairs); 7 places for civilians in 2026/2027. Bulgarian citizens only."
+      },
+      "url": "https://www.af-acad.bg/cadets_admission"
+    },
+    {
+      "name": {
+        "bg": "Космическо инженерство и технологии",
+        "en": "Space Engineering and Technologies"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/mast_aerosp_eng_tech"
+    },
+    {
+      "name": {
+        "bg": "Авиационен мениджмънт",
+        "en": "Aviation Management"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/mast_av_management"
+    },
+    {
+      "name": {
+        "bg": "Аерокосмическа техника",
+        "en": "Aerospace Equipment"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/aerospace_equipment"
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/electro_master"
+    },
+    {
+      "name": {
+        "bg": "Автоматика, информационна и управляваща техника",
+        "en": "Automation, Information and Control Equipment"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/aiut_master"
+    },
+    {
+      "name": {
+        "bg": "Авиационно въоръжение",
+        "en": "Aviation Armament"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/armament_master"
+    },
+    {
+      "name": {
+        "bg": "Въоръжение и боеприпаси",
+        "en": "Armament and Ammunition"
+      },
+      "faculty": {
+        "bg": "Факултет „Авиационен“",
+        "en": "Aviation Faculty"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 1,
+      "notes": {
+        "bg": "Само задочна форма, 1 година; за завършили висше образование с успех най-малко „добър“.",
+        "en": "Part-time only, 1 year; for graduates with a grade of at least Good."
+      },
+      "url": "https://www.af-acad.bg/master/armament_ammunition"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на въоръжените сили",
+        "en": "Organisation and Management of the Armed Forces"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.af-acad.bg/phd_admission"
+    },
+    {
+      "name": {
+        "bg": "Проектиране и конструиране на автоматични и пилотирани летателни апарати",
+        "en": "Design and Construction of Automatic and Piloted Aircraft"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.af-acad.bg/phd_admission"
+    },
+    {
+      "name": {
+        "bg": "Технология за производство на летателни апарати",
+        "en": "Aircraft Manufacturing Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.af-acad.bg/phd_admission"
+    },
+    {
+      "name": {
+        "bg": "Радиолокация и радионавигация",
+        "en": "Radar and Radio Navigation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.af-acad.bg/phd_admission"
+    },
+    {
+      "name": {
+        "bg": "Радиоелектронни и комуникационни системи в авиацията",
+        "en": "Radio-electronic and Communication Systems in Aviation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.af-acad.bg/phd_admission"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.af-acad.bg/cadets_admission",
+    "https://www.af-acad.bg/students_admission",
+    "https://www.af-acad.bg/master_admission",
+    "https://www.af-acad.bg/phd_admission",
+    "https://www.af-acad.bg/academia_bachelor_and_master_degree",
+    "https://www.af-acad.bg/admission_time",
+    "https://www.mod.bg/documents/6971de7379af1_20261901_OX41.pdf"
+  ]
+}

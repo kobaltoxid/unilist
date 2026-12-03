@@ -1,0 +1,188 @@
+{
+  "name": "Военна академия „Георги Стойков Раковски“",
+  "nameEn": "Georgi Stoykov Rakovski National Defence College",
+  "shortName": "ВА „Г. С. Раковски“",
+  "shortNameEn": "Rakovski Defence Academy",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Евлоги и Христо Георгиеви“ 82, 1504 София",
+    "en": "82 Evlogi and Hristo Georgievi Blvd., 1504 Sofia"
+  },
+  "website": "https://rndc.bg/",
+  "admissionsUrl": "https://rndc.bg/priem-na-studenti/",
+  "programs": [
+    {
+      "name": {
+        "bg": "Стратегическо ръководство на отбраната и въоръжените сили",
+        "en": "Strategic Leadership of Defence and the Armed Forces"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://mod.bg/documents/69ce6c0ae55ce_20260331_OX315.pdf"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на военни формирования на оперативно ниво",
+        "en": "Organization and Management of Military Formations at Operational Level"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://mod.bg/documents/69ef291242b36_20260427_Zapoved_dopuskane_KShtF_VA.pdf"
+    },
+    {
+      "name": {
+        "bg": "Сигурност и отбрана",
+        "en": "Security and Defence"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://rndc.bg/wp-content/uploads/2026/03/бакалаври-2026-2027_new.pdf"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност",
+        "en": "Cybersecurity"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://rndc.bg/wp-content/uploads/2026/03/бакалаври-2026-2027_new.pdf"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на корпоративната сигурност",
+        "en": "Organisation and Management of Corporate Security"
+      },
+      "degree": "master",
+      "forms": [
+        "part-time"
+      ],
+      "years": 2,
+      "url": "https://rndc.bg/wp-content/uploads/2026/03/ОУКС-2026-2027.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автоматизирани системи за обработка на информация и управление",
+        "en": "Automated Information Processing and Control Systems"
+      },
+      "degree": "doctor",
+      "url": "https://rndc.bg/doktor/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Комуникационни мрежи и системи",
+        "en": "Communication Networks and Systems"
+      },
+      "degree": "doctor",
+      "url": "https://rndc.bg/doktor/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Военноисторически аспекти на националната сигурност",
+        "en": "Military History Aspects of National Security"
+      },
+      "degree": "doctor",
+      "url": "https://rndc.bg/doktor/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Организация и управление извън сферата на материалното производство (по отрасли)",
+        "en": "Organisation and Management Outside the Production Sector"
+      },
+      "degree": "doctor",
+      "url": "https://rndc.bg/doktor/",
+      "forms": []
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://armymedia.bg/wp-content/uploads/2026/01/%D0%9C%D0%97_%D0%9E%D0%A5-1206-30.12.25_%D0%92%D0%90_%D0%A1%D0%BB%D1%83%D1%88%D0%B0%D1%82%D0%B5%D0%BB%D0%B826-27.pdf",
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://rndc.bg/",
+    "https://rndc.bg/wp-content/uploads/2026/03/бакалаври-2026-2027_new.pdf",
+    "https://rndc.bg/priem-na-studenti/",
+    "https://rndc.bg/priem-bakalavri/",
+    "https://rndc.bg/studenti/",
+    "https://rndc.bg/wp-content/uploads/2026/03/ОУКС-2026-2027.pdf",
+    "https://rndc.bg/phd_students_rndc_aug26/",
+    "https://rndc.bg/doktor/"
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://rndc.bg/priem-bakalavri/",
+      "programsUrl": "https://rndc.bg/wp-content/uploads/2026/03/бакалаври-2026-2027_new.pdf"
+    },
+    "master": {
+      "url": "https://rndc.bg/studenti/",
+      "programsUrl": "https://rndc.bg/wp-content/uploads/2026/03/ОУКС-2026-2027.pdf",
+      "deadline": {
+        "date": "2026-08-21",
+        "note": {
+          "bg": "Корпоративна сигурност, редовен конкурсен изпит за държавна поръчка.",
+          "en": "Corporate Security, regular entrance exam for state-funded places."
+        },
+        "sourceUrl": "https://rndc.bg/wp-content/uploads/2026/03/ОУКС-2026-2027.pdf"
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2026-08-28",
+          "note": {
+            "bg": "Корпоративна сигурност, платен прием по документи.",
+            "en": "Corporate Security, fee-paying admission based on documents."
+          },
+          "sourceUrl": "https://rndc.bg/wp-content/uploads/2026/03/ОУКС-2026-2027.pdf"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://rndc.bg/phd_students_rndc_aug26/",
+      "programsUrl": "https://rndc.bg/doktor/",
+      "deadline": {
+        "date": "2026-05-29",
+        "note": {
+          "bg": "Обявата е за местата по проекта „Докторантско училище“.",
+          "en": "This call covers places funded by the Doctoral School project."
+        },
+        "project": false
+      }
+    }
+  },
+  "applyOnlineUrl": "https://rndc.bg/studenti/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Бакалаври",
+        "en": "Undergraduate admissions"
+      },
+      "phones": [
+        "02 9226 572"
+      ],
+      "email": "ucheben-bakalavar@rndc.bg"
+    },
+    {
+      "label": {
+        "bg": "Магистри",
+        "en": "Postgraduate admissions"
+      },
+      "phones": [
+        "02 9226 574"
+      ],
+      "email": "ucheben-magistar@rndc.bg"
+    }
+  ]
+}

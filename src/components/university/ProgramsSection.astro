@@ -1,0 +1,64 @@
+---
+import { degrees, type University } from '../../data/schema';
+import { translateMessage, localizeText, languageName, degreeLabel, formLabel, type Language } from '../../i18n';
+
+interface Props {
+  programs: University['programs'];
+  lang: Language;
+}
+
+const { programs, lang } = Astro.props;
+const groups = degrees.map((degree) => {
+  const degreePrograms = programs.filter((program) => program.degree === degree);
+  return { degree, faculties: groupProgramsByFaculty(degreePrograms), count: degreePrograms.length };
+}).filter((group) => group.count > 0);
+
+function groupProgramsByFaculty(degreePrograms: University['programs']) {
+  const programsByFaculty = new Map<string, University['programs']>();
+  const defaultFaculty = translateMessage(lang, 'otherFaculty');
+
+  for (const program of degreePrograms) {
+    const faculty = localizeText(program.faculty, lang) || defaultFaculty;
+    const facultyPrograms = programsByFaculty.get(faculty);
+    if (facultyPrograms) facultyPrograms.push(program);
+    else programsByFaculty.set(faculty, [program]);
+  }
+  return [...programsByFaculty];
+}
+---
+<section class="section">
+  <h2>{translateMessage(lang, 'programsHeading', { count: programs.length })}</h2>
+  {groups.length > 1 && (
+    <p class="jump" data-pagefind-ignore>
+      {groups.map((group) => <a href={`#${group.degree}`}>{localizeText(degreeLabel[group.degree], lang)} ({group.count})</a>)}
+    </p>
+  )}
+  {programs.length === 0 && <p class="empty">{translateMessage(lang, 'noProgramsYet')}</p>}
+  {groups.map((group) => (
+    <div class="degree-block" id={group.degree}>
+      <h3>{localizeText(degreeLabel[group.degree], lang)} ({group.count})</h3>
+      {group.faculties.map(([faculty, facultyPrograms]) => (
+        <details class="faculty-block" open={group.count <= 40}>
+          <summary>{faculty} <span class="meta">({facultyPrograms.length})</span></summary>
+          <table>
+            <thead><tr><th>{translateMessage(lang, 'colProgram')}</th><th>{translateMessage(lang, 'colForm')}</th><th>{translateMessage(lang, 'colYears')}</th><th>{translateMessage(lang, 'colExams')}</th></tr></thead>
+            <tbody>
+              {facultyPrograms.map((program) => (
+                <tr>
+                  <td>
+                    {program.url ? <a href={program.url} rel="noopener">{localizeText(program.name, lang)}</a> : localizeText(program.name, lang)}
+                    {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
+                    {program.notes && <div class="meta">{localizeText(program.notes, lang)}</div>}
+                  </td>
+                  <td>{program.forms.length > 0 ? program.forms.map((form) => localizeText(formLabel[form], lang)).join(', ') : '—'}</td>
+                  <td>{program.years ?? '—'}</td>
+                  <td>{program.exams.length > 0 ? program.exams.map((exam) => localizeText(exam, lang)).join('; ') : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </details>
+      ))}
+    </div>
+  ))}
+</section>

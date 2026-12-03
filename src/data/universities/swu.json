@@ -1,0 +1,4736 @@
+{
+  "name": "Югозападен университет „Неофит Рилски“",
+  "nameEn": "South-West University \"Neofit Rilski\"",
+  "shortName": "ЮЗУ",
+  "shortNameEn": "SWU",
+  "type": "public",
+  "city": "blagoevgrad",
+  "branches": [],
+  "address": {
+    "bg": "ул. „Иван Михайлов“ 66, 2700 Благоевград",
+    "en": "66 Ivan Mihailov St., 2700 Blagoevgrad"
+  },
+  "website": "https://www.swu.bg",
+  "admissionsUrl": "https://www.swu.bg/bg/prospectivestbg",
+  "applyOnlineUrl": "https://ksk.swu.bg/WebClient/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Кандидатстудентски информационен център (прием след средно образование)",
+        "en": "Applicant information (admission after secondary school)"
+      },
+      "phones": [
+        "073 588 546",
+        "0886 700 885"
+      ],
+      "email": "info@swu.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:00",
+        "to": "17:00",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Прием в магистърски програми (информация за свободни места)",
+        "en": "Master's admissions (information on available places)"
+      },
+      "phones": [
+        "073 588 524"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Прием на докторанти (Ректорат, стая 106)",
+        "en": "PhD admissions (Rectorate, room 106)"
+      },
+      "phones": [
+        "073 588 566"
+      ],
+      "room": {
+        "bg": "Ректорат, стая 106",
+        "en": "Rectorate, room 106"
+      }
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse",
+      "programsUrl": "https://www.swu.bg/bg/prospectivestbg/admse/82-bprogrammescat/101-bprogramsbgart",
+      "deadline": {
+        "date": "2026-07-05",
+        "note": {
+          "bg": "Подаване на документи на място до 5 юли 2026 г.; онлайн през ksk.swu.bg до 3 юли 2026 г.",
+          "en": "Documents in person until 5 July 2026; online at ksk.swu.bg until 3 July 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи за класиране (на място)",
+            "en": "Submitting documents for ranking (in person)"
+          },
+          "date": "15.06 – 05.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи за класиране (онлайн)",
+            "en": "Submitting documents for ranking (online)"
+          },
+          "date": "15.06 – 03.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": "10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след първо класиране",
+            "en": "Enrolment after the first ranking"
+          },
+          "date": "11.07 – 16.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Второ класиране",
+            "en": "Second ranking"
+          },
+          "date": "17.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след второ класиране",
+            "en": "Enrolment after the second ranking"
+          },
+          "date": "18.07 – 22.07.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Комплект документи за кандидатстване (по образец)",
+          "en": "Application set of documents (on the university form)"
+        },
+        {
+          "bg": "Оригинал и копие на дипломата за завършено средно образование",
+          "en": "Original and copy of the secondary school diploma"
+        },
+        {
+          "bg": "Декларация, че кандидатът не се обучава в държавна субсидирана специалност (не се попълва от завършващите през годината на кандидатстване и от кандидатстващите само срещу заплащане)",
+          "en": "Declaration that the applicant is not studying a state-subsidised programme (not required from this year's school leavers or applicants for fee-paying places only)"
+        },
+        {
+          "bg": "Удостоверение за признато средно образование от чужбина (при нужда)",
+          "en": "Certificate of recognition of secondary education obtained abroad (if applicable)"
+        },
+        {
+          "bg": "Удостоверения от олимпиади и състезания (по желание)",
+          "en": "Certificates from olympiads and competitions (optional)"
+        },
+        {
+          "bg": "Удостоверение за завършен първи гимназиален етап (за завършилите през 2022 г. и след това)",
+          "en": "Certificate of completed first stage of upper secondary education (for graduates from 2022 onwards)"
+        },
+        {
+          "bg": "Удостоверение за положен държавен зрелостен изпит",
+          "en": "Certificate of the state matriculation exam taken"
+        },
+        {
+          "bg": "Документ за платена такса за участие в класирането",
+          "en": "Proof of payment of the ranking participation fee"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсни изпити, организирани от университета",
+          "en": "Entrance exams organised by the university"
+        },
+        {
+          "bg": "Резултати от държавни зрелостни изпити, валидни за специалността (положени след 2008 г.)",
+          "en": "State matriculation exam results valid for the programme (taken after 2008)"
+        },
+        {
+          "bg": "Оценки от конкурсни изпити, положени през 2026 г. в други акредитирани висши училища",
+          "en": "Entrance exam grades obtained in 2026 at other accredited universities"
+        },
+        {
+          "bg": "Специалностите в изкуствата и спорта имат практически изпити (виж справочника)",
+          "en": "Arts and sport programmes have practical exams (see the applicant guide)"
+        }
+      ],
+      "scoring": {
+        "bg": "Начинът на образуване на бала е описан в документа „Балообразуване 2026“ и в справочника за кандидат-студенти.",
+        "en": "The way the score is calculated is described in the 2026 scoring document and in the applicant guide."
+      },
+      "enrollmentDocuments": [
+        {
+          "bg": "Документ за платена семестриална такса",
+          "en": "Proof of payment of the first-semester fee"
+        },
+        {
+          "bg": "Диплома за средно образование (оригинал и копие)",
+          "en": "Secondary school diploma (original and copy)"
+        },
+        {
+          "bg": "Лична карта",
+          "en": "ID card"
+        }
+      ],
+      "notes": {
+        "bg": "Кандидатстудентски справочник 2026/27: https://www.swu.bg/images/documents/regular/Spravochnik_26-27__WEB_new.pdf. Таксите са на страница „Годишни и административни такси“.",
+        "en": "Applicant guide 2026/27: https://www.swu.bg/images/documents/regular/Spravochnik_26-27__WEB_new.pdf. Fees are listed on the university's annual and administrative fees page."
+      }
+    },
+    "master": {
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg",
+      "programsUrl": "https://www.swu.bg/bg/prospectivestbg/admagbg/112-mpcat/302-magprogr",
+      "deadline": {
+        "date": "2026-09-18",
+        "note": {
+          "bg": "Основен прием за зимен семестър 2026/2027; допълнителен прием за завършили Педагогика до 1 октомври 2026 г.",
+          "en": "Main intake for the winter semester 2026/2027; additional intake for Pedagogy graduates until 1 October 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи при секретаря на факултета",
+            "en": "Submitting documents to the faculty secretary"
+          },
+          "date": "24.08 – 18.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Класиране по факултети",
+            "en": "Rankings by faculty"
+          },
+          "date": {"bg": "до 28.09.2026", "en": "until 28.09.2026"}
+        },
+        {
+          "label": {
+            "bg": "Записване на класираните",
+            "en": "Enrolment of ranked applicants"
+          },
+          "date": "29.09 – 02.10.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление по образец",
+          "en": "Application form"
+        },
+        {
+          "bg": "Оригинал и копие на дипломата за висше образование (или академична справка, ако дипломата не е издадена)",
+          "en": "Original and copy of the higher education diploma (or an academic transcript if the diploma is not yet issued)"
+        },
+        {
+          "bg": "Такса за кандидатстване 15 евро",
+          "en": "Application fee of 15 euro"
+        },
+        {
+          "bg": "Такса за конкурсен изпит 15 евро (когато има изпит)",
+          "en": "Entrance exam fee of 15 euro (where there is an exam)"
+        },
+        {
+          "bg": "Удостоверение за признаване на висше образование от чужбина (при нужда)",
+          "en": "Recognition certificate for higher education obtained abroad (if applicable)"
+        },
+        {
+          "bg": "Свидетелство за професионална квалификация „учител“ (за специалностите, които го изискват)",
+          "en": "Teacher professional qualification certificate (for programmes that require it)"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсни изпити по магистърски програми (английски, руски, гръцки език; хореографска миниатюра; интервю за психология)",
+          "en": "Entrance exams for master's programmes (English, Russian, Greek; choreographic miniature; interview for psychology)"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване 15 евро и такса за конкурсен изпит 15 евро",
+          "en": "Application fee 15 euro and entrance exam fee 15 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Студентска книжка, лична карта, именник, декларация за здравно осигуряване",
+          "en": "Student record book, ID card, grade book, health insurance declaration"
+        },
+        {
+          "bg": "Документ за платена семестриална такса",
+          "en": "Proof of payment of the semester fee"
+        },
+        {
+          "bg": "4 снимки, формат 3/4",
+          "en": "4 photos, 3/4 format"
+        },
+        {
+          "bg": "Копие на дипломата",
+          "en": "Copy of the diploma"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd",
+      "programsUrl": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg",
+      "deadline": {
+        "date": "2026-10-28",
+        "note": {
+          "bg": "Два месеца след обнародването в „Държавен вестник“ бр. 79 от 28.08.2026 г.",
+          "en": "Two months after publication in State Gazette issue 79 of 28 August 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обнародване на обявата в „Държавен вестник“ бр. 79",
+            "en": "Announcement published in State Gazette issue 79"
+          },
+          "date": "28.08.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до Ректора (по образец)",
+          "en": "Application to the Rector (on the university form)"
+        },
+        {
+          "bg": "Автобиография (европейски образец)",
+          "en": "CV (European format)"
+        },
+        {
+          "bg": "Диплома за ОКС „магистър“ и приложението към нея (копие и оригинал)",
+          "en": "Master's diploma and its supplement (copy and original)"
+        },
+        {
+          "bg": "Удостоверение за признато висше образование (ако дипломата е от чужбина)",
+          "en": "Recognition certificate (if the diploma is from abroad)"
+        },
+        {
+          "bg": "Мотивационно писмо (свободен текст)",
+          "en": "Motivation letter (free text)"
+        },
+        {
+          "bg": "Медицинско свидетелство",
+          "en": "Medical certificate"
+        },
+        {
+          "bg": "Други документи за интересите и постиженията в научната област",
+          "en": "Other documents on interests and achievements in the research field"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за участие в конкурса 60 евро",
+          "en": "Competition application fee of 60 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Общо 72 места за 2026/2027: 66 редовна и 6 задочна форма. Документите се подават в стая 106, Ректорат.",
+        "en": "72 places in total for 2026/2027: 66 full-time and 6 part-time. Documents are submitted in room 106, Rectorate."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/83-bprogrammescat/2021-10-13-08-06-53/100-pnupbgart"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и чужд език",
+        "en": "Primary School Pedagogy and a Foreign Language"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/83-bprogrammescat/2021-10-13-08-06-53/102-nupchebgart"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика и чужд език",
+        "en": "Preschool Pedagogy and a Foreign Language"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/83-bprogrammescat/2021-10-13-08-06-53/103-ppchebgart"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/83-bprogrammescat/2021-10-13-08-06-53/104-socpbgart"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/83-bprogrammescat/2021-10-13-08-06-53/105-sppedbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по математика, информатика и информационни технологии",
+        "en": "Pedagogy of Teaching Mathematics, Informatics and Information Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/108-pomiitbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по Български език и чужд език (английски, руски, гръцки, китайски)",
+        "en": "Pedagogy of Teaching Bulgarian and a Foreign Language (English, Russian, Greek, Chinese)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/109-pobechebgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по изобразително изкуство",
+        "en": "Pedagogy of Teaching Fine Arts"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/111-poii2bgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на музикалното изкуствo",
+        "en": "Pedagogy of Music"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/112-pmibgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по технологии и предприемачество",
+        "en": "Pedagogy of Teaching Technologies and Entrepreneurship"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/113-potpbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по физика и математика",
+        "en": "Pedagogy of Teaching Physics and Mathematics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/114-pofmbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по химия и физика",
+        "en": "Pedagogy of Teaching Chemistry and Physics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/115-pohfbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по география и история",
+        "en": "Pedagogy of Teaching Geography and History"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/116-pogibgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по химия и човекът и природата",
+        "en": "Pedagogy of Teaching Chemistry and Man and Nature"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/2051-pohhnbgart"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт",
+        "en": "Physical Education and Sport"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/117-fvisbgart"
+    },
+    {
+      "name": {
+        "bg": "Техника, технологии и предприемачество",
+        "en": "Technology, Technologies and Entrepreneurship"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/84-bprogrammescat/edpedagogycat/118-pottpbgart"
+    },
+    {
+      "name": {
+        "bg": "Българска филология",
+        "en": "Bulgarian Philology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/119-bfbgart"
+    },
+    {
+      "name": {
+        "bg": "Английска филология",
+        "en": "English Philology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/120-anfbgart"
+    },
+    {
+      "name": {
+        "bg": "Приложна лингвистика (английски с немски, или френски, или руски, или гръцки)",
+        "en": "Applied Linguistics (English with German, French, Russian or Greek)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/121-prlingbgart"
+    },
+    {
+      "name": {
+        "bg": "Английски език и етнология",
+        "en": "English Language and Ethnology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/122-aeebgart"
+    },
+    {
+      "name": {
+        "bg": "Английски език: превод и комуникации",
+        "en": "English Language: Translation and Communications"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/123-aepkbgart"
+    },
+    {
+      "name": {
+        "bg": "Чужд език (руски, немски или френски и втори чужд език английски) и бизнес администрация",
+        "en": "Foreign Language (Russian, German or French, with English as second language) and Business Administration"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/85-bprogrammescat/philologycat/124-forlangbgart"
+    },
+    {
+      "name": {
+        "bg": "История",
+        "en": "History"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/86-bprogrammescat/hisarchcat/126-historyarchbgcat"
+    },
+    {
+      "name": {
+        "bg": "Архивистика и информационна сигурност",
+        "en": "Archival Studies and Information Security"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/86-bprogrammescat/hisarchcat/127-archisbgart"
+    },
+    {
+      "name": {
+        "bg": "История и археология",
+        "en": "History and Archaeology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/86-bprogrammescat/hisarchcat/128-iabgart"
+    },
+    {
+      "name": {
+        "bg": "Философия",
+        "en": "Philosophy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/87-bprogrammescat/philocat/129-philobgart"
+    },
+    {
+      "name": {
+        "bg": "Социология",
+        "en": "Sociology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/88-bprogrammescat/sankcat/130-socbgart"
+    },
+    {
+      "name": {
+        "bg": "Културология и културен мениджмънт",
+        "en": "Culturology and Cultural Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/88-bprogrammescat/sankcat/131-kkmbgart"
+    },
+    {
+      "name": {
+        "bg": "Култура и медии",
+        "en": "Culture and Media"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/88-bprogrammescat/sankcat/132-kmbgart"
+    },
+    {
+      "name": {
+        "bg": "Култура и културен туризъм",
+        "en": "Culture and Cultural Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/88-bprogrammescat/sankcat/133-kkturbgart"
+    },
+    {
+      "name": {
+        "bg": "Психология",
+        "en": "Psychology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/89-bprogrammescat/psybgcat/134-psybgart"
+    },
+    {
+      "name": {
+        "bg": "Международни отношения",
+        "en": "International Relations"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/91-bprogrammescat/polsccat/135-intrelbgart"
+    },
+    {
+      "name": {
+        "bg": "Политология",
+        "en": "Political Science"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/91-bprogrammescat/polsccat/136-polytbgcat"
+    },
+    {
+      "name": {
+        "bg": "Социални дейности",
+        "en": "Social Work"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/92-bprogrammescat/socactcat/137-socactbgart"
+    },
+    {
+      "name": {
+        "bg": "Връзки с обществеността",
+        "en": "Public Relations"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/93-bprogrammescat/okincat/138-vrobbgart"
+    },
+    {
+      "name": {
+        "bg": "Публична администрация",
+        "en": "Public Administration"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/94-bprogrammescat/admucat/139-pabgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес мениджмънт и предприемачество",
+        "en": "Business Management and Entrepreneurship"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/94-bprogrammescat/admucat/140-bmpbgart"
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и контрол",
+        "en": "Accounting and Control"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/95-bprogrammescat/economycat/141-acccbgart"
+    },
+    {
+      "name": {
+        "bg": "Финанси",
+        "en": "Finance"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/95-bprogrammescat/economycat/142-finbgart"
+    },
+    {
+      "name": {
+        "bg": "Международен бизнес",
+        "en": "International Business"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/95-bprogrammescat/economycat/144-intbusinessbgart"
+    },
+    {
+      "name": {
+        "bg": "Икономика на публичната сфера",
+        "en": "Public Sector Economics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/95-bprogrammescat/economycat/145-epsbgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес маркетинг и реклама",
+        "en": "Business Marketing and Advertising"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/95-bprogrammescat/economycat/146-bmabgart"
+    },
+    {
+      "name": {
+        "bg": "Туризъм",
+        "en": "Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/96-bprogrammescat/tourismcat/147-tourismbgart"
+    },
+    {
+      "name": {
+        "bg": "Устойчив туризъм",
+        "en": "Sustainable Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/96-bprogrammescat/tourismcat/148-susttourismbgart"
+    },
+    {
+      "name": {
+        "bg": "Физика",
+        "en": "Physics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/97-bprogrammescat/phncat/149-physicsbgart"
+    },
+    {
+      "name": {
+        "bg": "Оптични технологии",
+        "en": "Optical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/97-bprogrammescat/phncat/151-priloptbgart"
+    },
+    {
+      "name": {
+        "bg": "Медицинска физика",
+        "en": "Medical Physics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/97-bprogrammescat/phncat/891-mphysbgart"
+    },
+    {
+      "name": {
+        "bg": "Химия",
+        "en": "Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/98-bprogrammescat/chemcat/152-chemistrybgart"
+    },
+    {
+      "name": {
+        "bg": "Медицинска химия",
+        "en": "Medical Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/98-bprogrammescat/chemcat/153-medchembgart"
+    },
+    {
+      "name": {
+        "bg": "География и регионална политика",
+        "en": "Geography and Regional Policy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/99-bprogrammescat/earthcat/154-grpbgart"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/99-bprogrammescat/earthcat/155-ecobgart"
+    },
+    {
+      "name": {
+        "bg": "Териториално развитие и устойчива икономика",
+        "en": "Territorial Development and Sustainable Economy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/99-bprogrammescat/earthcat/1921-tdse"
+    },
+    {
+      "name": {
+        "bg": "Математика",
+        "en": "Mathematics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/100-bprogrammescat/mathcat/156-mathbgart"
+    },
+    {
+      "name": {
+        "bg": "Информатика",
+        "en": "Informatics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/101-bprogrammescat/ikncat/157-informathicsbgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни системи и технологии",
+        "en": "Information Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/101-bprogrammescat/ikncat/158-infstbgart"
+    },
+    {
+      "name": {
+        "bg": "Дизайн и технологии за облекло и текстил",
+        "en": "Clothing and Textile Design and Technology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/102-bprogrammescat/machinecat/159-mtmshbgart"
+    },
+    {
+      "name": {
+        "bg": "Приложни електронни системи",
+        "en": "Applied Electronic Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/103-bprogrammescat/eeacat/161-prilelsbgart"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/104-bprogrammescat/kktcat/162-kstbgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни и комуникационни технологии",
+        "en": "Information and Communication Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/104-bprogrammescat/kktcat/163-ictbgart"
+    },
+    {
+      "name": {
+        "bg": "Интелигентни бизнес системи и логистика",
+        "en": "Intelligent Business Systems and Logistics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет; Стопански факултет",
+        "en": "Faculty of Engineering; Faculty of Economics"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/104-bprogrammescat/kktcat/1698-intbslogbach"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/105-bprogrammescat/phealthcat/164-kinesybgart"
+    },
+    {
+      "name": {
+        "bg": "Логопедия",
+        "en": "Speech Therapy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/105-bprogrammescat/phealthcat/165-logopbgart"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nurse"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/106-bprogrammescat/hcarescat/166-nursebgart"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwife"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/106-bprogrammescat/hcarescat/167-midwifebgart"
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Physician Assistant"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/106-bprogrammescat/hcarescat/2258-docasisbga"
+    },
+    {
+      "name": {
+        "bg": "Спорт",
+        "en": "Sport"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/107-bprogrammescat/sportcat/168-sportbgart"
+    },
+    {
+      "name": {
+        "bg": "Мода",
+        "en": "Fashion"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/108-bprogrammescat/iicat/169-fashionbgart"
+    },
+    {
+      "name": {
+        "bg": "Българска народна хореография",
+        "en": "Bulgarian Folk Choreography"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/109-bprogrammescat/mticat/170-bnhbgart"
+    },
+    {
+      "name": {
+        "bg": "Съвременна хореография",
+        "en": "Contemporary Choreography"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/109-bprogrammescat/mticat/171-modernchbgart"
+    },
+    {
+      "name": {
+        "bg": "Изпълнителско изкуство (Народни инструменти или народно пеене)",
+        "en": "Performing Arts (Folk Instruments or Folk Singing)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/109-bprogrammescat/mticat/172-pergartsbgart"
+    },
+    {
+      "name": {
+        "bg": "Изпълнителско изкуство (поп и джаз)",
+        "en": "Performing Arts (Pop and Jazz)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/109-bprogrammescat/mticat/173-popjazzbgart"
+    },
+    {
+      "name": {
+        "bg": "Електронни технологии в музиката",
+        "en": "Electronic Technologies in Music"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/109-bprogrammescat/mticat/174-etmbgart"
+    },
+    {
+      "name": {
+        "bg": "Филмов и телевизионен монтаж",
+        "en": "Film and Television Editing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/110-bprogrammescat/tficat/175-filmtmbgart"
+    },
+    {
+      "name": {
+        "bg": "Актьорско майсторство",
+        "en": "Acting"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/110-bprogrammescat/tficat/176-actingbgart"
+    },
+    {
+      "name": {
+        "bg": "Филмова и телевизионна режисура",
+        "en": "Film and Television Directing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/110-bprogrammescat/tficat/177-ftvdirbgart"
+    },
+    {
+      "name": {
+        "bg": "Филмово и телевизионно операторство",
+        "en": "Film and Television Cinematography"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/110-bprogrammescat/tficat/178-cinemabgart"
+    },
+    {
+      "name": {
+        "bg": "Продуцентство в развлекателните индустрии и аудио-визуални изкуства",
+        "en": "Production in the Entertainment Industries and Audiovisual Arts"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/110-bprogrammescat/tficat/179-audiovbgart"
+    },
+    {
+      "name": {
+        "bg": "Национална сигурност",
+        "en": "National Security"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 4.0,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admse/111-bprogrammescat/nscat/180-nsbgart"
+    },
+    {
+      "name": {
+        "bg": "Образователен мениджмънт",
+        "en": "Educational Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/113-mpcat/tuocat/181-edmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогическо взаимодействие с деца с проблемно поведение",
+        "en": "Pedagogical Interaction with Children with Behavioural Problems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/182-pvdppbgart"
+    },
+    {
+      "name": {
+        "bg": "Социално-педагогическа превенция и консултиране",
+        "en": "Social-Pedagogical Prevention and Counselling"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/183-sppcbgart"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Pedagogy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/184-pnupmbgart"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика",
+        "en": "Preschool Pedagogy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/186-ppmbgart"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика",
+        "en": "Primary School Pedagogy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/187-nupmbgart"
+    },
+    {
+      "name": {
+        "bg": "Интеркултурно образование",
+        "en": "Intercultural Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/188-ikombgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии при обучение в начална училищна възраст",
+        "en": "Information Technologies in Primary School Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/189-itnuvmbgart"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Pedagogy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/191-spmbgart"
+    },
+    {
+      "name": {
+        "bg": "Социалнопедагогическа подкрепа и закрила на деца",
+        "en": "Social-Pedagogical Support and Protection of Children"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/114-mpcat/pedcat/192-sppzdmbgart"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт за изявени деца и ученици",
+        "en": "Physical Education and Sport for Talented Children and Students"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/193-fvsmbgart"
+    },
+    {
+      "name": {
+        "bg": "Музикално възпитание и обучение",
+        "en": "Music Education and Training"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/194-mvombgart"
+    },
+    {
+      "name": {
+        "bg": "Спортна анимация в училище",
+        "en": "Sports Animation at School"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/195-sambgart"
+    },
+    {
+      "name": {
+        "bg": "Педагогика и социален формат на изобразителните изкуства",
+        "en": "Pedagogy and Social Format of the Fine Arts"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/196-piimbgart"
+    },
+    {
+      "name": {
+        "bg": "Технологии на обучението по математика и информатика",
+        "en": "Technologies of Teaching Mathematics and Informatics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/197-tomimbgart"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт",
+        "en": "Physical Education and Sport"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/199-fvssmbgart"
+    },
+    {
+      "name": {
+        "bg": "Иновации в технологичното обучение и кариерно развитие",
+        "en": "Innovations in Technology Education and Career Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/115-mpcat/pofcat/2389-inncarmag"
+    },
+    {
+      "name": {
+        "bg": "Превод и съвременна англоезична литература",
+        "en": "Translation and Contemporary English-Language Literature"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/116-mpcat/philocatm/200-psalmbgart"
+    },
+    {
+      "name": {
+        "bg": "Филологически аспекти на работата в медиите",
+        "en": "Philological Aspects of Working in the Media"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/116-mpcat/philocatm/201-pharmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Българският език като чужд (преподаване на български език на чужденци и на български граждани с друг майчин език)",
+        "en": "Bulgarian as a Foreign Language (Teaching Bulgarian to Foreigners and to Bulgarian Citizens with Another Mother Tongue)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/116-mpcat/philocatm/203-bechmbgart"
+    },
+    {
+      "name": {
+        "bg": "Лингвистични аспекти на чуждоезиковото обучение (английски език)",
+        "en": "Linguistic Aspects of Foreign Language Teaching (English)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/116-mpcat/philocatm/204-laoambgart"
+    },
+    {
+      "name": {
+        "bg": "Английски език и междукултурно общуване",
+        "en": "English Language and Intercultural Communication"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/116-mpcat/philocatm/206-aemombgart"
+    },
+    {
+      "name": {
+        "bg": "Фолклористика и етнография",
+        "en": "Folklore Studies and Ethnography"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Филологически факултет",
+        "en": "Faculty of Philology"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/112-mpcat/2155-folklore-masters"
+    },
+    {
+      "name": {
+        "bg": "Архиви и музеи. Опазване на културното наследство в информационното общество",
+        "en": "Archives and Museums: Preservation of Cultural Heritage in the Information Society"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/117-mpcat/hacatm/207-aimmbgart"
+    },
+    {
+      "name": {
+        "bg": "История на българските земи в контекста на европейското развитие",
+        "en": "History of the Bulgarian Lands in the Context of European Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/117-mpcat/hacatm/208-ibermbgart"
+    },
+    {
+      "name": {
+        "bg": "Археология",
+        "en": "Archaeology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/117-mpcat/hacatm/209-archmbgart"
+    },
+    {
+      "name": {
+        "bg": "Нумизматика, експертиза и оценка на културно-исторически ценности",
+        "en": "Numismatics, Expertise and Valuation of Cultural and Historical Assets"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/117-mpcat/hacatm/210-nummbgart"
+    },
+    {
+      "name": {
+        "bg": "Философия",
+        "en": "Philosophy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/118-mpcat/philoscatm/211-philosmbgart"
+    },
+    {
+      "name": {
+        "bg": "Философия и психоанализа",
+        "en": "Philosophy and Psychoanalysis"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/118-mpcat/philoscatm/212-ppambgart"
+    },
+    {
+      "name": {
+        "bg": "Практическа философия",
+        "en": "Practical Philosophy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/118-mpcat/philoscatm/213-ppmbgart"
+    },
+    {
+      "name": {
+        "bg": "Социология и антропология на религията",
+        "en": "Sociology and Anthropology of Religion"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/214-sanrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Интернет, нови медии и култура",
+        "en": "Internet, New Media and Culture"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/215-inmcmbgart"
+    },
+    {
+      "name": {
+        "bg": "Медии, продуцентство и бизнес",
+        "en": "Media, Production and Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/216-mpbmbgart"
+    },
+    {
+      "name": {
+        "bg": "Социологически изследвания и политически маркетинг",
+        "en": "Sociological Research and Political Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/217-sipmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Културно наследство и културен туризъм",
+        "en": "Cultural Heritage and Cultural Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/218-cnctbgart"
+    },
+    {
+      "name": {
+        "bg": "Социален мениджмънт и публични комуникации",
+        "en": "Social Management and Public Communications"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/119-mpcat/sankcatm/219-smpcbgart"
+    },
+    {
+      "name": {
+        "bg": "Юридическа психология",
+        "en": "Legal Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/120-mpcat/psycatm/220-lpmbgart"
+    },
+    {
+      "name": {
+        "bg": "Психология на управлението",
+        "en": "Management Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/120-mpcat/psycatm/221-pmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Училищна психология",
+        "en": "School Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/120-mpcat/psycatm/222-scpbgart"
+    },
+    {
+      "name": {
+        "bg": "Криминална психология",
+        "en": "Criminal Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/120-mpcat/psycatm/223-crimpmbgart"
+    },
+    {
+      "name": {
+        "bg": "Клинична психология",
+        "en": "Clinical Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/120-mpcat/psycatm/224-kpmbgart"
+    },
+    {
+      "name": {
+        "bg": "Социални и културни политики в Европейския съюз",
+        "en": "Social and Cultural Policies in the European Union"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/121-mpcat/polscatm/225-skpesmbgart"
+    },
+    {
+      "name": {
+        "bg": "Югоизточна Европа в съвременните международни отношения",
+        "en": "South-East Europe in Contemporary International Relations"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/121-mpcat/polscatm/227-smombgart"
+    },
+    {
+      "name": {
+        "bg": "Европейска интеграция",
+        "en": "European Integration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/121-mpcat/polscatm/228-euimbgart"
+    },
+    {
+      "name": {
+        "bg": "Гражданско образование",
+        "en": "Civic Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Философски факултет",
+        "en": "Faculty of Philosophy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/121-mpcat/polscatm/229-gombgart"
+    },
+    {
+      "name": {
+        "bg": "Социални дейности",
+        "en": "Social Work"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/122-mpcat/sacatm/230-socambgart"
+    },
+    {
+      "name": {
+        "bg": "Социално-терапевтично консултиране",
+        "en": "Social-Therapeutic Counselling"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/122-mpcat/sacatm/231-stcmbgart"
+    },
+    {
+      "name": {
+        "bg": "Социална работа при социалнозначими заболявания",
+        "en": "Social Work with Socially Significant Diseases"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/122-mpcat/sacatm/232-srszmbgart"
+    },
+    {
+      "name": {
+        "bg": "Психосоциална рехабилитация",
+        "en": "Psychosocial Rehabilitation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/122-mpcat/sacatm/233-psichrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Връзките с обществеността в бизнеса",
+        "en": "Public Relations in Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/123-mpcat/okincatm/234-vobmbgart"
+    },
+    {
+      "name": {
+        "bg": "ЕКО PR",
+        "en": "ECO PR"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/123-mpcat/okincatm/1240-ecopr"
+    },
+    {
+      "name": {
+        "bg": "Право",
+        "en": "Law"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "years": 5,
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/124-mpcat/lawcatm/235-lawmbgart"
+    },
+    {
+      "name": {
+        "bg": "Данъчна администрация",
+        "en": "Tax Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/236-dambgart"
+    },
+    {
+      "name": {
+        "bg": "Здравен мениджмънт",
+        "en": "Health Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/237-hmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Териториална администрация",
+        "en": "Territorial Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/238-tambgart"
+    },
+    {
+      "name": {
+        "bg": "Управление на човешките ресурси",
+        "en": "Human Resource Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/239-mhrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Корпоративен мениджмънт",
+        "en": "Corporate Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/240-cmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Управление на проекти",
+        "en": "Project Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/241-mpmbgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес администрация",
+        "en": "Business Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/243-bambgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес мениджмънт и маркетинг",
+        "en": "Business Management and Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/244-bmmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на човешките ресурси в бизнеса",
+        "en": "Human Resource Management in Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/125-mpcat/amcatm/245-bmhbmbgart"
+    },
+    {
+      "name": {
+        "bg": "Финанси",
+        "en": "Finance"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/246-finmbgart"
+    },
+    {
+      "name": {
+        "bg": "Счетоводно-финансов мениджмънт",
+        "en": "Accounting and Financial Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/247-sfmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Икономика на публичната сфера",
+        "en": "Public Sector Economics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/248-ipsmbgart"
+    },
+    {
+      "name": {
+        "bg": "Международен бизнес",
+        "en": "International Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/249-intbmbgart"
+    },
+    {
+      "name": {
+        "bg": "Логистика",
+        "en": "Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/250-logmbgart"
+    },
+    {
+      "name": {
+        "bg": "Дигитални финанси /FINTECH/",
+        "en": "Digital Finance (FinTech)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/251-dfmbgart"
+    },
+    {
+      "name": {
+        "bg": "Дигитален маркетинг",
+        "en": "Digital Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/252-digmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Одит",
+        "en": "Audit"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/254-oditmbgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес маркетинг и реклама",
+        "en": "Business Marketing and Advertising"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/126-mpcat/economycatm/1355-bmadvmag"
+    },
+    {
+      "name": {
+        "bg": "Управление на устойчивия туризъм",
+        "en": "Sustainable Tourism Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/127-mpcat/tourcatm/1215-stourismman"
+    },
+    {
+      "name": {
+        "bg": "Управление на събития (Event management)",
+        "en": "Event Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/127-mpcat/tourcatm/1274-evman"
+    },
+    {
+      "name": {
+        "bg": "Хотелиерски и ресторантьорски мениджмънт",
+        "en": "Hotel and Restaurant Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/127-mpcat/tourcatm/1288-hresmanmag"
+    },
+    {
+      "name": {
+        "bg": "Иновации и предприемачество в туризма",
+        "en": "Innovation and Entrepreneurship in Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/127-mpcat/tourcatm/1289-inovprtmag"
+    },
+    {
+      "name": {
+        "bg": "Управление на туристическите агенции",
+        "en": "Travel Agency Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Faculty of Economics"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/127-mpcat/tourcatm/1290-tagenmanmag"
+    },
+    {
+      "name": {
+        "bg": "Съвременни енергийни източници и опазване на околната среда",
+        "en": "Modern Energy Sources and Environmental Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/128-mpcat/pscatm/260-seiosbgart"
+    },
+    {
+      "name": {
+        "bg": "Енергиен мениджмънт и устойчиво енергийно развитие",
+        "en": "Energy Management and Sustainable Energy Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/128-mpcat/pscatm/261-emuermbgart"
+    },
+    {
+      "name": {
+        "bg": "Физика на атомното ядро и елементарните частици",
+        "en": "Physics of the Atomic Nucleus and Elementary Particles"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/128-mpcat/pscatm/262-farmbgart"
+    },
+    {
+      "name": {
+        "bg": "Биологично активни вещества и лекарствени средства",
+        "en": "Biologically Active Substances and Medicines"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/129-mpcat/cscatm/263-bavmbgart"
+    },
+    {
+      "name": {
+        "bg": "Метрология в химията",
+        "en": "Metrology in Chemistry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/129-mpcat/cscatm/264-mchmbgart"
+    },
+    {
+      "name": {
+        "bg": "Химия и екология",
+        "en": "Chemistry and Ecology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/129-mpcat/cscatm/265-chembgart"
+    },
+    {
+      "name": {
+        "bg": "Регионално развитие",
+        "en": "Regional Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/130-mpcat/earthcatm/267-rrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/130-mpcat/earthcatm/268-eosmbgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в екологията",
+        "en": "Information Technologies in Ecology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/130-mpcat/earthcatm/269-itembgart"
+    },
+    {
+      "name": {
+        "bg": "Географски информационни системи",
+        "en": "Geographic Information Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/130-mpcat/earthcatm/270-gsmbgart"
+    },
+    {
+      "name": {
+        "bg": "Икономическа математика",
+        "en": "Economic Mathematics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/131-mpcat/mathcatm/271-emmbgart"
+    },
+    {
+      "name": {
+        "bg": "Информатика",
+        "en": "Informatics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/132-mpcat/icscatm/272-infmbgart"
+    },
+    {
+      "name": {
+        "bg": "Биоинформатика",
+        "en": "Bioinformatics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/132-mpcat/icscatm/273-bioimbgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в екологията",
+        "en": "Information Technologies in Ecology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/132-mpcat/icscatm/274-iitembgart"
+    },
+    {
+      "name": {
+        "bg": "Бизнес информатика и иконометрия",
+        "en": "Business Informatics and Econometrics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/132-mpcat/icscatm/275-biimbgart"
+    },
+    {
+      "name": {
+        "bg": "Информационни системи и технологии",
+        "en": "Information Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Природо-математически факултет",
+        "en": "Faculty of Mathematics and Natural Sciences"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/132-mpcat/icscatm/276-istmbgart"
+    },
+    {
+      "name": {
+        "bg": "Дизайн и технологии за облекло и текстил",
+        "en": "Clothing and Textile Design and Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/133-mpcat/machinecatm/277-mtmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Автотехническа експертиза",
+        "en": "Automotive Technical Expertise"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/133-mpcat/machinecatm/278-aembgart"
+    },
+    {
+      "name": {
+        "bg": "Инженерна безопасност",
+        "en": "Engineering Safety"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/133-mpcat/machinecatm/279-ibmbgart"
+    },
+    {
+      "name": {
+        "bg": "Надеждност, ергономия и инженерен дизайн",
+        "en": "Reliability, Ergonomics and Engineering Design"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/133-mpcat/machinecatm/635-nemebg"
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология",
+        "en": "Engineering Ecology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/112-mpcat/2119-2025-08-29-13-25-44"
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/134-mpcat/eeacatm/280-embgart"
+    },
+    {
+      "name": {
+        "bg": "Биомедицински системи и технологии",
+        "en": "Biomedical Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/876-bmstmbgart"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/281-cstmbgart"
+    },
+    {
+      "name": {
+        "bg": "Комуникационна техника и технологии",
+        "en": "Communication Equipment and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/282-cttmbgart"
+    },
+    {
+      "name": {
+        "bg": "Безжични технологии и електромагнитна съвместимост",
+        "en": "Wireless Technologies and Electromagnetic Compatibility"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/875-btesmbgart"
+    },
+    {
+      "name": {
+        "bg": "Геопространствено разузнаване и анализи",
+        "en": "Geospatial Intelligence and Analysis"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/879-grambgart"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт и икономика на околната среда",
+        "en": "Environmental Management and Economics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/880-meosmbgart"
+    },
+    {
+      "name": {
+        "bg": "Регионален мениджмънт и градска икономика",
+        "en": "Regional Management and Urban Economics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/881-rmgembgart"
+    },
+    {
+      "name": {
+        "bg": "Социална логистика",
+        "en": "Social Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/882-slmbgart"
+    },
+    {
+      "name": {
+        "bg": "Корпоративна сигурност",
+        "en": "Corporate Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/883-coprsecmbgart"
+    },
+    {
+      "name": {
+        "bg": "Технологично предприемачество",
+        "en": "Technological Entrepreneurship"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/884-techmanmbgart"
+    },
+    {
+      "name": {
+        "bg": "Аутсорсинг и киберсигурност",
+        "en": "Outsourcing and Cybersecurity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически факултет",
+        "en": "Faculty of Engineering"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/135-mpcat/cctcatm/885-outscsmbgart"
+    },
+    {
+      "name": {
+        "bg": "Кинезиология",
+        "en": "Kinesiology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/283-kinesymbgart"
+    },
+    {
+      "name": {
+        "bg": "Спортна кинезиология",
+        "en": "Sports Kinesiology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/284-skinmbgart"
+    },
+    {
+      "name": {
+        "bg": "Логопедичен мениджмънт при гласови и плавностни нарушения на речта",
+        "en": "Speech Therapy Management for Voice and Fluency Disorders"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/285-logmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Клинична логопедия",
+        "en": "Clinical Speech Therapy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/286-clinlmbgart"
+    },
+    {
+      "name": {
+        "bg": "Логопедия",
+        "en": "Speech Therapy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/287-logombgart"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/288-kinmbgart"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Healthcare Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по педагогика",
+        "en": "Faculty of Pedagogy"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/136-mpcat/phcatm/623-mhcmbgart"
+    },
+    {
+      "name": {
+        "bg": "Адаптирана спортна дейност и физическа активност",
+        "en": "Adapted Sports Activity and Physical Activity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/137-mpcat/sportcatm/289-asdfambgart"
+    },
+    {
+      "name": {
+        "bg": "Спортен мениджмънт и маркетинг",
+        "en": "Sports Management and Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/137-mpcat/sportcatm/290-smmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Спортна подготовка в детско-юношеската възраст",
+        "en": "Sports Training in Childhood and Adolescence"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет „Обществено здраве, здравни грижи и спорт“",
+        "en": "Faculty of Public Health, Health Care and Sport"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/137-mpcat/sportcatm/889-spdyvmbgart"
+    },
+    {
+      "name": {
+        "bg": "Графичен и рекламен дизайн в модата",
+        "en": "Graphic and Advertising Design in Fashion"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/138-mpcat/iicatm/291-grdmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Теория и критика на хореографското изкуство",
+        "en": "Theory and Criticism of Choreographic Art"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/139-mpcat/mticatm/292-tkhimbgart"
+    },
+    {
+      "name": {
+        "bg": "Хореографска режисура",
+        "en": "Choreographic Directing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/139-mpcat/mticatm/293-chrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Музикален инструмент или пеене с ръководство на вокални и инструментални формации",
+        "en": "Musical Instrument or Singing with Leadership of Vocal and Instrumental Ensembles"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/139-mpcat/mticatm/294-musimbgart"
+    },
+    {
+      "name": {
+        "bg": "Звукорежисьор за електронни медии и филмово производство",
+        "en": "Sound Engineer for Electronic Media and Film Production"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/139-mpcat/mticatm/295-soundrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Филмова и телевизионна режисура",
+        "en": "Film and Television Directing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/140-mpcat/tficatm/296-ftrmbgart"
+    },
+    {
+      "name": {
+        "bg": "Филмово и телевизионно операторство",
+        "en": "Film and Television Cinematography"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/140-mpcat/tficatm/297-ftombgart"
+    },
+    {
+      "name": {
+        "bg": "Филмов и телевизионен монтаж",
+        "en": "Film and Television Editing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/140-mpcat/tficatm/298-ftmmbgart"
+    },
+    {
+      "name": {
+        "bg": "Театрална режисура",
+        "en": "Theatre Directing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по изкуствата",
+        "en": "Faculty of Arts"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/140-mpcat/tficatm/300-trmbgart"
+    },
+    {
+      "name": {
+        "bg": "Национална сигурност",
+        "en": "National Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Правно-исторически факултет",
+        "en": "Faculty of Law and History"
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admagbg/141-mpcat/nscatm/301-nsmbgart"
+    },
+    {
+      "name": {
+        "bg": "Управление на образованието",
+        "en": "Management of Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.1 Теория и управление на образованието. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.1 Theory and Management of Education. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Теория на възпитанието и дидактика",
+        "en": "Theory of Upbringing and Didactics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "История на педагогиката и българското образование",
+        "en": "History of Pedagogy and Bulgarian Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика",
+        "en": "Preschool Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика",
+        "en": "Primary School Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Педагогически технологии в детската градина",
+        "en": "Pedagogical Technologies in Kindergarten"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна, 1 задочна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time, 1 part-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методики на обучението в началeн етап на основното образование",
+        "en": "Methodology of Teaching in Primary Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.2 Педагогика. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.2 Pedagogy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по математика",
+        "en": "Methodology of Teaching Mathematics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по математика и информатика",
+        "en": "Methodology of Teaching Mathematics and Informatics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по физика",
+        "en": "Methodology of Teaching Physics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по техника и технологии",
+        "en": "Methodology of Teaching Technology and Technologies"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 2 редовна, 2 задочна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 2 full-time, 2 part-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по музика",
+        "en": "Methodology of Teaching Music"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Теория и методика на физическото възпитание и спорта",
+        "en": "Theory and Methodology of Physical Education and Sport"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 1.3 Педагогика на обучението по …. Места за 2026/2027: 1 редовна, 1 задочна.",
+        "en": "Professional field 1.3 Pedagogy of Teaching. Places for 2026/2027: 1 full-time, 1 part-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Теория и практика на превода",
+        "en": "Theory and Practice of Translation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "История на българската литература",
+        "en": "History of Bulgarian Literature"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Български език",
+        "en": "Bulgarian Language"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Литература на народите на Европа, Америка, Африка, Азия и Австралия",
+        "en": "Literature of the Peoples of Europe, America, Africa, Asia and Australia"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Фолклористика и етнология",
+        "en": "Folklore and Ethnology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Английски език",
+        "en": "English Language"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.1 Филология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.1 Philology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Археология, включително нумизматика и епиграфика",
+        "en": "Archaeology, including Numismatics and Epigraphy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.2 История и археология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.2 History and Archaeology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Документалистика, архивистика, палеографика, историография и източникознание",
+        "en": "Documentary Studies, Archival Science, Palaeography, Historiography and Source Studies"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.2 История и археология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.2 History and Archaeology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Средновековна обща история",
+        "en": "Medieval General History"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.2 История и археология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.2 History and Archaeology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "История на философията",
+        "en": "History of Philosophy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.3 Философия. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.3 Philosophy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Социална философия",
+        "en": "Social Philosophy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.3 Философия. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.3 Philosophy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Съвременни философски теории",
+        "en": "Contemporary Philosophical Theories"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.3 Философия. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 2.3 Philosophy. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Социология",
+        "en": "Sociology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.1 Социология, антропология и науки за културата. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.1 Sociology, Anthropology and Cultural Studies. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Теория и история на културата",
+        "en": "Theory and History of Culture"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.1 Социология, антропология и науки за културата. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.1 Sociology, Anthropology and Cultural Studies. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Трудова и организационна психология",
+        "en": "Work and Organizational Psychology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.2 Психология. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.2 Psychology. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Педагогическа и възрастова психология",
+        "en": "Pedagogical and Developmental Psychology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.2 Психология. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 3.2 Psychology. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Политология",
+        "en": "Political Science"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.3 Политически науки. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 3.3 Political Science. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на социалните дейности",
+        "en": "Organization and Management of Social Activities"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.4 Социални дейности. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.4 Social Work. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Връзки с обществеността",
+        "en": "Public Relations"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.5 Обществени комуникации и информационни науки. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.5 Public Communications and Information Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Приложение на новите информационни технологии в PR",
+        "en": "Application of New Information Technologies in PR"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.5 Обществени комуникации и информационни науки. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.5 Public Communications and Information Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Гражданско и семейно право",
+        "en": "Civil and Family Law"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.6 Право. Места за 2026/2027: 1 редовна, 1 задочна.",
+        "en": "Professional field 3.6 Law. Places for 2026/2027: 1 full-time, 1 part-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Трудово право и обществено осигуряване",
+        "en": "Labour Law and Social Security"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.6 Право. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.6 Law. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Наказателно право",
+        "en": "Criminal Law"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.6 Право. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.6 Law. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Наказателен процес",
+        "en": "Criminal Procedure"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.6 Право. Места за 2026/2027: 1 редовна, 1 задочна.",
+        "en": "Professional field 3.6 Law. Places for 2026/2027: 1 full-time, 1 part-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Международно право и международни отношения",
+        "en": "International Law and International Relations"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.6 Право. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.6 Law. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление извън сферата на материалното производство (мениджмънт на публичната сфера)",
+        "en": "Organization and Management Outside the Sphere of Material Production (Public Sector Management)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.7 Администрация и управление. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.7 Administration and Management. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление (предприемачество)",
+        "en": "Economics and Management (Entrepreneurship)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.7 Администрация и управление. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.7 Administration and Management. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Финанси, парично обръщение, кредит и застраховка",
+        "en": "Finance, Money Circulation, Credit and Insurance"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.8 Икономика. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 3.8 Economics. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на туризма",
+        "en": "Economics and Management of Tourism"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 3.9 Туризъм. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 3.9 Tourism. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Физика на кондензираната материя и на вълновите процеси",
+        "en": "Physics of Condensed Matter and Wave Processes"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 4.1 Физически науки. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 4.1 Physical Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Икономическа и социална география",
+        "en": "Economic and Social Geography"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 4.4 Науки за земята. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 4.4 Earth Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 4.4 Науки за земята. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 4.4 Earth Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Картография и тематично картографиране",
+        "en": "Cartography and Thematic Mapping"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 4.4 Науки за земята. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 4.4 Earth Sciences. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Информатика",
+        "en": "Informatics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 4.6 Информатика и компютърни науки. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 4.6 Computer Science. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Машини и процеси в леката промишленост",
+        "en": "Machines and Processes in Light Industry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.1 Машинно инженерство. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 5.1 Mechanical Engineering. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Електронизация",
+        "en": "Electronization"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.2 Електротехника. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 5.2 Electrical Engineering. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи, комплекси и мрежи",
+        "en": "Computer Systems, Complexes and Networks"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 5.3 Комуникационна и компютърна техника. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 5.3 Communication and Computer Engineering. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Логопедия",
+        "en": "Speech Therapy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.4 Обществено здраве. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 7.4 Public Health. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Методология на научните изследвания в спорта",
+        "en": "Methodology of Scientific Research in Sport"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 7.6 Спорт. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 7.6 Sport. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Дизайн и пластични изкуства",
+        "en": "Design and Plastic Arts"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 8.2 Изобразително изкуство. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 8.2 Fine Arts. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Хореография",
+        "en": "Choreography"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 8.3 Музикално и танцово изкуство. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 8.3 Music and Dance. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Теория и практика на изпълнителското изкуство",
+        "en": "Theory and Practice of Performing Arts"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 8.3 Музикално и танцово изкуство. Места за 2026/2027: 1 редовна.",
+        "en": "Professional field 8.3 Music and Dance. Places for 2026/2027: 1 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    },
+    {
+      "name": {
+        "bg": "Кинознание, киноизкуство и телевизия",
+        "en": "Film Studies, Cinema and Television"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 8.4 Театрално и филмово изкуство. Места за 2026/2027: 2 редовна.",
+        "en": "Professional field 8.4 Theatre and Film. Places for 2026/2027: 2 full-time."
+      },
+      "url": "https://www.swu.bg/bg/prospectivestbg/admphd/51-docpcd/441-phdprbg"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.swu.bg/bg/prospectivestbg/admse",
+    "https://www.swu.bg/bg/prospectivestbg/admse/82-bprogrammescat/101-bprogramsbgart",
+    "https://www.swu.bg/bg/prospectivestbg/admse/36-pbacc/1861-calpapersbg",
+    "https://www.swu.bg/bg/prospectivestbg/admse/75-accbgc/52-2021-10-08-08-57-03",
+    "https://www.swu.bg/bg/prospectivestbg/admagbg",
+    "https://www.swu.bg/bg/prospectivestbg/admagbg/112-mpcat/302-magprogr",
+    "https://www.swu.bg/bg/prospectivestbg/admagbg/76-admastercat/55-adocsbgart",
+    "https://www.swu.bg/bg/prospectivestbg/admagbg/76-admastercat/57-scormagbgart",
+    "https://www.swu.bg/bg/prospectivestbg/admphd"
+  ]
+}

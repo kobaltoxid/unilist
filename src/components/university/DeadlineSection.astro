@@ -1,0 +1,42 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Deadline from '../Deadline.astro';
+import type { Language } from '../../i18n';
+import { translateMessage, localizeText } from '../../i18n';
+
+type University = CollectionEntry<'universities'>['data'];
+type AdmissionTrack = NonNullable<NonNullable<University['admission']>['bachelor']>;
+type Track = { level: string; label: string; track: AdmissionTrack; deadlines: ReturnType<typeof import('../../lib/deadline').getAdmissionTrackDeadlines> };
+interface Props { university: University; lang: Language; tracks: Track[] }
+const { university, lang, tracks } = Astro.props;
+---
+{tracks.length > 0 && (
+  <section class="section deadlines" id="application-deadlines" data-pagefind-ignore>
+    <h2>{translateMessage(lang, 'deadlinesTitle')}</h2>
+    <p class="meta">{translateMessage(lang, 'deadlinesLead')}</p>
+    <ul class="deadline-list">
+      {tracks.map(({ level, label, track, deadlines }) => (
+        <li>
+          <span class="deadline-level" id={`deadline-${level}`}>{label}</span>
+          {deadlines.length === 0 && (
+            <span class="meta">
+              {translateMessage(lang, 'deadlineUnknown')}
+              {track.url && <> · <a href={track.url}>{translateMessage(lang, 'admissionPage')}</a></>}
+            </span>
+          )}
+          {deadlines.map((deadline) => {
+            const source = deadline.sourceUrl ?? track.url ?? university.admissionsUrl;
+            return (
+              <div class="deadline-entry">
+                {deadline.label && <>{localizeText(deadline.label, lang)} · </>}
+                <Deadline date={deadline.date} lang={lang} project={deadline.project} />
+                {source && <span class="meta"> · <a href={source}>{translateMessage(lang, 'deadlineSource')}</a></span>}
+                {deadline.note && <div class="meta">{localizeText(deadline.note, lang)}</div>}
+              </div>
+            );
+          })}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

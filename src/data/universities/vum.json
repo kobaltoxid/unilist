@@ -1,0 +1,98 @@
+{
+  "name": "Висше училище по мениджмънт – Варна",
+  "nameEn": "Varna University of Management",
+  "shortName": "ВУМ",
+  "shortNameEn": "VUM",
+  "type": "private",
+  "city": "varna",
+  "branchCities": ["dobrich"],
+  "branches": [
+    {
+      "bg": "Колеж по туризъм – Добрич",
+      "en": "College of Tourism – Dobrich"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Оборище“ 13А, Варна",
+    "en": "13A Oborishte St., Varna"
+  },
+  "website": "https://vum.bg/",
+  "admissionsUrl": "https://vum.bg/admissions/",
+  "applyOnlineUrl": "https://vum.bg/apply-online/",
+  "contacts": [],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://vum.bg/admissions/",
+      "programsUrl": "https://vum.bg/bachelors-degrees-2/"
+    },
+    "master": {
+      "url": "https://vum.bg/admissions/",
+      "programsUrl": "https://vum.bg/academic-schools-2/"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Международен бизнес и мениджмънт",
+        "en": "International Business and Management"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "url": "https://vum.bg/international-business-and-management/"
+    },
+    {
+      "name": {
+        "bg": "Международен хотелски мениджмънт",
+        "en": "International Hospitality Management"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "url": "https://vum.bg/bachelors-degrees-2/"
+    },
+    {
+      "name": {
+        "bg": "Софтуерни системи и технологии",
+        "en": "Software Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "url": "https://vum.bg/bachelors-degrees-2/"
+    },
+    {
+      "name": {
+        "bg": "Международни финанси и търговия",
+        "en": "International Finance and Trade"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "url": "https://vum.bg/academic-schools-2/"
+    },
+    {
+      "name": {
+        "bg": "Магистър по бизнес администрация",
+        "en": "Master of Business Administration"
+      },
+      "degree": "master",
+      "language": "en",
+      "url": "https://vum.bg/academic-schools-2/"
+    },
+    {
+      "name": {
+        "bg": "Международен хотелиерски и туристически мениджмънт",
+        "en": "International Hospitality and Tourism Management"
+      },
+      "degree": "master",
+      "language": "en",
+      "url": "https://vum.bg/master-of-international-hospitality-and-tourism-management/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://vum.bg/admissions/",
+    "https://vum.bg/programmes/bachelor/",
+    "https://vum.bg/apply-online/"
+  ]
+}

@@ -1,0 +1,3356 @@
+{
+  "name": "Шуменски университет „Епископ Константин Преславски“",
+  "nameEn": "Konstantin Preslavsky University of Shumen",
+  "shortName": "ШУ",
+  "shortNameEn": "SHU",
+  "type": "public",
+  "city": "shumen",
+  "branchCities": ["varna", "dobrich"],
+  "branches": [
+    {
+      "bg": "Варна (ДИКПО)",
+      "en": "Varna (DIKPO)"
+    },
+    {
+      "bg": "Добрич (Колеж)",
+      "en": "Dobrich (College)"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Университетска“ 115, Шумен 9700",
+    "en": "115 Universitetska St., Shumen 9700"
+  },
+  "website": "https://www.shu.bg/",
+  "admissionsUrl": "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
+  "applyOnlineUrl": "https://www.shu.bg/admission/ksk-online/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Център за кандидатстудентска дейност, Корпус 1 (Шумен)",
+        "en": "Admissions Center, Building 1 (Shumen)"
+      },
+      "phones": [
+        "054 832 106",
+        "054 830 495",
+        "0885 605 858"
+      ],
+      "email": "ksk@shu.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:00",
+        "to": "16:30",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Департамент за информация, квалификация и продължаващо образование (Варна)",
+        "en": "Department for Information, Qualification and Lifelong Learning (Varna)"
+      },
+      "phones": [
+        "0885 849 598",
+        "052 301 243",
+        "0899 907 956"
+      ],
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:00",
+        "to": "16:30",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Колеж – Добрич",
+        "en": "College in Dobrich"
+      },
+      "phones": [
+        "058 603 138",
+        "0895 561 922"
+      ],
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:00",
+        "to": "16:30",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Докторантура – ректорска канцелария, каб. 107",
+        "en": "Doctoral studies – Rector's office, room 107"
+      },
+      "phones": [
+        "054 830 495"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
+      "programsUrl": "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
+      "deadline": {
+        "date": "2027-05-29",
+        "note": {
+          "bg": "Първи етап на класиране; втори етап до 3 юли, а за свободни места до 7 септември 2027 г.",
+          "en": "First ranking stage; the second stage runs to 3 July and free places to 7 September 2027."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Предварителни изпити",
+            "en": "Preliminary exams"
+          },
+          "date": "20.02, 17.04, 29.05.2027"
+        },
+        {
+          "label": {
+            "bg": "Първи етап – прием на документи",
+            "en": "Stage 1 – applications"
+          },
+          "date": "04.01 – 29.05.2027"
+        },
+        {
+          "label": {
+            "bg": "Първи етап – класиране",
+            "en": "Stage 1 – ranking"
+          },
+          "date": "31.05.2027"
+        },
+        {
+          "label": {
+            "bg": "Първи етап – записване",
+            "en": "Stage 1 – enrolment"
+          },
+          "date": "31.05 – 12.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Конкурсни изпити",
+            "en": "Entrance exams"
+          },
+          "date": "03.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Втори етап – прием на документи",
+            "en": "Stage 2 – applications"
+          },
+          "date": "14.06 – 03.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Втори етап – класиране",
+            "en": "Stage 2 – ranking"
+          },
+          "date": "05.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Втори етап – потвърждаване и записване",
+            "en": "Stage 2 – confirmation and enrolment"
+          },
+          "date": "05.07 – 17.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Свободни места – документи и записване",
+            "en": "Free places – applications and enrolment"
+          },
+          "date": "19.07 – 07.09.2027"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Кандидатстудентски картон (по образец)",
+          "en": "Applicant card (on the official form)"
+        },
+        {
+          "bg": "Диплома за средно образование – оригинал и копие",
+          "en": "Secondary school diploma – original and copy"
+        },
+        {
+          "bg": "Удостоверение за завършен първи гимназиален етап (10. клас) – оригинал и копие, за завършилите след 2022 г.",
+          "en": "Certificate of completed first stage of upper secondary school (10th grade) – original and copy, for graduates after 2022"
+        },
+        {
+          "bg": "Документ за освобождаване от такса, ако кандидатът има такова право",
+          "en": "A document proving fee exemption, where applicable"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсен изпит (тест, портфолио или практически изпит) в ШУ или в друг университет, индивидуален електронен изпит или оценка от ДЗИ. Изпитите са по български език, чужди езици, история, математика, информатика, природни науки, музика, рисуване и физическо възпитание.",
+          "en": "An entrance exam (test, portfolio or practical exam) at SHU or another university, an individual electronic exam or a matura (ДЗИ) grade. Subjects include Bulgarian, foreign languages, history, mathematics, informatics, natural sciences, music, drawing and physical education."
+        }
+      ],
+      "scoring": {
+        "bg": "Балът е сбор от една оценка по избор, умножена по 3, и оценките от дипломата за средно образование по предмети, определени за специалността. Максималният бал е 24.",
+        "en": "The score is one grade of the applicant's choice multiplied by 3 plus diploma grades in the subjects set for each program. The maximum score is 24."
+      },
+      "fees": [
+        {
+          "bg": "Явяване на изпит в ШУ: 30 евро за всеки изпит",
+          "en": "Taking an exam at SHU: 30 euro per exam"
+        },
+        {
+          "bg": "Кандидатстване с оценка от ДЗИ, олимпиада, сертификат или изпит в друг университет: 30 евро",
+          "en": "Applying with a matura (ДЗИ) grade, olympiad, certificate or an exam from another university: 30 euro"
+        },
+        {
+          "bg": "Служебна бележка за положен изпит в ШУ: 50 евро",
+          "en": "Official note confirming an exam passed at SHU: 50 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Диплома за средно образование – оригинал и копие",
+          "en": "Secondary school diploma – original and copy"
+        },
+        {
+          "bg": "Удостоверение за завършен първи гимназиален етап (10. клас)",
+          "en": "Certificate of completed first stage of upper secondary school (10th grade)"
+        },
+        {
+          "bg": "Три снимки 35 х 45 мм",
+          "en": "Three photos of 35 x 45 mm"
+        },
+        {
+          "bg": "Лична карта",
+          "en": "ID card"
+        },
+        {
+          "bg": "Вносна бележка за таксата за първия семестър",
+          "en": "Proof of payment of the first semester fee"
+        }
+      ],
+      "notes": {
+        "bg": "Специалностите Българска филология (задочно), Връзки с обществеността, Икономика, Туризъм и Устойчиво развитие и туризъм се предлагат само срещу заплащане. Документи се подават в Шумен, във Варна (ДИКПО) и в Колежа в Добрич.",
+        "en": "Bulgarian Studies (part-time), Public Relations, Economics, Tourism and Sustainable Development and Tourism are available as paid tuition only. Documents are accepted in Shumen, in Varna (DIKPO) and at the College in Dobrich."
+      }
+    },
+    "master": {
+      "url": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/",
+      "programsUrl": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/",
+      "deadline": {
+        "date": "2026-05-09",
+        "note": {
+          "bg": "Първи етап на кампания 2026/2027; следват втори етап до 18 юли и трети до 12 септември 2026 г. Датите за 2027/2028 още не са публикувани.",
+          "en": "First stage of the 2026/2027 campaign; later stages run to 18 July and 12 September 2026. Dates for 2027/2028 are not yet published."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Първи етап – прием на документи",
+            "en": "Stage 1 – applications"
+          },
+          "date": "02.02 – 09.05.2026"
+        },
+        {
+          "label": {
+            "bg": "Първи етап – изпити / класиране / записване",
+            "en": "Stage 1 – exams / ranking / enrolment"
+          },
+          "date": "09.05 / 11.05 / 11.05 – 22.05.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори етап, I класиране – документи",
+            "en": "Stage 2, first ranking – applications"
+          },
+          "date": "01.06 – 18.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори етап, I класиране – класиране / записване",
+            "en": "Stage 2, first ranking – ranking / enrolment"
+          },
+          "date": "20.07 / 20.07 – 31.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори етап, II класиране – документи",
+            "en": "Stage 2, second ranking – applications"
+          },
+          "date": "17.08 – 12.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори етап, II класиране – класиране / записване",
+            "en": "Stage 2, second ranking – ranking / enrolment"
+          },
+          "date": "14.09 / 14.09 – 19.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Кандидатстудентски картон (по образец)",
+          "en": "Applicant card (on the official form)"
+        },
+        {
+          "bg": "Диплома за висше образование (бакалавър или магистър) – оригинал и копие; при предстоящо издаване – академична справка или уверение",
+          "en": "Higher education diploma (bachelor or master) – original and copy, or an academic transcript or certificate if the diploma is still to be issued"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване или тест по специалността според факултета; изпитите са в Шумен, Корпус 1, от 9:00 ч.",
+          "en": "An interview or a test in the field, depending on the faculty. Exams are held in Shumen, Building 1, from 9:00."
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 25 евро",
+          "en": "Application fee: 25 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Диплома за висше образование – оригинал и копие",
+          "en": "Higher education diploma – original and copy"
+        },
+        {
+          "bg": "Диплома за средно образование – оригинал и копие",
+          "en": "Secondary school diploma – original and copy"
+        },
+        {
+          "bg": "Лична карта",
+          "en": "ID card"
+        }
+      ],
+      "notes": {
+        "bg": "Данните са за кампания 2026/2027, защото приемът за 2027/2028 в магистърски програми още не е обявен. Към основните програми има и четири съвместни програми, по които ШУ организира прием.",
+        "en": "The data is for the 2026/2027 campaign because master's admission for 2027/2028 is not yet announced. Four joint programs are also admitted through SHU."
+      },
+      "campaign": "2026/2027"
+    },
+    "doctor": {
+      "url": "https://www.shu.bg/category/doktoranti/phd-konkurs/",
+      "programsUrl": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/",
+      "deadline": {
+        "date": "2026-10-10",
+        "note": {
+          "bg": "Конкурс, обнародван в Държавен вестник бр. 63 от 10.07.2026 г.; срокът е 3 месеца от обнародването.",
+          "en": "Competition published in State Gazette issue 63 of 10 July 2026, with a deadline of 3 months from publication."
+        }
+      },
+      "documents": [
+        {
+          "bg": "Заявление за допускане до участие в конкурса",
+          "en": "Application to take part in the competition"
+        },
+        {
+          "bg": "Автобиография",
+          "en": "CV"
+        },
+        {
+          "bg": "Диплома за ОКС „магистър“",
+          "en": "Master's degree diploma"
+        },
+        {
+          "bg": "Списък на публикациите, ако има такива",
+          "en": "List of publications, if any"
+        },
+        {
+          "bg": "Декларация за достоверност на данните",
+          "en": "Declaration that the data is accurate"
+        }
+      ],
+      "notes": {
+        "bg": "Документите се подават в ректорската канцелария на ШУ, Корпус 1, каб. 107. Има и самостоятелна форма на подготовка.",
+        "en": "Documents are submitted at the SHU rector's office, Building 1, room 107. An independent study form also exists."
+      },
+      "campaign": "2026/2027"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Педагогика на обучението по български език и история",
+        "en": "Methods of Teaching Bulgarian Language and History"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по български език и литература; ДЗИ по български език и литература; тест по история; ДЗИ по история и цивилизации; състезание по история състезание по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; test in history; matura (ДЗИ) in history and civilizations; competition in history; competition in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/146-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по история и география",
+        "en": "Methods of Teaching History and Geography"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по история; ДЗИ по история и цивилизации; тест по география; ДЗИ по география и икономика; тест по български език и литература; ДЗИ по български език и литература; състезание по история; състезание по география",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in history; matura (ДЗИ) in history and civilizations; test in geography; matura (ДЗИ) in geography and economics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in history; competition in geography"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: история и цивилизации или география и икономика",
+          "en": "Diploma grades: history and civilizations or geography and economics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/151-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Английска филология",
+        "en": "English Studies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; сертификат за владеене на английски език на ниво В1, В2, C1 или C2; международен сертификат (IELTS, TOEFL, FCE, CAE, CPE или SAT); класиране на областен или национален кръг на олимпиада по английски език",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; English certificate at level B1, B2, C1 or C2; international certificate (IELTS, TOEFL, FCE, CAE, CPE or SAT); placing in a regional or national round of an English olympiad"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: чужд език",
+          "en": "Diploma grades: a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/216-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Българска филология",
+        "en": "Bulgarian Studies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по български език и литература; ДЗИ по български език и литература; състезание по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература",
+          "en": "Diploma grades: Bulgarian language and literature"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение само срещу заплащане.",
+        "en": "Paid tuition only."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/144-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Българистика и медии",
+        "en": "Bulgarian Studies and Media"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по български език и литература; ДЗИ по български език и литература; състезание по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература",
+          "en": "Diploma grades: Bulgarian language and literature"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/655-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна германистика",
+        "en": "Applied German Studies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по немски език; ДЗИ по немски език; тест по английски език; ДЗИ по английски език; тест по български език и литература; ДЗИ по български език и литература; сертификат за владеене на чужд език на ниво А1, А2, В1, В2, C1 или C2",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in German; matura (ДЗИ) in German; test in English; matura (ДЗИ) in English; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; foreign language certificate at level A1 to C2"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/445-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна лингвистика: английски език и немски език",
+        "en": "Applied Linguistics (English and German)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; международен сертификат (IELTS, TOEFL, FCE, CAE, CPE или SAT); класиране на областен или национален кръг на олимпиада по английски език; сертификат за владеене на английски език на ниво В1, В2, C1 или C2",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; international certificate (IELTS, TOEFL, FCE, CAE, CPE or SAT); placing in a regional or national round of an English olympiad; English certificate at level B1, B2, C1 or C2"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/227-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна лингвистика: английски език и руски език",
+        "en": "Applied Linguistics (English and Russian)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; международен сертификат (IELTS, TOEFL, FCE, CAE, CPE или SAT); класиране на областен или национален кръг на олимпиада по английски език; сертификат за владеене на английски език на ниво В1, В2, C1 или C2",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; international certificate (IELTS, TOEFL, FCE, CAE, CPE or SAT); placing in a regional or national round of an English olympiad; English certificate at level B1, B2, C1 or C2"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/228-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Руска филология с бизнес комуникация",
+        "en": "Russian Studies with Business Communication"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по руски език; ДЗИ по руски език; тест по английски език; ДЗИ по английски език; тест по български език и литература; ДЗИ по български език и литература; сертификат за владеене на чужд език на ниво A1, А2, В1, В2, C1 или C2; състезание по руски език",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Russian; matura (ДЗИ) in Russian; test in English; matura (ДЗИ) in English; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; foreign language certificate at level A1 to C2; competition in Russian"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/537-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Турска филология с бизнес комуникация",
+        "en": "Turkish Studies with Business Communication"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; тест по български език и литература; ДЗИ по български език и литература; сертификат за владеене на чужд език на ниво A1, А2, В1, В2, C1 или C2",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; foreign language certificate at level A1 to C2"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/538-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Археология",
+        "en": "Archaeology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по история; ДЗИ по история и цивилизации; тест по български език и литература; ДЗИ по български език и литература; състезание по история",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in history; matura (ДЗИ) in history and civilizations; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in history"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: история и цивилизации",
+          "en": "Diploma grades: history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/260-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "История",
+        "en": "History"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по история; ДЗИ по история и цивилизации; тест по български език и литература; ДЗИ по български език и литература; състезание по история",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in history; matura (ДЗИ) in history and civilizations; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in history"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: история и цивилизации",
+          "en": "Diploma grades: history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/259-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Теология",
+        "en": "Theology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по теология; тест по български език и литература; ДЗИ по български език и литература; тест по история; ДЗИ по история и цивилизации; състезание по история",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in theology; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; test in history; matura (ДЗИ) in history and civilizations; competition in history"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/261-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Връзки с обществеността",
+        "en": "Public Relations"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература",
+          "en": "Diploma grades: Bulgarian language and literature"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение само срещу заплащане.",
+        "en": "Paid tuition only."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/262-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии, информатика и математика",
+        "en": "Information Technologies, Informatics and Mathematics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по български език и литература; ДЗИ по български език и литература; състезание по информатика; състезание по информационни технологии; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in informatics; competition in information technology; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/650-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по икономика и математика",
+        "en": "Methods of Teaching Economics and Mathematics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по икономика; тест по география; ДЗИ по география и икономика; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по български език и литература; ДЗИ по български език и литература; състезание по икономика; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in economics; test in geography; matura (ДЗИ) in geography and economics; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in economics; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или икономика или география и икономика",
+          "en": "Diploma grades: mathematics or economics or geography and economics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/879-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика",
+        "en": "Economics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по икономика; тест по география; ДЗИ по география и икономика; тест по математика; ДЗИ по математика; тест по български език и литература; ДЗИ по български език и литература; състезание по икономика; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in economics; test in geography; matura (ДЗИ) in geography and economics; test in mathematics; matura (ДЗИ) in mathematics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in economics; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или икономика или география и икономика",
+          "en": "Diploma grades: mathematics or economics or geography and economics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/122-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Бизнес математика",
+        "en": "Business Mathematics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по математика; ДЗИ по математика; тест по информатика ДЗИ по информатика; ДЗИ по информационни технологии; тест по икономика; ДЗИ по география и икономика; тест по български език и литература; ДЗИ по български език и литература; състезание по информатика; състезание по информационни технологии; състезание по икономика; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in economics; matura (ДЗИ) in geography and economics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in informatics; competition in information technology; competition in economics; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/311-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърен дизайн и мултимедия",
+        "en": "Computer Design and Multimedia"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по математика; ДЗИ по математика; тест по български език и литература; ДЗИ по български език и литература; състезание по информатика; състезание по информационни технологии; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in mathematics; matura (ДЗИ) in mathematics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in informatics; competition in information technology; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/877-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Дигитални технологии и изкуствен интелект",
+        "en": "Digital Technologies and Artificial Intelligence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по математика; ДЗИ по математика; тест по български език и литература; ДЗИ по български език и литература; състезание по информатика; състезание по информационни технологии; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in mathematics; matura (ДЗИ) in mathematics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in informatics; competition in information technology; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/907-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно инженерство",
+        "en": "Software Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по математика; ДЗИ по математика; тест по български език и литература; ДЗИ по български език и литература; състезание по информатика; състезание по информационни технологии; състезание по математика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in mathematics; matura (ДЗИ) in mathematics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in informatics; competition in information technology; competition in mathematics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/892-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по биология и химия",
+        "en": "Methods of Teaching Biology and Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по биология; ДЗИ по биология и здравно образование; тест по химия; ДЗИ по химия и опазване на околната среда; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по химия; състезание по биология; състезание по физика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in biology; matura (ДЗИ) in biology and health education; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in chemistry; competition in biology; competition in physics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: биология и здравно образование или химия и опазване на околната среда",
+          "en": "Diploma grades: biology and health education or chemistry and environmental protection"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/71-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по география и биология",
+        "en": "Methods of Teaching Geography and Biology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по география; ДЗИ по география и икономика; тест по биология; ДЗИ по биология и здравно образование; тест по химия; ДЗИ по химия и опазване на околната среда; тест по български език и литература; ДЗИ по български език и литература; състезание по биология; състезание по география; състезание по химия",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in geography; matura (ДЗИ) in geography and economics; test in biology; matura (ДЗИ) in biology and health education; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in biology; competition in geography; competition in chemistry"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: география и икономика или биология и здравно образование",
+          "en": "Diploma grades: geography and economics or biology and health education"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/73-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по природни науки",
+        "en": "Methods of Teaching Natural Sciences"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по биология; ДЗИ по биология и здравно образование; тест по химия; ДЗИ по химия и опазване на околната среда; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по химия; състезание по биология; състезание по физика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in biology; matura (ДЗИ) in biology and health education; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in chemistry; competition in biology; competition in physics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: биология и здравно образование или химия и опазване на околната среда или физика и астрономия",
+          "en": "Diploma grades: biology and health education or chemistry and environmental protection or physics and astronomy"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/649-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Туризъм",
+        "en": "Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по география; тест по икономика; ДЗИ по география и икономика; тест по биология; ДЗИ по биология и здравно образование; тест по български език и литература; ДЗИ по български език и литература; състезание по биология; състезание по география",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in geography; test in economics; matura (ДЗИ) in geography and economics; test in biology; matura (ДЗИ) in biology and health education; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in biology; competition in geography"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: география и икономика или чужд език",
+          "en": "Diploma grades: geography and economics or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/589-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Астрономия",
+        "en": "Astronomy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по физика; ДЗИ по физика и астрономия; тест по математика; ДЗИ по математика; тест по химия; ДЗИ по химия и опазване на околната среда; тест по български език и литература; ДЗИ по български език и литература; състезание по химия; състезание по физика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in physics; matura (ДЗИ) in physics and astronomy; test in mathematics; matura (ДЗИ) in mathematics; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in chemistry; competition in physics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: физика и астрономия или математика",
+          "en": "Diploma grades: physics and astronomy or mathematics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/88-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска химия",
+        "en": "Medical Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по химия; ДЗИ по химия и опазване на околната среда; тест по биология; ДЗИ по биология и здравно образование; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по химия; състезание по физика; състезание по биология",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in biology; matura (ДЗИ) in biology and health education; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in chemistry; competition in physics; competition in biology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия и опазване на околната среда или физика и астрономия или биология и здравно образование",
+          "en": "Diploma grades: chemistry and environmental protection or physics and astronomy or biology and health education"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/541-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по биология; ДЗИ по биология и здравно образование; тест по химия; ДЗИ по химия и опазване на околната среда; тест по география; ДЗИ по география и икономика; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по география; състезание по химия; състезание по биология; състезание по физика",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in biology; matura (ДЗИ) in biology and health education; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in geography; matura (ДЗИ) in geography and economics; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in geography; competition in chemistry; competition in biology; competition in physics"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: биология и здравно образование или химия и опазване на околната среда",
+          "en": "Diploma grades: biology and health education or chemistry and environmental protection"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/75-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Устойчиво развитие и туризъм",
+        "en": "Sustainable Development and Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по биология; ДЗИ по биология и здравно образование; тест по география; ДЗИ по география и икономика; тест по български език и литература; ДЗИ по български език и литература; състезание по биология; състезание по география",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in biology; matura (ДЗИ) in biology and health education; test in geography; matura (ДЗИ) in geography and economics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in biology; competition in geography"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: биология и здравно образование или география и икономика",
+          "en": "Diploma grades: biology and health education or geography and economics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/905-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "География и регионална политика",
+        "en": "Geography and Regional Policy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по география; ДЗИ по география и икономика; тест по физика; ДЗИ по физика и астрономия; тест по химия; ДЗИ по химия и опазване на околната среда; тест по биология; ДЗИ по биология и здравно образование; тест по български език и литература; ДЗИ по български език и литература; състезание по химия; състезание по география; състезание по физика; състезание по биология",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in geography; matura (ДЗИ) in geography and economics; test in physics; matura (ДЗИ) in physics and astronomy; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in biology; matura (ДЗИ) in biology and health education; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in chemistry; competition in geography; competition in physics; competition in biology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: география и икономика или български език и литература",
+          "en": "Diploma grades: geography and economics or Bulgarian language and literature"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/399-kvalifikaciya-08-08-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита",
+        "en": "Plant Protection"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по биология; ДЗИ по биология и здравно образование; тест по химия; ДЗИ по химия и опазване на околната среда; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по физика; състезание по химия; състезание по биология",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in biology; matura (ДЗИ) in biology and health education; test in chemistry; matura (ДЗИ) in chemistry and environmental protection; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in physics; competition in chemistry; competition in biology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: биология и здравно образование или химия и опазване на околната среда",
+          "en": "Diploma grades: biology and health education or chemistry and environmental protection"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/82-kvalifikaciya-09-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и чужд език",
+        "en": "Primary School Education and Foreign Language Teaching (English)"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/166-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика",
+        "en": "Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/208-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Education"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/163-kvalifikaciya-10-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика",
+        "en": "Preschool Education"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/439-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/214-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/582-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по изобразително изкуство",
+        "en": "Pedagogy of Teaching Fine Arts"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/168-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по музика",
+        "en": "Pedagogy of Teaching Music"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/164-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по техника и технологии",
+        "en": "Pedagogy of Teaching Techniques and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по технологии и предприемачество; тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technologies and entrepreneurship; test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: физика и астрономия или математика",
+          "en": "Diploma grades: physics and astronomy or mathematics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/93-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по физическо възпитание",
+        "en": "Pedagogy of Teaching Sports"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/210-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Социални дейности",
+        "en": "Social Activities"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или история и цивилизации",
+          "en": "Diploma grades: Bulgarian language and literature or history and civilizations"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/212-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии за автоматизация на производството",
+        "en": "Computer Technologies in Automated Manufacturing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия",
+          "en": "Diploma grades: mathematics or physics and astronomy"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/542-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Интелигентни комуникационни системи и мрежи",
+        "en": "Intelligent Communication Systems and Networks"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия",
+          "en": "Diploma grades: mathematics or physics and astronomy"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/265-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Системи за сигурност",
+        "en": "Security Systems"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; ДЗИ по математика; тест по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; matura (ДЗИ) in mathematics; test in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия",
+          "en": "Diploma grades: mathematics or physics and astronomy"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/274-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технологии за киберсигурност",
+        "en": "Cybersecurity Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия",
+          "en": "Diploma grades: mathematics or physics and astronomy"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/894-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Инженерна логистика",
+        "en": "Engineering Logistics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по икономика; тест по български език и литература; ДЗИ по български език и литература; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in economics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия или икономика",
+          "en": "Diploma grades: mathematics or physics and astronomy or economics"
+        }
+      ],
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/269-kvalifikaciya-07-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Геодезия",
+        "en": "Geodesy"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по техническа подготовка; тест по математика; ДЗИ по математика; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по физика; ДЗИ по физика и астрономия; тест по български език и литература; ДЗИ по български език и литература; състезание по геодезия; състезание по техническа подготовка; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in technical training; test in mathematics; matura (ДЗИ) in mathematics; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in physics; matura (ДЗИ) in physics and astronomy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in geodesy; competition in technical training; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или физика и астрономия",
+          "en": "Diploma grades: mathematics or physics and astronomy"
+        }
+      ],
+      "notes": {
+        "bg": "Магистърска степен след средно образование (инженер-геодезист).",
+        "en": "Master's degree directly after secondary school (geodetic engineer)."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/402-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и информационни технологии",
+        "en": "Primary School Education and Information Technologies"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Колеж – Добрич",
+        "en": "College in Dobrich"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по български език и литература; ДЗИ по български език и литература; тест по гражданско образование; ДЗИ по философия; тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по математика; ДЗИ по математика; състезание по информатика; състезание по информационни технологии; състезание по математика; състезание по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; test in civic education; matura (ДЗИ) in philosophy; test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in mathematics; matura (ДЗИ) in mathematics; competition in informatics; competition in information technology; competition in mathematics; competition in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или информатика или информационни технологии",
+          "en": "Diploma grades: Bulgarian language and literature or informatics or information technology"
+        }
+      ],
+      "notes": {
+        "bg": "Колеж в Добрич.",
+        "en": "Taught at the College in Dobrich."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1-kvalifikaciya-09-28-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и чужд език",
+        "en": "Primary School Education and Foreign Language – English"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Колеж – Добрич",
+        "en": "College in Dobrich"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "notes": {
+        "bg": "Колеж в Добрич.",
+        "en": "Taught at the College in Dobrich."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/2-kvalifikaciya-09-28-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика и чужд език",
+        "en": "Preschool Education and Foreign Language – English"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Колеж – Добрич",
+        "en": "College in Dobrich"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по английски език; ДЗИ по английски език; сертификат за владеене на чужд език на ниво А1, А2, В1, В2, C1 или C2; тест по гражданско образование; ДЗИ по философия; тест по български език и литература; ДЗИ по български език и литература; състезание по български език и литература",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in English; matura (ДЗИ) in English; foreign language certificate at level A1 to C2; test in civic education; matura (ДЗИ) in philosophy; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: български език и литература или чужд език",
+          "en": "Diploma grades: Bulgarian language and literature or a foreign language"
+        }
+      ],
+      "notes": {
+        "bg": "Колеж в Добрич.",
+        "en": "Taught at the College in Dobrich."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/8-kvalifikaciya-09-28-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информатика и информационни технологии",
+        "en": "Informatics and Information Technologies"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Колеж – Добрич",
+        "en": "College in Dobrich"
+      },
+      "exams": [
+        {
+          "bg": "Една оценка по избор, умножена по 3: тест по информатика; ДЗИ по информатика; ДЗИ по информационни технологии; тест по математика; ДЗИ по математика; тест по български език и литература; ДЗИ по български език и литература; състезание по математика; състезание по информатика; състезание по информационни технологии",
+          "en": "One grade of the applicant's choice, multiplied by 3: test in informatics; matura (ДЗИ) in informatics; matura (ДЗИ) in information technology; test in mathematics; matura (ДЗИ) in mathematics; test in Bulgarian language and literature; matura (ДЗИ) in Bulgarian language and literature; competition in mathematics; competition in informatics; competition in information technology"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика или информатика или информационни технологии",
+          "en": "Diploma grades: mathematics or informatics or information technology"
+        }
+      ],
+      "notes": {
+        "bg": "Колеж в Добрич.",
+        "en": "Taught at the College in Dobrich."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/276-kvalifikaciya-09-28-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Краезнание",
+        "en": "Country Studies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Приемът е след бакалавър или магистър; за част от програмите има и прием след професионален бакалавър.",
+        "en": "Open to holders of a bachelor's or master's degree; some programs also admit professional bachelor graduates."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1017-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Чуждоезиково обучение (английски език)",
+        "en": "English Studies – Foreign Language Teaching"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1043-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Английска филология: Езиково обслужване на туризма и бизнеса",
+        "en": "English Studies – Language Service of Tourism and Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1159-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Английска филология: Лингвистика и превод",
+        "en": "English Studies – Linguistics and Translation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1003-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Българска филология: Лингвистика и масови комуникации",
+        "en": "Bulgarian Studies – Linguistics and Mass Communications"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1009-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Българска филология: Семиотика на културата",
+        "en": "Bulgarian Studies – Cultural Semiotics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1013-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Немска филология: Езиково обслужване на туризма и бизнеса",
+        "en": "German Studies – Language Service of Tourism and Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1023-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Руска филология: Езиково обслужване на туризма и бизнеса",
+        "en": "Russian Studies – Language Service of Tourism and Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1029-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Турска филология: Езиково обслужване на туризма и бизнеса",
+        "en": "Turkish Studies – Language Service of Tourism and Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1035-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Турска филология: Лингвистика и превод",
+        "en": "Turkish Studies – Linguistics and Translation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1037-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Археология",
+        "en": "Archaeology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1005-kvalifikaciya-08-14-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "История на Югоизточна Европа",
+        "en": "History of South-Eastern Europe"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1015-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Културно-историческо наследство и туризъм",
+        "en": "Cultural and Historical Heritage and Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1021-kvalifikaciya-08-14-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Християнско наследство и поклонничество",
+        "en": "Christian Heritage and Pilgrimage"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1041-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "ПР в публичната администрация",
+        "en": "PR in Public Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1027-kvalifikaciya-09-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по математика и информатика",
+        "en": "Methods of Teaching Mathematics and Informatics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1097-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на бизнеса",
+        "en": "Economics and Business Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1087-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Статистика и иконометрия",
+        "en": "Statistics and Econometrics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1105-kvalifikaciya-07-14-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно инженерство",
+        "en": "Software Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1103-kvalifikaciya-07-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Софтуерни технологии",
+        "en": "Software Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Приемът е след бакалавър или магистър; за част от програмите има и прием след професионален бакалавър.",
+        "en": "Open to holders of a bachelor's or master's degree; some programs also admit professional bachelor graduates."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1099-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "География и интерактивно образование",
+        "en": "Geography and Interactive Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1051-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Дидактика на биологията и здравното образование",
+        "en": "Didactics of Biology and Health Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1053-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Методология на обучението по химия и опазване на околната среда",
+        "en": "Methodology of Teaching Chemistry and Environmental Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1065-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Астрофизика",
+        "en": "Astrophysics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1047-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Метеорология",
+        "en": "Meteorology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1045-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Екологична химия",
+        "en": "Ecological Chemistry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1055-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска химия",
+        "en": "Medical Chemistry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1063-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Екология на микроорганизмите, биотехнологии, пречистване и контрол",
+        "en": "Ecology of Microorganisms, Biotechnology, Purification and Control"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1061-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Управление и опазване на екосистемите",
+        "en": "Management and Conservation of Ecosystems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1077-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна география и географски информационни системи",
+        "en": "Applied Geography and Geographic Information Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1069-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Регионално развитие и туризъм",
+        "en": "Regional Development and Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1075-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита",
+        "en": "Plant Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Приемът е след бакалавър или магистър; за част от програмите има и прием след професионален бакалавър.",
+        "en": "Open to holders of a bachelor's or master's degree; some programs also admit professional bachelor graduates."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1071-kvalifikaciya-08-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Управление на образованието",
+        "en": "Education Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1143-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Иновации в началното образование",
+        "en": "Innovations in Primary School Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1111-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Иновации в предучилищното образование",
+        "en": "Innovations in Preschool Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1119-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Иновации в предучилищното и началното образование",
+        "en": "Innovations in Preschool and Primary School Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Приемът е след бакалавър или магистър; за част от програмите има и прием след професионален бакалавър.",
+        "en": "Open to holders of a bachelor's or master's degree; some programs also admit professional bachelor graduates."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1113-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и информационни технологии",
+        "en": "Primary School Education and Information Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1129-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Логопедия",
+        "en": "Logopaedics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1123-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ресурсен учител",
+        "en": "Resource Teacher"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1137-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Социално-педагогическо консултиране",
+        "en": "Social and Pedagogical Consulting"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1141-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Иновации в технологичното обучение и предприемачество",
+        "en": "Innovations in Technological Education and Entrepreneurship"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1121-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Музикална педагогика",
+        "en": "Music Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1127-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по визуални изкуства – Графика и графична комуникация",
+        "en": "Pedagogy of Teaching Visual Arts – Graphics and Graphic Communication"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1131-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по визуални изкуства – Живопис",
+        "en": "Pedagogy of Teaching Visual Arts – Painting"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1133-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт в училище",
+        "en": "Physical Education and Sports in School"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1145-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Регулиране и контрол в системата на социалните дейности",
+        "en": "Regulation and Control in the Social Activities System"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1135-kvalifikaciya-08-04-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии за автоматизация на производството",
+        "en": "Computer Technologies in Automated Manufacturing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1153-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Комуникационни и информационни системи",
+        "en": "Communication and Information Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Приемът е след бакалавър или магистър; за част от програмите има и прием след професионален бакалавър.",
+        "en": "Open to holders of a bachelor's or master's degree; some programs also admit professional bachelor graduates."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1155-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Сигнално-охранителни системи и технологии",
+        "en": "Signal Security Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1157-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Геоматика",
+        "en": "Geomatics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1147-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Експлоатация на технически системи",
+        "en": "Exploitation of Technical Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1149-kvalifikaciya-07-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Инженерна логистика",
+        "en": "Engineering Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1151-kvalifikaciya-07-23-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Административна и организационна сигурност",
+        "en": "Administrative and Organizational Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/1173-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Интегрирани системи за дистанционно наблюдение и контрол",
+        "en": "Integrated Remote Sensing and Control Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма с Висше военноморско училище „Н. Й. Вапцаров“ и Икономически университет – Варна.",
+        "en": "Joint program with the Vaptsarov Naval Academy and the Varna University of Economics."
+      },
+      "url": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Съвременни системи в земеделието",
+        "en": "Modern Agricultural Systems"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма с Технически университет – Варна и Икономически университет – Варна.",
+        "en": "Joint program with the Technical University of Varna and the Varna University of Economics."
+      },
+      "url": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Уеб дизайн и сигурност",
+        "en": "Web Design and Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма с Висше военноморско училище „Н. Й. Вапцаров“ и Икономически университет – Варна.",
+        "en": "Joint program with the Vaptsarov Naval Academy and the Varna University of Economics."
+      },
+      "url": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в геодезията",
+        "en": "Information Technologies in Geodesy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма с Минно-геоложки университет „Св. Иван Рилски“.",
+        "en": "Joint program with the University of Mining and Geology “St. Ivan Rilski”."
+      },
+      "url": "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Управление на образованието",
+        "en": "Education Management"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Теория на възпитанието и дидактика",
+        "en": "Theory of Education and Didactics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика",
+        "en": "Preschool Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по музика",
+        "en": "Methods of Teaching Music"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по изобразително изкуство",
+        "en": "Methods of Teaching Fine Arts"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по техника и технологии",
+        "en": "Methods of Teaching Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по физическо възпитание и спорт",
+        "en": "Methods of Teaching Physical Education and Sports"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по чужд език (английски език)",
+        "en": "Methods of Teaching a Foreign Language (English)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по чужд език (руски език)",
+        "en": "Methods of Teaching a Foreign Language (Russian)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по математика и информатика",
+        "en": "Methods of Teaching Mathematics and Informatics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по биология и здравно образование",
+        "en": "Methods of Teaching Biology and Health Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по химия и опазване на околната среда",
+        "en": "Methods of Teaching Chemistry and Environmental Protection"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Германски езици (Съвременен английски език)",
+        "en": "Germanic Languages (Modern English)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Германски езици (Съвременен немски език)",
+        "en": "Germanic Languages (Modern German)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Тюркски езици (Турски език)",
+        "en": "Turkic Languages (Turkish)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Славянски езици (Руски език)",
+        "en": "Slavic Languages (Russian)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Литература на народите на Европа, Америка, Африка, Азия и Австралия (Немска литература)",
+        "en": "Literature of the Peoples of Europe, America, Africa, Asia and Australia (German Literature)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Археология (Антична нумизматика)",
+        "en": "Archaeology (Ancient Numismatics)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "История на България (Нова българска история)",
+        "en": "History of Bulgaria (Modern Bulgarian History)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление извън сферата на материалното производство (Социални дейности)",
+        "en": "Organization and Management outside Material Production (Social Activities)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Faculty of Education"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Медицинска физика",
+        "en": "Medical Physics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Органична химия",
+        "en": "Organic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда (на български език)",
+        "en": "Ecology and Environmental Protection (in Bulgarian)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда (на английски език)",
+        "en": "Ecology and Environmental Protection (in English)"
+      },
+      "degree": "doctor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Математически анализ",
+        "en": "Mathematical Analysis"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Алгебра и теория на числата",
+        "en": "Algebra and Number Theory"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Информатика",
+        "en": "Informatics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Комуникационни мрежи и системи",
+        "en": "Communication Networks and Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Автоматизирани системи за обработка на информация и управление",
+        "en": "Automated Information Processing and Control Systems"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Фотограметрия и дистанционни методи",
+        "en": "Photogrammetry and Remote Sensing Methods"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Инженерна логистика",
+        "en": "Engineering Logistics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Места в конкурса за 2026/2027 година.",
+        "en": "Places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
+    "https://www.shu.bg/admission/priem-sled-visshe-obrazovanie/",
+    "https://www.shu.bg/admission/priem/",
+    "https://www.shu.bg/admission/spravochniczi-za-kandidat-studenti/",
+    "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/",
+    "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf",
+    "https://www.shu.bg/faculties-fhn/specialnosti/",
+    "https://www.shu.bg/en/admission-en/bachelors-degree-programmes/",
+    "https://www.shu.bg/en/admission-en/masters-degree-programmes/"
+  ]
+}

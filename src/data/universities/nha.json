@@ -1,0 +1,1775 @@
+{
+  "name": "Национална художествена академия",
+  "nameEn": "National Academy of Art",
+  "shortName": "НХА",
+  "shortNameEn": "NAA",
+  "type": "public",
+  "city": "sofia",
+  "branchCities": ["burgas"],
+  "branches": [
+    {
+      "bg": "Бургас",
+      "en": "Burgas"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Шипка“ 1, 1000 София",
+    "en": "1 Shipka Str., 1000 Sofia"
+  },
+  "website": "https://nha.bg",
+  "admissionsUrl": "https://nha.bg/bg/kategoriq/kandidatstvane",
+  "applyOnlineUrl": "https://ams.nha.bg",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Учебно-методичен отдел (прием); приемно време: пн 14–16, вт 10–12, ср 10–12 и 14–16, чт и пт 10–12",
+        "en": "Teaching-Methodical Department (admissions); office hours: Mon 14-16, Tue 10-12, Wed 10-12 and 14-16, Thu and Fri 10-12"
+      },
+      "phones": [
+        "02 988 1702"
+      ],
+      "email": "r.radenkova@nha.bg"
+    },
+    {
+      "label": {
+        "bg": "Докторанти и кандидат-студенти (Мария Михайлова)",
+        "en": "Doctoral students and applicants (Maria Mihailova)"
+      },
+      "phones": [
+        "02 988 1702"
+      ],
+      "email": "m.mihailova@nha.bg"
+    },
+    {
+      "label": {
+        "bg": "Ректорат",
+        "en": "Rector's office"
+      },
+      "phones": [
+        "02 988 1701"
+      ],
+      "email": "rector@nha.bg"
+    },
+    {
+      "label": {
+        "bg": "Филиал Бургас – учебно-методичен отдел",
+        "en": "Burgas branch – teaching-methodical department"
+      },
+      "phones": [
+        "056 700 040"
+      ],
+      "email": "p.kazakova@nha.bg"
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://nha.bg/bg/podkategoriq/bakalavar",
+      "programsUrl": "https://nha.bg/bg/podkategoriq/bakalavarski-specialnosti",
+      "deadline": {
+        "date": "2026-06-30",
+        "note": {
+          "bg": "Онлайн подаване 15–30 юни 2026; удължени срокове до 7 юли (Приложни изкуства и дизайн) и 10 юли (Изкуствознание). Втора сесия: 1–10 септември 2026.",
+          "en": "Online submission 15-30 June 2026; extended deadlines to 7 July (Applied Arts and Design) and 10 July (Art History). Second session: 1-10 September 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Онлайн подаване на документи",
+            "en": "Online application"
+          },
+          "date": "15.06 – 30.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Начало на изпитите",
+            "en": "Start of the entrance exams"
+          },
+          "date": "01.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Изложба на изпитните работи – Изящни изкуства",
+            "en": "Exhibition of exam works – Fine Arts"
+          },
+          "date": "07.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Изложба на изпитните работи – Приложни изкуства и дизайн",
+            "en": "Exhibition of exam works – Applied Arts and Design"
+          },
+          "date": "12.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване – първи етап",
+            "en": "Enrollment – first round"
+          },
+          "date": "17.07 – 23.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване – втори етап",
+            "en": "Enrollment – second round"
+          },
+          "date": "27.07 – 31.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Септемврийска сесия: подаване на документи",
+            "en": "September session: application"
+          },
+          "date": "01.09 – 10.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Диплома за средно образование (или удостоверение за завършен 12. клас, ако дипломата още не е издадена)",
+          "en": "Secondary school diploma (or a certificate of completion if the diploma is not yet issued)"
+        },
+        {
+          "bg": "Документ за особен статус (решение на ТЕЛК), ако е приложимо",
+          "en": "Proof of special status (TELK decision), if applicable"
+        },
+        {
+          "bg": "Протокол с оценка и снимки на конкурсни работи по чл. 10 от правилника, ако е приложимо",
+          "en": "Committee protocol with a grade and photos of competition works under Art. 10 of the regulations, if applicable"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Два творчески изпита по специалност (рисуване, живопис, композиция, моделиране или събеседване по портфолио)",
+          "en": "Two creative exams per specialty (drawing, painting, composition, modelling or a portfolio interview)"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Държавна такса 28 евро за изпит за всяка специалност",
+          "en": "State fee: 28 euro per exam, per specialty"
+        },
+        {
+          "bg": "Такса за материали 12 евро за специалност",
+          "en": "Materials fee: 12 euro per specialty"
+        }
+      ],
+      "notes": {
+        "bg": "Документите се подават само онлайн. Подробната програма на изпитите е на https://nha.bg/bg/stranica/programa-na-konkursnite-izpiti-2026",
+        "en": "Documents are submitted online only. The detailed exam schedule is at https://nha.bg/bg/stranica/programa-na-konkursnite-izpiti-2026"
+      }
+    },
+    "master": {
+      "url": "https://nha.bg/bg/podkategoriq/magistar",
+      "programsUrl": "https://nha.bg/bg/podkategoriq/magisturski-programi",
+      "deadline": {
+        "date": "2026-06-30",
+        "note": {
+          "bg": "Първи прием на места, финансирани от държавата.",
+          "en": "First round for state-funded places."
+        },
+        "sourceUrl": "https://www.nha.bg/bg/stranica/dokumenti-za-kandidatstvane-za-202021"
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Втора сесия: подаване на документи (онлайн)",
+            "en": "Second session: online application"
+          },
+          "date": "01.09 – 10.09.2026"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио; допълнителни изисквания за някои специалности (приложение 1 към правилника)",
+          "en": "Interview with a committee and a portfolio; extra requirements for some specialties (Appendix 1 of the regulations)"
+        }
+      ],
+      "notes": {
+        "bg": "Магистърските програми в НХА са 1,5 години, освен Дигитални изкуства (2) и Теория и практика на художественото образование (1).",
+        "en": "Master's programs last 1.5 years, except Digital Arts (2) and Theory and Practice of Art Education (1)."
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2026-07-05",
+          "note": {
+            "bg": "Удължение за магистърските програми на Факултета за изящни изкуства.",
+            "en": "Extension for master’s programs at the Faculty of Fine Arts."
+          },
+          "sourceUrl": "https://www.nha.bg/bg/novina/uduljava-se-srokut-za-podavane-na-dokumenti-za-kandidatstvane"
+        },
+        {
+          "date": "2026-07-10",
+          "note": {
+            "bg": "Удължение за магистърските програми на Факултета за приложни изкуства и дизайн.",
+            "en": "Extension for master’s programs at the Faculty of Applied Arts and Design."
+          },
+          "sourceUrl": "https://www.nha.bg/bg/novina/uduljava-se-srokut-za-podavane-na-dokumenti-za-kandidatstvane"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "programsUrl": "https://nha.bg/bg/podkategoriq/doktor",
+      "deadline": {
+        "date": "2026-10-18",
+        "note": {
+          "bg": "Конкурс за редовни докторанти 2026/2027, обявен в Държавен вестник бр. 74 от 18.08.2026",
+          "en": "Competition for full-time doctoral students 2026/2027, announced in State Gazette issue 74 of 18 August 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обява в Държавен вестник, бр. 74",
+            "en": "Notice in State Gazette, issue 74"
+          },
+          "date": "18.08.2026"
+        },
+        {
+          "label": {
+            "bg": "Конкурсни изпити",
+            "en": "Entrance exams"
+          },
+          "date": {
+            "bg": "ноември 2026",
+            "en": "November 2026"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до Ректора по образец",
+          "en": "Application to the Rector (template)"
+        },
+        {
+          "bg": "Автобиография",
+          "en": "CV"
+        },
+        {
+          "bg": "Дипломи за бакалавър и магистър – оригинал и копие",
+          "en": "Bachelor's and master's diplomas – original and copy"
+        },
+        {
+          "bg": "Удостоверение за магистърска степен, ако дипломата още не е издадена",
+          "en": "Certificate of the master's degree if the diploma is not yet issued"
+        },
+        {
+          "bg": "Карта за информация по GDPR и декларация",
+          "en": "GDPR information card and declaration"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 153,39 евро",
+          "en": "Application fee: 153.39 euro"
+        }
+      ],
+      "notes": {
+        "bg": "22 места за редовна форма по програма „Изкуствознание и изобразителни изкуства“.",
+        "en": "22 full-time places in the program \"Art Studies and Fine Arts\"."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Живопис",
+        "en": "Painting"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на облечена полуфигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a clothed half-figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Живопис на портрет на полуфигура по натура (8 ч.)",
+          "en": "Exam II: Painting of a half-figure portrait from life (8 hours)"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас.",
+        "en": "Also taught at the Burgas branch."
+      },
+      "url": "https://nha.bg/bg/stranica/jivopis"
+    },
+    {
+      "name": {
+        "bg": "Стенопис",
+        "en": "Mural Painting"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на седяща полуфигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a seated half-figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Натюрморт с бяла геометрична форма (6 ч.) и събеседване по поне 10 свободни работи",
+          "en": "Exam II: Still life with a white geometric form (6 hours) and an interview on at least 10 free works"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/stenopis"
+    },
+    {
+      "name": {
+        "bg": "Скулптура",
+        "en": "Sculpture"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Моделиране на глава по натура (8 ч.)",
+          "en": "Exam I: Modelling a head from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Три рисунки на седяща фигура (6 ч.) и събеседване по поне 10 работи",
+          "en": "Exam II: Three drawings of a seated figure (6 hours) and an interview on at least 10 works"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/skulptura"
+    },
+    {
+      "name": {
+        "bg": "Графика",
+        "en": "Graphic Arts"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на цяла фигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a full figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Композиция на тема по жребий (8 ч.)",
+          "en": "Exam II: Composition on a theme drawn by lot (8 hours)"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас.",
+        "en": "Also taught at the Burgas branch."
+      },
+      "url": "https://nha.bg/bg/stranica/grafika"
+    },
+    {
+      "name": {
+        "bg": "Книга, илюстрация, печатна графика",
+        "en": "Book, Illustration, Printmaking"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на седяща цяла фигура (8 ч.)",
+          "en": "Exam I: Drawing of a seated full figure (8 hours)"
+        },
+        {
+          "bg": "II изпит: Пространствена композиция с два от четири предмета (4 ч.) и цветна задача с ограничена палитра (4 ч.)",
+          "en": "Exam II: Spatial composition with two of four objects (4 hours) and a color task with a limited palette (4 hours)"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас.",
+        "en": "Also taught at the Burgas branch."
+      },
+      "url": "https://nha.bg/bg/stranica/kniga-ilustraciy-pechatna-grafika"
+    },
+    {
+      "name": {
+        "bg": "Плакат и визуална комуникация",
+        "en": "Poster and Visual Communication"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Плакат с текст на тема по жребий (8 ч.)",
+          "en": "Exam I: Poster with text on a theme drawn by lot (8 hours)"
+        },
+        {
+          "bg": "II изпит: Рисунка на седяща полуфигура по натура (8 ч.)",
+          "en": "Exam II: Drawing of a seated half-figure from life (8 hours)"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас.",
+        "en": "Also taught at the Burgas branch."
+      },
+      "url": "https://nha.bg/bg/stranica/plakat-i-vizualna-komunikaciy"
+    },
+    {
+      "name": {
+        "bg": "Изкуствознание",
+        "en": "Art Studies"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за изящни изкуства",
+        "en": "Faculty of Fine Arts"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Писмен изпит по история на българското изобразително изкуство (6 ч.)",
+          "en": "Exam I: Written exam on the history of Bulgarian fine art (6 hours)"
+        },
+        {
+          "bg": "II изпит: Устен изпит",
+          "en": "Exam II: Oral exam"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/izkustvoznanie"
+    },
+    {
+      "name": {
+        "bg": "Резба",
+        "en": "Carving"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Аналитична рисунка на цяла фигура (8 ч.)",
+          "en": "Exam I: Analytical drawing of a full figure (8 hours)"
+        },
+        {
+          "bg": "II изпит: Стилизирани скици на растителен лист и релеф в глина 30×30 см",
+          "en": "Exam II: Stylized sketches of a plant leaf and a clay relief of 30×30 cm"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/rezba"
+    },
+    {
+      "name": {
+        "bg": "Керамика",
+        "en": "Ceramics"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на полуфигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a half-figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Форма в глина от основни геометрични тела до 40 см (8 ч.)",
+          "en": "Exam II: Clay form built from basic geometric solids, up to 40 cm (8 hours)"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/keramika"
+    },
+    {
+      "name": {
+        "bg": "Сценография",
+        "en": "Scenography"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на цяла фигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a full figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Събеседване по портфолио от 15–20 работи, въпросник и репродукции",
+          "en": "Exam II: Interview on a portfolio of 15-20 works, a questionnaire and reproductions"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/scenografiy"
+    },
+    {
+      "name": {
+        "bg": "Текстил – изкуство и дизайн",
+        "en": "Textile: Art and Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на натюрморт и пет детайла (8 ч.)",
+          "en": "Exam I: Still life drawing with five detail studies (8 hours)"
+        },
+        {
+          "bg": "II изпит: Цветна композиция (6 ч.) и събеседване по портфолио от поне 10 свободни работи",
+          "en": "Exam II: Color composition (6 hours) and an interview on a portfolio of at least 10 free works"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/tekstil-izkustvo-i-dizain"
+    },
+    {
+      "name": {
+        "bg": "Метал",
+        "en": "Metal"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на цяла фигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a full figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Събеседване и портфолио до 10 работи",
+          "en": "Exam II: Interview and a portfolio of up to 10 works"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/metal"
+    },
+    {
+      "name": {
+        "bg": "Индустриален дизайн",
+        "en": "Industrial Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Натюрморт от геометрични тела в перспектива и светлосянка (8 ч.)",
+          "en": "Exam I: Still life of solids in perspective with shading (8 hours)"
+        },
+        {
+          "bg": "II изпит: Проектен чертеж на предмет от бита на тема по жребий (8 ч.)",
+          "en": "Exam II: Project drawing of an everyday object on a theme drawn by lot (8 hours)"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/industrialen-dizain"
+    },
+    {
+      "name": {
+        "bg": "Рекламен дизайн",
+        "en": "Advertising Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Цветно изобразяване на ахроматична геометрична композиция по натура (8 ч.)",
+          "en": "Exam I: Color rendering of an achromatic geometric composition from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Проект за билборд (8 ч.)",
+          "en": "Exam II: Billboard project (8 hours)"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/reklamen-dizain"
+    },
+    {
+      "name": {
+        "bg": "Дизайн на порцелан и стъкло",
+        "en": "Porcelain and Glass Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на седяща полуфигура (6 ч.)",
+          "en": "Exam I: Drawing of a seated half-figure (6 hours)"
+        },
+        {
+          "bg": "II изпит: Композиция в глина от 4–6 равни цилиндъра, 30×30 см (6 ч.)",
+          "en": "Exam II: Clay composition of 4-6 equal cylinders, 30×30 cm (6 hours)"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/dizain-na-porcelan-i-stuklo"
+    },
+    {
+      "name": {
+        "bg": "Дизайн за детската среда",
+        "en": "Design for the Children's Environment"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на полуфигура по натура (8 ч.)",
+          "en": "Exam I: Drawing of a half-figure from life (8 hours)"
+        },
+        {
+          "bg": "II изпит: Цветен проект на детско пространство (8 ч.)",
+          "en": "Exam II: Color project for a children's space (8 hours)"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/dizain-za-detskata-sreda"
+    },
+    {
+      "name": {
+        "bg": "Моден дизайн",
+        "en": "Fashion Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I изпит: Драпирана фигура върху манекен (5 ч.) и цветно продължение (3 ч.)",
+          "en": "Exam I: Draped figure on a mannequin (5 hours) and a color continuation (3 hours)"
+        },
+        {
+          "bg": "II изпит: Проект на модна обувка (6 ч.) и събеседване",
+          "en": "Exam II: Design of a fashion shoe (6 hours) and an interview"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас.",
+        "en": "Also taught at the Burgas branch."
+      },
+      "url": "https://nha.bg/bg/stranica/moden-dizain"
+    },
+    {
+      "name": {
+        "bg": "Реставрация",
+        "en": "Restoration"
+      },
+      "degree": "master-after-secondary",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "years": 5,
+      "exams": [
+        {
+          "bg": "I изпит: Рисунка на седяща полуфигура (8 ч.)",
+          "en": "Exam I: Drawing of a seated half-figure (8 hours)"
+        },
+        {
+          "bg": "II изпит: Живописна студия на натюрморт (8 ч.)",
+          "en": "Exam II: Still life painting study (8 hours)"
+        }
+      ],
+      "notes": {
+        "bg": "Единствената магистърска програма по реставрация; приема се след средно образование.",
+        "en": "The only master's program in restoration; admission is after secondary school."
+      },
+      "url": "https://nha.bg/bg/stranica/restavraciy-ma"
+    },
+    {
+      "name": {
+        "bg": "Живопис",
+        "en": "Painting"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/jivopis-ma"
+    },
+    {
+      "name": {
+        "bg": "Стенопис",
+        "en": "Mural Painting"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/stenopis-ma"
+    },
+    {
+      "name": {
+        "bg": "Артстъкло – витраж",
+        "en": "Art Glass – Stained Glass"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "notes": {
+        "bg": "Само във Филиал Бургас.",
+        "en": "Burgas branch only."
+      },
+      "url": "https://nha.bg/bg/stranica/artstuklo-vitraj-ma-samo-vuv-filial-burgas"
+    },
+    {
+      "name": {
+        "bg": "Скулптура",
+        "en": "Sculpture"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/skulptura-ma"
+    },
+    {
+      "name": {
+        "bg": "Скулптура – форма и движение",
+        "en": "Sculpture – Form and Movement"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/skulptura-forma-i-dvijenie-ma"
+    },
+    {
+      "name": {
+        "bg": "Графика",
+        "en": "Graphic Arts"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/grafika-ma"
+    },
+    {
+      "name": {
+        "bg": "Илюстрация",
+        "en": "Illustration"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/ilustraciy-ma"
+    },
+    {
+      "name": {
+        "bg": "Изкуство на книгата",
+        "en": "Book Art"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/izkustvo-na-knigata-ma"
+    },
+    {
+      "name": {
+        "bg": "Графичен дизайн",
+        "en": "Graphic Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/grafichen-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Шрифт",
+        "en": "Type Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/shrift-ma"
+    },
+    {
+      "name": {
+        "bg": "Графичен дизайн за непечатни медии",
+        "en": "Graphic Design for Non-Print Media"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/grafichen-dizain-na-nepechatni-medii-ma"
+    },
+    {
+      "name": {
+        "bg": "Плакат",
+        "en": "Poster"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/plakat-ma"
+    },
+    {
+      "name": {
+        "bg": "Визуална комуникация",
+        "en": "Visual Communication"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/vizualna-komunikaciy-ma"
+    },
+    {
+      "name": {
+        "bg": "Калиграфия",
+        "en": "Calligraphy"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/kaligrafiy-ma"
+    },
+    {
+      "name": {
+        "bg": "Модерно и съвременно изкуство",
+        "en": "Modern and Contemporary Art"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/moderno-i-suvremenno-izkustvo-ma"
+    },
+    {
+      "name": {
+        "bg": "Изкуствознание и културно наследство",
+        "en": "Art History and Cultural Heritage"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/izkustvoznanie-i-kulturno-nasledstvo-ma"
+    },
+    {
+      "name": {
+        "bg": "Културното наследство на българското Черноморие",
+        "en": "Cultural Heritage of the Bulgarian Black Sea Coast"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "notes": {
+        "bg": "Само във Филиал Бургас.",
+        "en": "Burgas branch only."
+      },
+      "url": "https://nha.bg/bg/stranica/kulturnoto-nasledstvo-na-bulgarskoto-chernomorie-ma-samo-vuv-filial-burgas"
+    },
+    {
+      "name": {
+        "bg": "Дигитални изкуства",
+        "en": "Digital Arts"
+      },
+      "degree": "master",
+      "years": 2,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/digitalni-izkustva-ma"
+    },
+    {
+      "name": {
+        "bg": "Фотография",
+        "en": "Photography"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/fotografiy-ma"
+    },
+    {
+      "name": {
+        "bg": "Теория и практика на художественото образование",
+        "en": "Theory and Practice of Art Education"
+      },
+      "degree": "master",
+      "years": 1,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "notes": {
+        "bg": "Като втора специалност.",
+        "en": "Taken as a second specialty."
+      },
+      "url": "https://nha.bg/bg/stranica/teoriy-i-praktika-na-hudojestvenoto-obrazovanie-ma"
+    },
+    {
+      "name": {
+        "bg": "Психология на изкуството",
+        "en": "Psychology of Art"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/psihologiy-na-izkustvoto-ma"
+    },
+    {
+      "name": {
+        "bg": "Арт терапия",
+        "en": "Art Therapy"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/art-terapiy-ma"
+    },
+    {
+      "name": {
+        "bg": "Резба",
+        "en": "Carving"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/rezba-ma"
+    },
+    {
+      "name": {
+        "bg": "Керамика",
+        "en": "Ceramics"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/keramika-ma"
+    },
+    {
+      "name": {
+        "bg": "Керамика за публична среда",
+        "en": "Ceramics for Public Space"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/keramika-za-publichna-sreda-ma"
+    },
+    {
+      "name": {
+        "bg": "Функционална керамика",
+        "en": "Functional Ceramics"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/funkcionalna-keramika-ma"
+    },
+    {
+      "name": {
+        "bg": "Печатни и фотографски техники в керамиката",
+        "en": "Printing and Photographic Techniques in Ceramics"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/pechatni-i-fotografski-tehniki-v-keramikata-ma"
+    },
+    {
+      "name": {
+        "bg": "Сценография за драматичен театър",
+        "en": "Scenography for Drama Theatre"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/scenografiy-za-dramatichen-teatur-ma"
+    },
+    {
+      "name": {
+        "bg": "Сценография за музикален театър",
+        "en": "Scenography for Musical Theatre"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/scenografiy-za-muzikalen-teatur-ma"
+    },
+    {
+      "name": {
+        "bg": "Сценография за куклен театър",
+        "en": "Scenography for Puppet Theatre"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/scenografiy-za-kuklen-teatur-ma"
+    },
+    {
+      "name": {
+        "bg": "Сценография за кино и ТВ",
+        "en": "Scenography for Film and TV"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/scenografiy-za-kino-i-tv-ma"
+    },
+    {
+      "name": {
+        "bg": "Костюмография",
+        "en": "Costume Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/kostumografiy-ma"
+    },
+    {
+      "name": {
+        "bg": "Дигитална сценография и анимация",
+        "en": "Digital Scenography and Animation"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/digitalna-scenografiy-i-animaciy-ma"
+    },
+    {
+      "name": {
+        "bg": "Дизайн на сценичното и филмово осветление",
+        "en": "Stage and Film Lighting Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/dizain-na-scenichnoto-i-filmovo-osvetlenie-ma"
+    },
+    {
+      "name": {
+        "bg": "Проектиране на авторски визуален спектакъл",
+        "en": "Designing an Original Visual Spectacle"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/proektirane-na-avtorski-vizualen-spektakul-ma"
+    },
+    {
+      "name": {
+        "bg": "Текстилен дизайн",
+        "en": "Textile Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/tekstilen-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Текстилно изкуство",
+        "en": "Textile Art"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/tekstilno-izkustvo-ma"
+    },
+    {
+      "name": {
+        "bg": "Метал",
+        "en": "Metal"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/metal-ma"
+    },
+    {
+      "name": {
+        "bg": "Автомобилен и машиностроителен дизайн",
+        "en": "Automotive and Machinery Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/avtomobilen-i-mashinostroitelen-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Специализиран дизайн за хора с увреждания",
+        "en": "Specialized Design for People with Disabilities"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/specializiran-dizain-za-hora-s-uvrejdaniy-ma"
+    },
+    {
+      "name": {
+        "bg": "Интериорен и екстериорен дизайн",
+        "en": "Interior and Exterior Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/interioren-i-eksterioren-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Дизайн на комуникативни носители",
+        "en": "Communication Media Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/dizain-na-komunikativni-nositeli-ma"
+    },
+    {
+      "name": {
+        "bg": "Дизайн на опаковката",
+        "en": "Packaging Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/dizain-na-opakovkata-ma"
+    },
+    {
+      "name": {
+        "bg": "Рекламен дизайн",
+        "en": "Advertising Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/reklamen-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Дизайн на порцелан и стъкло",
+        "en": "Porcelain and Glass Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/porcelan-i-stuklo-ma"
+    },
+    {
+      "name": {
+        "bg": "Компютърни игри",
+        "en": "Computer Games"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/komputurni-igri-ma"
+    },
+    {
+      "name": {
+        "bg": "Костюми и аксесоари за сюжетни игри, карнавали и атракциони",
+        "en": "Costumes and Accessories for Narrative Games, Carnivals and Attractions"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/kostumi-i-aksesoari-za-sujetni-igri-karnavali-i-atrakcioni-ma"
+    },
+    {
+      "name": {
+        "bg": "Детска среда – екстериор",
+        "en": "Children's Environment – Exterior"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/detska-sreda-eksterior-ma"
+    },
+    {
+      "name": {
+        "bg": "Детска среда – интериор",
+        "en": "Children's Environment – Interior"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/detska-sreda-interior-ma"
+    },
+    {
+      "name": {
+        "bg": "Средства за игра",
+        "en": "Play Equipment"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/sredstva-za-igra-ma"
+    },
+    {
+      "name": {
+        "bg": "Моден дизайн",
+        "en": "Fashion Design"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/moden-dizain-ma"
+    },
+    {
+      "name": {
+        "bg": "Компютърно проектиране в модния дизайн и мулажни техники",
+        "en": "Computer Design in Fashion Design and Draping Techniques"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/komputurno-proektirane-v-modniy-dizain-i-mulajni-tehniki-ma"
+    },
+    {
+      "name": {
+        "bg": "Моден мениджмънт и брандинг",
+        "en": "Fashion Management and Branding"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "url": "https://nha.bg/bg/stranica/moden-menidjmunt-i-branding-ma"
+    },
+    {
+      "name": {
+        "bg": "Опазване на подводното културно наследство",
+        "en": "Protection of Underwater Cultural Heritage"
+      },
+      "degree": "master",
+      "years": 1.5,
+      "exams": [
+        {
+          "bg": "Събеседване с комисия и портфолио с авторски работи",
+          "en": "Interview with a committee and a portfolio of the applicant's own work"
+        }
+      ],
+      "notes": {
+        "bg": "Само във Филиал Бургас.",
+        "en": "Burgas branch only."
+      },
+      "url": "https://nha.bg/bg/stranica/opazvane-na-podvodnoto-kulturno-nasledstvo-ma-samo-vuv-filial-burgas"
+    },
+    {
+      "name": {
+        "bg": "Живопис",
+        "en": "Painting"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Стенопис",
+        "en": "Mural Painting"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Скулптура",
+        "en": "Sculpture"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Графика",
+        "en": "Graphic Arts"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Плакат и визуална комуникация",
+        "en": "Poster and Visual Communication"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Модерно и съвременно изкуство",
+        "en": "Modern and Contemporary Art"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Текстил – изкуство и дизайн",
+        "en": "Textile: Art and Design"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Метал",
+        "en": "Metal"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Рекламен дизайн",
+        "en": "Advertising Design"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Дизайн на детската среда",
+        "en": "Children's Environment Design"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Моден дизайн",
+        "en": "Fashion Design"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Реставрация",
+        "en": "Restoration"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Арттерапия",
+        "en": "Art Therapy"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Психология на изкуството",
+        "en": "Psychology of Art"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Дигитални изкуства",
+        "en": "Digital Arts"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фотография",
+        "en": "Photography"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    },
+    {
+      "name": {
+        "bg": "Рисуване",
+        "en": "Drawing"
+      },
+      "degree": "doctor",
+      "years": 3,
+      "url": "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+      "notes": {
+        "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
+        "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
+      }
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://nha.bg/bg/kategoriq/kandidatstvane",
+    "https://nha.bg/bg/stranica/programa-na-konkursnite-izpiti-2026",
+    "https://nha.bg/bg/stranica/dokumenti-za-kandidatstvane",
+    "https://nha.bg/bg/podkategoriq/bakalavarski-specialnosti",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi",
+    "https://nha.bg/bg/stranica/konkurs-za-redovni-doktoranti-s-priem-prez-20262027-godina",
+    "https://nha.bg/bg/kategoriq/kontakti",
+    "https://www.nha.bg/bg/stranica/dokumenti-za-kandidatstvane-za-202021",
+    "https://www.nha.bg/bg/novina/uduljava-se-srokut-za-podavane-na-dokumenti-za-kandidatstvane",
+    "https://www.nha.bg/bg/kategoriq/filial-burgas"
+  ]
+}

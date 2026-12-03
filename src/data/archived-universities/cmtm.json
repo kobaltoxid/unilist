@@ -1,0 +1,125 @@
+{
+  "name": "Колеж по мениджмънт, търговия и маркетинг",
+  "nameEn": "College of Management, Trade and Marketing",
+  "shortName": "КМТМ (МТМ Колеж)",
+  "shortNameEn": "MT&M College",
+  "type": "private",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "ул. „Софийски герой“ 1, ет. 5, Бизнес център „Прима“, 1612 София",
+    "en": "1 Sofiyski Geroy Str., floor 5, Prima Business Center, 1612 Sofia"
+  },
+  "website": "https://mtmcollege.org/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Информационен център и прием",
+        "en": "Information centre and admissions"
+      },
+      "phones": [
+        "+359 2 4456 148",
+        "+359 889 869 400",
+        "0887 910 592",
+        "0882 655 019"
+      ],
+      "email": "info@mtmcollege.bg"
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://new.mtmcollege.org/%d0%bf%d1%80%d0%b8%d0%b5%d0%bc/",
+      "programsUrl": "https://mtmcollege.org/en/bachelors-degree-programs/",
+      "deadline": {
+        "date": "2026-10-31",
+        "note": {
+          "bg": "Краен срок за класиране за есенния семестър; приемът е целогодишен.",
+          "en": "Deadline of the ranking for the autumn semester; admission is open all year."
+        }
+      },
+      "documents": [
+        {
+          "bg": "Документите се подават в Информационния център на ул. „Софийски герой“ 1, ет. 5; кандидатства се и онлайн през формата за кандидатстване. Пълният списък на документите не е публикуван на страницата за прием.",
+          "en": "Documents are submitted at the Information Centre, 1 Sofiyski Geroy Str., floor 5, or through the online application form. The admissions page does not list the documents."
+        }
+      ],
+      "exams": [],
+      "fees": [
+        {
+          "bg": "Такса за административна обработка: 30 евро (60 евро за граждани извън ЕС)",
+          "en": "Administrative fee: EUR 30 (EUR 60 for citizens from outside the EU)"
+        },
+        {
+          "bg": "Семестриална такса 2026/2027: 670 евро (1 340 евро за студенти извън ЕС), непроменена през целия курс",
+          "en": "Semester fee 2026/2027: EUR 670 (EUR 1,340 for students from outside the EU), unchanged for the whole course"
+        },
+        {
+          "bg": "20 % отстъпка от таксата за редовно обучение за трайно безработни млади хора",
+          "en": "20% off the full-time fee for long-term unemployed young people"
+        }
+      ],
+      "notes": {
+        "bg": "Могат да кандидатстват всички със средно образование. Не е публикуван приемен изпит; за програмата „Предприемачество“ със СофтУни приемният изпит на СофтУни важи и за колежа.",
+        "en": "Anyone with secondary education can apply. No entrance exam is published; for the Entrepreneurship programme with SoftUni, the SoftUni entrance exam also counts for the college."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Маркетинг",
+        "en": "Marketing"
+      },
+      "faculty": {
+        "bg": "Професионално направление Икономика",
+        "en": "Professional field: Economics"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mtmcollege.org/en/bachelors-degree-in-marketing/",
+      "notes": {
+        "bg": "Редовна, задочна и алтернативна задочна форма; 66 учебни дисциплини.",
+        "en": "Full-time, part-time and alternative part-time forms; 66 courses."
+      }
+    },
+    {
+      "name": {
+        "bg": "Предприемачество",
+        "en": "Entrepreneurship"
+      },
+      "faculty": {
+        "bg": "Професионално направление Икономика",
+        "en": "Professional field: Economics"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mtmcollege.org/en/bachelors-degree-in-entrepreneurship/",
+      "notes": {
+        "bg": "Редовна, задочна и алтернативна задочна форма; предлага се и съвместно със СофтУни и HRC Кулинарна академия.",
+        "en": "Full-time, part-time and alternative part-time forms; also offered together with SoftUni and HRC Culinary Academy."
+      }
+    }
+  ],
+  "completeness": "stub",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://mtmcollege.org/",
+    "https://new.mtmcollege.org/%d0%bf%d1%80%d0%b8%d0%b5%d0%bc/",
+    "https://new.mtmcollege.org/%d1%82%d0%b0%d0%ba%d1%81%d0%b8-%d0%b7%d0%b0-%d0%be%d0%b1%d1%83%d1%87%d0%b5%d0%bd%d0%b8%d0%b5/",
+    "https://mtmcollege.org/en/bachelors-degree-programs/",
+    "https://mtmcollege.org/en/bachelors-degree-in-marketing/",
+    "https://mtmcollege.org/en/bachelors-degree-in-entrepreneurship/",
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa"
+  ]
+}

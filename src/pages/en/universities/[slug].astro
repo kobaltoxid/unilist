@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import UniversityPage from '../../../views/UniversityPage.astro';
+
+export async function getStaticPaths() {
+  const all = await getCollection('universities');
+  return all.map((u) => ({ params: { slug: u.id }, props: { u } }));
+}
+---
+<UniversityPage u={Astro.props.u} lang="en" />

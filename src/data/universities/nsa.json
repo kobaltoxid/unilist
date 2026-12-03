@@ -1,0 +1,2320 @@
+{
+  "name": "Национална спортна академия „Васил Левски“",
+  "nameEn": "National Sports Academy \"Vassil Levski\"",
+  "shortName": "НСА",
+  "shortNameEn": "NSA",
+  "type": "public",
+  "city": "sofia",
+  "address": {
+    "bg": "ул. „Акад. Стефан Младенов“ 21, 1700 София",
+    "en": "21 Akad. Stefan Mladenov Str., 1700 Sofia"
+  },
+  "website": "https://nsa.bg",
+  "admissionsUrl": "https://nsa.bg/bg/page,1644",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Централа",
+        "en": "Switchboard"
+      },
+      "phones": [
+        "02 4014 100",
+        "0898 776 687",
+        "0898 776 440"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Център „Кандидат-студенти“ (фоайе на Ректората)",
+        "en": "Applicant Center (Rectorate lobby)"
+      },
+      "phones": [
+        "0890 197 555"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Учебен отдел (документи за платено обучение)",
+        "en": "Academic Affairs Office (paid-study documents)"
+      },
+      "phones": [],
+      "email": "uchebenotdel@nsa.bg"
+    },
+    {
+      "label": {
+        "bg": "Ректор",
+        "en": "Rector's office"
+      },
+      "phones": [
+        "02 400 75 04"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://nsa.bg/bg/page,1644",
+      "programsUrl": "https://nsa.bg/bg/page,2094",
+      "deadline": {
+        "date": "2026-07-03",
+        "note": {
+          "bg": "Документи в Ректората до 3 юли; в бюрата на ЦКПИ до 30 юни. Платено обучение: 22–24 юли (задочно) и 24–25 август (редовно).",
+          "en": "Documents at the Rectorate until 3 July; at CKPI bureaus until 30 June. Paid study: 22-24 July (part-time) and 24-25 August (full-time)."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи (Ректорат)",
+            "en": "Application documents (Rectorate)"
+          },
+          "date": "15.06 – 03.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (бюра на ЦКПИ)",
+            "en": "Application documents (CKPI bureaus)"
+          },
+          "date": "15.06 – 30.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Изпит по биология",
+            "en": "Biology exam"
+          },
+          "date": "06.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Обявяване на оценките",
+            "en": "Publication of grades"
+          },
+          "date": {"bg": "08.07.2026, след 13:00", "en": "08.07.2026, after 13:00"}
+        },
+        {
+          "label": {
+            "bg": "Класиране (първа заповед)",
+            "en": "Ranking (first order)"
+          },
+          "date": "10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrollment"
+          },
+          "date": "13.07 – 18.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Втора заповед / записване",
+            "en": "Second order / enrollment"
+          },
+          "date": "22.07.2026 / 23–25.07.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до Ректора по образец",
+          "en": "Application to the Rector on the official form"
+        },
+        {
+          "bg": "Копие от диплома за средно образование (оригиналът се представя при записване)",
+          "en": "Copy of the secondary school diploma (the original is shown at enrollment)"
+        },
+        {
+          "bg": "Декларация за вида спорт (за специалност „Спорт“) и документи за спортни постижения",
+          "en": "Declaration on the chosen sport (for Sport specialties) and proof of sporting achievements"
+        },
+        {
+          "bg": "Медицинско удостоверение от личния лекар",
+          "en": "Medical certificate from the personal doctor"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване",
+          "en": "Receipt for the application fee"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт (за специалностите по спорт)",
+          "en": "Sport-documents exam (for sport specialties)"
+        },
+        {
+          "bg": "Изпит по биология (за Кинезитерапия и Медицинска сестра)",
+          "en": "Biology exam (for Kinesitherapy and Nursing)"
+        },
+        {
+          "bg": "Приемат се резултати от ДЗИ",
+          "en": "State matriculation exam results are accepted"
+        }
+      ],
+      "scoring": {
+        "bg": "Сборът от средния успех от дипломата, оценката от ДЗИ по български език и компонент по специалността (например удвоена оценка от състезанието по документи). Максимум 24 точки; 30 за Кинезитерапия и Медицинска сестра.",
+        "en": "The sum of the diploma average grade, the Bulgarian language matriculation grade and a specialty component (for example a doubled sport-documents grade). Maximum 24 points; 30 for Kinesitherapy and Nursing."
+      },
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 40 евро",
+          "en": "Application fee: 40 euro"
+        },
+        {
+          "bg": "Годишна такса за платено обучение, образователна степен бакалавър: Спорт 4878 евро (редовно) / 1933 евро (задочно); Педагогика 1895 / 869 евро; Кинезитерапия 2506 евро; Медицинска сестра 2933 евро",
+          "en": "Annual tuition for paid bachelor study: Sport 4878 euro (full-time) / 1933 euro (part-time); Pedagogy 1895 / 869 euro; Kinesitherapy 2506 euro; Nursing 2933 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Документи по пощата не се приемат; след подаване документите не могат да се променят.",
+        "en": "Documents sent by post are not accepted. Submitted documents cannot be changed."
+      }
+    },
+    "master": {
+      "url": "https://nsa.bg/bg/page,1644",
+      "programsUrl": "https://nsa.bg/bg/page,1383",
+      "deadline": {
+        "date": "2026-10-21",
+        "note": {
+          "bg": "Онлайн на www.nsa.bg или в Ректората, 1 септември – 21 октомври 2026",
+          "en": "Online at www.nsa.bg or at the Rectorate, 1 September - 21 October 2026"
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи",
+            "en": "Application documents"
+          },
+          "date": "01.09 – 21.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Приемна комисия",
+            "en": "Admissions committee"
+          },
+          "date": "22.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Заповед за прием",
+            "en": "Admission order"
+          },
+          "date": "23.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване (държавна поръчка)",
+            "en": "Enrollment (state-funded)"
+          },
+          "date": "26–28.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване (платено)",
+            "en": "Enrollment (paid)"
+          },
+          "date": "29.10 – 03.11.2026"
+        },
+        {
+          "label": {
+            "bg": "Начало на учебната година",
+            "en": "Start of the academic year"
+          },
+          "date": "09.11.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление по образец",
+          "en": "Application form"
+        },
+        {
+          "bg": "Копие от диплома за висше образование",
+          "en": "Copy of the higher education diploma"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване",
+          "en": "Receipt for the application fee"
+        }
+      ],
+      "scoring": {
+        "bg": "Средноаритметично от успеха от семестриалните изпити и успеха от държавните изпити на предходната степен.",
+        "en": "The average of the semester exam average and the state exam average of the previous degree."
+      },
+      "notes": {
+        "bg": "Може да се кандидатства за по една програма на държавна поръчка и по една платена. Кинезитерапия е само за бакалаври по кинезитерапия.",
+        "en": "An applicant may apply for one state-funded and one paid program. Kinesitherapy is open only to kinesitherapy bachelors."
+      }
+    },
+    "doctor": {
+      "url": "https://phd.nsa.bg/priem-na-doktoranti-drzhavna-porchka-2/",
+      "programsUrl": "https://phd.nsa.bg/",
+      "deadline": {
+        "date": "2026-09-21",
+        "note": {
+          "bg": "Два месеца след обявата в Държавен вестник бр. 66 от 21.07.2026; точната дата не е посочена на страницата.",
+          "en": "Two months after the notice in State Gazette issue 66 of 21 July 2026; the page does not state the exact date."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обява в Държавен вестник, бр. 66",
+            "en": "Notice in State Gazette, issue 66"
+          },
+          "date": "21.07.2026"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 50 евро",
+          "en": "Application fee: 50 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Места: Теория и методология на спортната наука 6 редовни и 1 задочно; Спортна психология 2; Физическото възпитание в образователната система 2; Кинезитерапия 2; Уелнес – промоция на здравето 1. Документи в Деловодството, стая 111.",
+        "en": "Places: Theory and Methodology of Sport Science 6 full-time and 1 part-time; Sport Psychology 2; Physical Education in the Education System 2; Kinesitherapy 2; Wellness and Health Promotion 1. Documents go to the registry office, room 111."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Треньор по Авто-мото спорт",
+        "en": "Coach in Motorsport"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Айкидо",
+        "en": "Coach in Aikido"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Бадминтон",
+        "en": "Coach in Badminton"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Баскетбол",
+        "en": "Coach in Basketball"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Бейзбол и крикет",
+        "en": "Coach in Baseball and Cricket"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Бокс",
+        "en": "Coach in Boxing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Борба – класически стил",
+        "en": "Coach in Wrestling (Greco-Roman)"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Борба – свободен стил",
+        "en": "Coach in Wrestling (Freestyle)"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Боулинг",
+        "en": "Coach in Bowling"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Вдигане на тежести",
+        "en": "Coach in Weightlifting"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ветроходство",
+        "en": "Coach in Sailing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Водна топка",
+        "en": "Coach in Water Polo"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Водни ски",
+        "en": "Coach in Water Skiing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Волейбол",
+        "en": "Coach in Volleyball"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Голф",
+        "en": "Coach in Golf"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Гребане",
+        "en": "Coach in Rowing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Джудо",
+        "en": "Coach in Judo"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Доджбол/народна топка",
+        "en": "Coach in Dodgeball"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Естетическа групова гимнастика",
+        "en": "Coach in Aesthetic Group Gymnastics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Йога",
+        "en": "Coach in Yoga"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Кану-каяк",
+        "en": "Coach in Canoe-Kayak"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Карате",
+        "en": "Coach in Karate"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Кикбокс",
+        "en": "Coach in Kickboxing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Колоездене",
+        "en": "Coach in Cycling"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Конен спорт",
+        "en": "Coach in Equestrian Sport"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Културизъм",
+        "en": "Coach in Bodybuilding"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Кърлинг",
+        "en": "Coach in Curling"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Лека атлетика",
+        "en": "Coach in Athletics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Мажоретен спорт",
+        "en": "Coach in Majorette Sport"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Модерен петобой",
+        "en": "Coach in Modern Pentathlon"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Плуване",
+        "en": "Coach in Swimming"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ръгби",
+        "en": "Coach in Rugby"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Самбо",
+        "en": "Coach in Sambo"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Силов трибой",
+        "en": "Coach in Powerlifting"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Артистично плуване",
+        "en": "Coach in Artistic Swimming"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Скейтборд",
+        "en": "Coach in Skateboarding"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ски алпийски дисциплини",
+        "en": "Coach in Alpine Skiing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ски биатлон",
+        "en": "Coach in Ski Biathlon"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ски северни дисциплини",
+        "en": "Coach in Nordic Skiing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Скокове във вода",
+        "en": "Coach in Diving"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Скокове на батут",
+        "en": "Coach in Trampoline Gymnastics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Скуош",
+        "en": "Coach in Squash"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Смесени бойни изкуства – ММА",
+        "en": "Coach in Mixed Martial Arts (MMA)"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Сноуборд",
+        "en": "Coach in Snowboarding"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортна аеробика",
+        "en": "Coach in Sport Aerobics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортна акробатика",
+        "en": "Coach in Sport Acrobatics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортна гимнастика",
+        "en": "Coach in Artistic Gymnastics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортна стрелба",
+        "en": "Coach in Shooting Sport"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортни танци",
+        "en": "Coach in Dancesport"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Спортни шейни",
+        "en": "Coach in Luge"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Стрелба с лък",
+        "en": "Coach in Archery"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Сумо",
+        "en": "Coach in Sumo"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Таекуондо ITF/WTF",
+        "en": "Coach in Taekwondo ITF/WTF"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Тенис",
+        "en": "Coach in Tennis"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Тенис на маса",
+        "en": "Coach in Table Tennis"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Триатлон",
+        "en": "Coach in Triathlon"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Туризъм-алпинизъм",
+        "en": "Coach in Tourism and Mountaineering"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Туризъм-ориентиране",
+        "en": "Coach in Tourism and Orienteering"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Ушу",
+        "en": "Coach in Wushu"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Фехтовка",
+        "en": "Coach in Fencing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Фигурно пързаляне",
+        "en": "Coach in Figure Skating"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Футбол",
+        "en": "Coach in Football"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Фитнес",
+        "en": "Coach in Fitness"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Хандбал",
+        "en": "Coach in Handball"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Хокей на лед",
+        "en": "Coach in Ice Hockey"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Хокей на трева",
+        "en": "Coach in Field Hockey"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Художествена гимнастика",
+        "en": "Coach in Rhythmic Gymnastics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Шахмат",
+        "en": "Coach in Chess"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Треньор по Шорттрек",
+        "en": "Coach in Short Track"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Спортен мениджмънт – Спортен мениджър",
+        "en": "Sports Management – Sports Manager"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "ДЗИ или оценка от дипломата по чужд език",
+          "en": "State matriculation exam or diploma grade in a foreign language"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Спортна анимация – Спортен аниматор",
+        "en": "Sports Animation – Sports Animator"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "ДЗИ или оценка от дипломата по чужд език",
+          "en": "State matriculation exam or diploma grade in a foreign language"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Спортен коментатор",
+        "en": "Sports Commentator"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "ДЗИ или оценка от дипломата по чужд език",
+          "en": "State matriculation exam or diploma grade in a foreign language"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Уелнес и СПА консултант",
+        "en": "Wellness and SPA Consultant"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "ДЗИ или оценка от дипломата по чужд език",
+          "en": "State matriculation exam or diploma grade in a foreign language"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Кондиционна подготовка",
+        "en": "Conditioning Training"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Бойно-приложна физическа подготовка и охранител",
+        "en": "Combat-Applied Physical Training and Security Guard"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "Състезание по документи за вид спорт",
+          "en": "Sport-documents exam for the chosen sport"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "АФАС – Треньор по адаптирана физическа активност и спорт",
+        "en": "Adapted Physical Activity and Sport – Coach"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Бойно-приложна физическа подготовка и спорт в БА и МВР",
+        "en": "Combat-Applied Physical Training and Sport in the Bulgarian Army and the Ministry of Interior"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [],
+      "notes": {
+        "bg": "Само за служители на Министерството на отбраната и редови служители на МВР.",
+        "en": "Only for employees of the Ministry of Defence and regular staff of the Ministry of Interior."
+      },
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по физическо възпитание – Учител по физическо възпитание и спорт",
+        "en": "Pedagogy of Physical Education – Physical Education and Sport Teacher"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература (удвоена оценка)",
+          "en": "State matriculation exam in Bulgarian language and literature (grade counted twice)"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия – Кинезитерапевт/Физиотерапевт",
+        "en": "Kinesitherapy – Kinesitherapist/Physiotherapist"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "Биология: конкурсен изпит, ДЗИ или оценка от дипломата",
+          "en": "Biology: entrance exam, state matriculation exam or diploma grade"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "State matriculation exam in Bulgarian language and literature"
+        },
+        {
+          "bg": "Биология: конкурсен изпит, ДЗИ или оценка от дипломата",
+          "en": "Biology: entrance exam, state matriculation exam or diploma grade"
+        }
+      ],
+      "url": "https://nsa.bg/bg/page,2094"
+    },
+    {
+      "name": {
+        "bg": "Спорт за високи постижения",
+        "en": "High Performance Sport"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1395"
+    },
+    {
+      "name": {
+        "bg": "Спортен мениджмънт",
+        "en": "Sports Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://nsa.bg/bg/page,1396"
+    },
+    {
+      "name": {
+        "bg": "Спортна психология",
+        "en": "Sport Psychology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1397"
+    },
+    {
+      "name": {
+        "bg": "Спортна журналистика",
+        "en": "Sports Journalism"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1398"
+    },
+    {
+      "name": {
+        "bg": "Олимпизъм и спорт",
+        "en": "Olympism and Sport"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1399"
+    },
+    {
+      "name": {
+        "bg": "Спорт и сигурност",
+        "en": "Sport and Security"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1400"
+    },
+    {
+      "name": {
+        "bg": "Спорт, фитнес, здраве",
+        "en": "Sport, Fitness, Health"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://nsa.bg/bg/page,1405"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://nsa.bg/bg/page,1384",
+      "notes": {
+        "bg": "Приема се само с бакалавърска степен по кинезитерапия.",
+        "en": "Open only to holders of a bachelor's degree in kinesitherapy."
+      }
+    },
+    {
+      "name": {
+        "bg": "Физикална терапия и рехабилитация",
+        "en": "Physical Therapy and Rehabilitation"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 2,
+      "url": "https://nsa.bg/bg/page,2046"
+    },
+    {
+      "name": {
+        "bg": "Спортна анимация",
+        "en": "Sports Animation"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1402"
+    },
+    {
+      "name": {
+        "bg": "Адаптирана физическа активност и спорт",
+        "en": "Adapted Physical Activity and Sport"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1403"
+    },
+    {
+      "name": {
+        "bg": "SPA култура, източни и аква практики",
+        "en": "SPA Culture, Eastern and Aqua Practices"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 1,
+      "url": "https://nsa.bg/bg/page,1446"
+    },
+    {
+      "name": {
+        "bg": "SPA култура, хидро, лито и таласо практики",
+        "en": "SPA Culture, Hydro, Litho and Thalasso Practices"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 2,
+      "url": "https://nsa.bg/bg/page,1794"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт",
+        "en": "Physical Education and Sport"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1404"
+    },
+    {
+      "name": {
+        "bg": "Младежки дейности и спорт",
+        "en": "Youth Activities and Sport"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://nsa.bg/bg/page,1572"
+    },
+    {
+      "name": {
+        "bg": "Създаване и реализация на спортни и шоу програми",
+        "en": "Creation and Production of Sport and Show Programs"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://nsa.bg/bg/page,1778"
+    },
+    {
+      "name": {
+        "bg": "Адаптиран спорт и приобщаващо образование",
+        "en": "Adapted Sport and Inclusive Education"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://nsa.bg/bg/page,2114"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание в образователната система",
+        "en": "Physical Education in the Education System"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://phd.nsa.bg/?page_id=1580",
+      "notes": {
+        "bg": "Редовна форма до 3 години, задочна до 4 години, самостоятелна подготовка до 5 години.",
+        "en": "Full-time up to 3 years, part-time up to 4 years, independent study up to 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Теория и методология на спортната наука",
+        "en": "Theory and Methodology of Sport Science"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://phd.nsa.bg/?page_id=1614",
+      "notes": {
+        "bg": "Редовна форма до 3 години, задочна до 4 години, самостоятелна подготовка до 5 години.",
+        "en": "Full-time up to 3 years, part-time up to 4 years, independent study up to 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Спортна психология",
+        "en": "Sport Psychology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://phd.nsa.bg/?page_id=1619",
+      "notes": {
+        "bg": "Редовна форма до 3 години, задочна до 4 години, самостоятелна подготовка до 5 години.",
+        "en": "Full-time up to 3 years, part-time up to 4 years, independent study up to 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://phd.nsa.bg/?page_id=1629",
+      "notes": {
+        "bg": "Редовна форма до 3 години, задочна до 4 години, самостоятелна подготовка до 5 години.",
+        "en": "Full-time up to 3 years, part-time up to 4 years, independent study up to 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Уелнес – промоция на здравето",
+        "en": "Wellness and Health Promotion"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://phd.nsa.bg/?page_id=1624",
+      "notes": {
+        "bg": "Редовна форма до 3 години, задочна до 4 години, самостоятелна подготовка до 5 години.",
+        "en": "Full-time up to 3 years, part-time up to 4 years, independent study up to 5 years."
+      }
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://nsa.bg/bg/page,1644",
+    "https://nsa.bg/bg/page,2094",
+    "https://nsa.bg/bg/page,708",
+    "https://nsa.bg/bg/page,709",
+    "https://nsa.bg/bg/page,2395",
+    "https://nsa.bg/bg/page,2149",
+    "https://nsa.bg/bg/page,1383",
+    "https://phd.nsa.bg/",
+    "https://phd.nsa.bg/konkursi/",
+    "https://nsa.bg/bg/page,1005"
+  ]
+}

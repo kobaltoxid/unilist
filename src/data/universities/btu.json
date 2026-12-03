@@ -1,0 +1,2835 @@
+{
+  "name": "Бургаски държавен университет „Проф. д-р Асен Златаров“",
+  "nameEn": "Burgas State University “Prof. Dr. Assen Zlatarov”",
+  "shortName": "БДУ",
+  "shortNameEn": "BSU",
+  "type": "public",
+  "city": "burgas",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Проф. Якимов“ 1, Бургас",
+    "en": "1 Prof. Yakimov Blvd., Burgas"
+  },
+  "website": "https://btu.bg/index.php/bg/",
+  "admissionsUrl": "https://btu.bg/index.php/bg/priem",
+  "applyOnlineUrl": "https://st.uniburgas.bg/psp/ps/?cmd=login&languageCd=ENG&",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Прием – бакалавър (Факултет по технически, природни и обществени науки)",
+        "en": "Admissions – bachelor (Faculties of Technical, Natural and Social Sciences)"
+      },
+      "phones": [
+        "088 565 0060",
+        "088 564 5664",
+        "088 662 4162",
+        "0886 680 053"
+      ],
+      "email": "ksk@btu.bg",
+      "room": {
+        "bg": "Учебно-информационен отдел, блок 1, партер",
+        "en": "Academic Office, Block 1, ground floor"
+      }
+    },
+    {
+      "label": {
+        "bg": "Прием – професионален бакалавър и колежи",
+        "en": "Admissions – professional bachelor and colleges"
+      },
+      "phones": [
+        "088 469 5143"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Прием – магистър и специалност „Медицина“/„Фармация“",
+        "en": "Admissions – master's and Medicine/Pharmacy"
+      },
+      "phones": [
+        "088 961 2673",
+        "088 969 2066",
+        "087 856 7821",
+        "088 568 0106"
+      ],
+      "email": "admissions_med@uniburgas.bg"
+    },
+    {
+      "label": {
+        "bg": "Докторанти и международно сътрудничество",
+        "en": "Doctoral students and international cooperation"
+      },
+      "phones": [
+        "(056) 705 293",
+        "0886 664 213"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://btu.bg/index.php/bg/priem-bak-m-bg/vazhni-dati-priem-bak-m-bg",
+      "programsUrl": "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+      "deadline": {
+        "date": "2026-06-28",
+        "note": {
+          "bg": "Онлайн до 28 юни; на място в Учебно-информационния отдел до 26 юни. Следват класирания за незаети места.",
+          "en": "Online until 28 June; in person at the Academic Office until 26 June. Later rankings fill the remaining places."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Предварителен изпит по биология (специалности във ФОЗЗГ и Медицински колеж)",
+            "en": "Preliminary biology exam (Public Health faculty and Medical College programs)"
+          },
+          "date": "25.04.2026"
+        },
+        {
+          "label": {
+            "bg": "Прием на документи (на място)",
+            "en": "Document submission (in person)"
+          },
+          "date": "08.06 – 26.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Прием на документи (онлайн)",
+            "en": "Document submission (online)"
+          },
+          "date": "08.06 – 28.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Писмени изпити по биология, математика и химия",
+            "en": "Written exams in biology, mathematics and chemistry"
+          },
+          "date": "30.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": "06.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Второ класиране",
+            "en": "Second ranking"
+          },
+          "date": "14.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Трето класиране",
+            "en": "Third ranking"
+          },
+          "date": "20.07.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до ректора (по образец)",
+          "en": "Application addressed to the rector (on the official form)"
+        },
+        {
+          "bg": "Оригинал и копие на диплома за завършено средно образование",
+          "en": "Original and copy of the secondary school diploma"
+        },
+        {
+          "bg": "Оригинал и копие на удостоверение за завършен 10. клас (първи гимназиален етап)",
+          "en": "Original and copy of the certificate of completed 10th grade (first stage of upper secondary school)"
+        },
+        {
+          "bg": "Състезателен картон и картончета за съобщения (по образец)",
+          "en": "Competition card and notification cards (on the official forms)"
+        },
+        {
+          "bg": "Декларация, че кандидатът е информиран за заболяванията, противопоказни за обучение",
+          "en": "Declaration that the applicant has been informed about illnesses that rule out the chosen program"
+        },
+        {
+          "bg": "Удостоверение за изпит за говорни и комуникативни възможности (за педагогическите специалности)",
+          "en": "Certificate of the speech and communication skills check (for teaching programs)"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Приемат се резултати от ДЗИ; при прием под условие за технически специалности се провеждат изпити по математика и химия, а за здравните специалности – по биология.",
+          "en": "Matura (ДЗИ) results are accepted. Conditional-admission technical programs use written exams in mathematics and chemistry, and health programs use a biology exam."
+        }
+      ],
+      "scoring": {
+        "bg": "Балът е сбор от удвоената (или утроената) оценка от ДЗИ или конкурсен изпит и балообразуващите оценки от дипломата за средно образование, различни за всяка специалност.",
+        "en": "The score is the sum of a doubled (or tripled) matura or entrance exam grade and diploma grades that differ by program."
+      },
+      "fees": [
+        {
+          "bg": "Такса за участие в кампанията с ДЗИ: 35 евро",
+          "en": "Campaign participation fee with matura (ДЗИ) results: 35 euro"
+        },
+        {
+          "bg": "Изпит по математика или химия (технически науки): 40 евро за изпит",
+          "en": "Mathematics or chemistry exam (technical sciences): 40 euro per exam"
+        },
+        {
+          "bg": "Изпит по биология (обществено здраве и здравни грижи): 40 евро",
+          "en": "Biology exam (public health and health care): 40 euro"
+        },
+        {
+          "bg": "Изпит за говорни и комуникативни способности: 25 евро",
+          "en": "Speech and communication skills check: 25 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Диплома за средно образование – оригинал и копие",
+          "en": "Secondary school diploma – original and copy"
+        },
+        {
+          "bg": "Медицинско удостоверение и удостоверение от психиатричен диспансер",
+          "en": "Medical certificate and certificate from a psychiatric dispensary"
+        },
+        {
+          "bg": "Четири снимки 3,5/4,5 см",
+          "en": "Four photos of 3.5 x 4.5 cm"
+        },
+        {
+          "bg": "Лична карта",
+          "en": "ID card"
+        },
+        {
+          "bg": "Документ за внесена семестриална такса",
+          "en": "Proof of payment of the semester fee"
+        }
+      ],
+      "notes": {
+        "bg": "Правилникът за прием за бакалавър и професионален бакалавър е публикуван като PDF на сайта. Професионален бакалавър има отделен график с подаване на документи до 28 юни 2026 г.",
+        "en": "The admission rules for bachelor and professional bachelor programs are published as a PDF on the site. Professional bachelor programs follow a separate schedule with the same document deadline of 28 June 2026."
+      }
+    },
+    "master": {
+      "url": "https://btu.bg/index.php/bg/priem-mag-bg/vazhni-dati-priem-master-m-bg",
+      "programsUrl": "https://btu.bg/index.php/bg/priem-mag-bg/spec-mag-priem-m-bg",
+      "deadline": {
+        "date": "2026-09-18",
+        "note": {
+          "bg": "Прием на документи 1–18 септември 2026 г.; за „Управление на здравните грижи“ до 9 септември.",
+          "en": "Documents accepted 1–18 September 2026; for Health Care Management until 9 September."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Прием на документи",
+            "en": "Document submission"
+          },
+          "date": "01.09 – 18.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Писмен изпит „Управление на здравните грижи“",
+            "en": "Written exam, Health Care Management"
+          },
+          "date": "10.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Устен изпит „Управление на здравните грижи“",
+            "en": "Oral exam, Health Care Management"
+          },
+          "date": "15.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Класиране (всички специалности освен „Управление на здравните грижи“)",
+            "en": "Ranking (all programs except Health Care Management)"
+          },
+          "date": "23.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": "24.09 – 05.10.2026"
+        }
+      ],
+      "scoring": {
+        "bg": "Балът е успехът от дипломата за завършена степен на висшето образование; при конкурсен изпит се добавя оценката от изпита или се прилага правило на факултета.",
+        "en": "The score is the average grade of the previous higher-education diploma; if there is an entrance exam, its grade is added, or the faculty's own rule applies."
+      },
+      "notes": {
+        "bg": "Документите се подават в Учебно-информационния отдел (сектор „Магистри“) или онлайн; работно време 8:00–16:30 ч.",
+        "en": "Documents are submitted at the Academic Office (Master's sector) or online; opening hours are 8:00–16:30."
+      }
+    },
+    "doctor": {
+      "url": "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg",
+      "programsUrl": "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg",
+      "fees": [
+        {
+          "bg": "Такса за конкурсен изпит за кандидат-докторанти (граждани на България, ЕС и ЕИП): 35,79 евро",
+          "en": "Entrance exam fee for doctoral candidates (Bulgarian, EU and EEA citizens): 35.79 euro"
+        },
+        {
+          "bg": "Такса за конкурсен изпит за чужденци: 70 евро",
+          "en": "Entrance exam fee for foreign citizens: 70 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Конкурсите за докторантура се обявяват в Държавен вестник; не е намерена обява с краен срок за последната кампания.",
+        "en": "Doctoral competitions are announced in the State Gazette. No announcement with a closing date for the latest campaign was found."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Химични технологии",
+        "en": "Chemical Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/768-spec-him-tehn-bak"
+    },
+    {
+      "name": {
+        "bg": "Технология на нефта и газа",
+        "en": "Petroleum and Gas Technology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/770-spec-him-tehn-bak-2"
+    },
+    {
+      "name": {
+        "bg": "Технология на водата",
+        "en": "Water Technology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/773-tv-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на стъклото, керамиката и строителни свързващи материали",
+        "en": "Technology of Glass, Ceramics and Construction Binders"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/774-tskssm-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство",
+        "en": "Chemical Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/775-spec-hi-ftn-bak"
+    },
+    {
+      "name": {
+        "bg": "Химични технологии и психология на кризисните ситуации",
+        "en": "Chemical Technologies and Psychology of Crisis Situations"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/771-spec-pkc-bak"
+    },
+    {
+      "name": {
+        "bg": "Биотехнологии",
+        "en": "Biotechnology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, биология или химия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, biology or chemistry (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, биология",
+          "en": "Diploma grades: chemistry, mathematics, biology"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/777-bt-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Фармацевтични биотехнологии",
+        "en": "Pharmaceutical Biotechnology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, биология или химия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, biology or chemistry (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, биология",
+          "en": "Diploma grades: chemistry, mathematics, biology"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/3114-spec-pharma-bt-bak"
+    },
+    {
+      "name": {
+        "bg": "Инженерни материали",
+        "en": "Engineering Materials"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/420-inj-mater-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на материалите и мениджмънт",
+        "en": "Materials Technology and Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/421-tmm-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика, физика",
+          "en": "Diploma grades: mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/449-kst-tk-pbak-bg"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно инженерство",
+        "en": "Software Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature or mathematics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика, физика",
+          "en": "Diploma grades: mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/418-si-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика, физика",
+          "en": "Diploma grades: mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/415-elektronika-bak"
+    },
+    {
+      "name": {
+        "bg": "Електронни системи в промишлеността и медицината",
+        "en": "Electronic Systems in Industry and Medicine"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика, физика",
+          "en": "Diploma grades: mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/416-medicinska-elektronika-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Техника и технологии в транспорта",
+        "en": "Transport Engineering and Technology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата за средно образование: математика, физика",
+          "en": "Diploma grades: mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/419-ttt-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Химия",
+        "en": "Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ или химия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature or chemistry (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: химия, математика, физика",
+          "en": "Diploma grades: chemistry, mathematics, physics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/722-chemistry-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицинска и козметична химия",
+        "en": "Medical and Cosmetic Chemistry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ или химия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature or chemistry (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: химия, биология, математика",
+          "en": "Diploma grades: chemistry, biology, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/2388-medicinska-i-kozmetichna-himiya-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия, математика или биология (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry, mathematics or biology (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/720-eooc-fpn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление",
+        "en": "Business Administration"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика, история или география (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics, history or geography (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: математика, БЕЛ, история или география",
+          "en": "Diploma grades: mathematics, Bulgarian language and literature, history or geography"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/715-su-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Маркетинг",
+        "en": "Marketing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика, история или география (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics, history or geography (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: математика, БЕЛ, история или география",
+          "en": "Diploma grades: mathematics, Bulgarian language and literature, history or geography"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/717-marketing-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика, история, география или химия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics, history, geography or chemistry (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/716-im-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Туризъм",
+        "en": "Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, география или чужд език (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, geography or a foreign language (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/760-tourism-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика и чужд език",
+        "en": "Preschool Education and a Foreign Language"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по чужд език",
+          "en": "Foreign language grade"
+        },
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/744-pupche-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика и чужд език",
+        "en": "Primary School Education and a Foreign Language"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по чужд език",
+          "en": "Foreign language grade"
+        },
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/718-nupche-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Education"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по история",
+          "en": "History grade"
+        },
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/805-pnup-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по история",
+          "en": "History grade"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/754-sp-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Education"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по история",
+          "en": "History grade"
+        },
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/bak-obuch-bg/spec-bak-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Българска филология",
+        "en": "Bulgarian Philology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/756-bf-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Български език и история",
+        "en": "Bulgarian Language and History"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, история или философия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, history or philosophy (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/755-bei-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "История и философия",
+        "en": "History and Philosophy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, история или философия (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, history or philosophy (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/759-if-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по български език и литература и английски език",
+        "en": "Teaching Bulgarian Language and Literature and English"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Оценки от ДЗИ по БЕЛ и по английски език (или езиков сертификат)",
+          "en": "Matura (ДЗИ) grades in Bulgarian language and literature and in English (or an English language certificate)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/2391-bel-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по музика и хореография",
+        "en": "Teaching Music and Choreography"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature"
+        },
+        {
+          "bg": "Оценка по музика",
+          "en": "Music grade"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/2389-muzika-i-horeografiya-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по Човекът и природата и Биология и здравно образование",
+        "en": "Teaching Man and Nature and Biology and Health Education"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, биология, химия, физика или математика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, biology, chemistry, physics or mathematics (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/2390-chovekat-i-prirodata-i-biologiya-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/742-ms-fozzg-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/743-akusherka-fozzg-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Physician Assistant"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/745-la-fozzg-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Здравен мениджмънт",
+        "en": "Health Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, химия, математика или биология (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, chemistry, mathematics or biology (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/740-zdr-men-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Писмен и устен конкурсен изпит по „Социална медицина и здравен мениджмънт“",
+          "en": "Written and oral entrance exam in Social Medicine and Health Management"
+        },
+        {
+          "bg": "Среден успех от дипломата за ОКС „Професионален бакалавър“",
+          "en": "Average grade from the professional bachelor's diploma"
+        }
+      ],
+      "notes": {
+        "bg": "Само след придобита степен „Професионален бакалавър“",
+        "en": "Only for applicants who hold a professional bachelor's degree"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1516-uzg-fozzg-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Рехабилитатор",
+        "en": "Rehabilitation Therapist"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Medical College"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/441-rehabilitator-mk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Помощник фармацевт",
+        "en": "Pharmacist Assistant"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Medical College"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/711-pf-mk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Рентгенов лаборант",
+        "en": "X-ray Technician"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Medical College"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/2406-rentgenov-laborant-mk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицински лаборант",
+        "en": "Medical Laboratory Technician"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Medical College"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по биология (удвоена оценка) или удвоена оценка от ДЗИ по биология",
+          "en": "Biology entrance exam (doubled grade) or doubled matura (ДЗИ) biology grade"
+        },
+        {
+          "bg": "Оценки от дипломата: биология, химия",
+          "en": "Diploma grades: biology, chemistry"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/3289-medicinski-laborant-mk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на хотели и ресторанти",
+        "en": "Hotel and Restaurant Management"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Колеж по туризъм",
+        "en": "College of Tourism"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, география или чужд език (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, geography or a foreign language (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/1721-mhr-kt-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на туроператорската и турагентската дейност",
+        "en": "Tour Operator and Travel Agency Management"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Колеж по туризъм",
+        "en": "College of Tourism"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, география или чужд език (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, geography or a foreign language (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/750-uttd-kt-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Туризъм и здравословно хранене",
+        "en": "Tourism and Healthy Nutrition"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Колеж по туризъм",
+        "en": "College of Tourism"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, география или чужд език (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, geography or a foreign language (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/1722-tzh-kt-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Туристически бизнес и предприемачество",
+        "en": "Tourism Business and Entrepreneurship"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Колеж по туризъм",
+        "en": "College of Tourism"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, география или чужд език (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, geography or a foreign language (applicant's choice)"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/1723-turisticheski-biznes-i-predpriemachestvo-kt-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/444-elektrotehnika-pbak-bg"
+    },
+    {
+      "name": {
+        "bg": "Транспортна техника и технологии",
+        "en": "Transport Equipment and Technologies"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/445-ttt-tk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Ремонт и експлоатация на автотранспортна техника",
+        "en": "Repair and Operation of Motor Vehicles"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/446-reat-tk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Автомобилна електроника",
+        "en": "Automotive Electronics"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/447-ae-tk-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Машиностроене и уредостроене",
+        "en": "Mechanical Engineering and Instrument Making"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/448-mu-pbak-bg"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "faculty": {
+        "bg": "Технически колеж",
+        "en": "Technical College"
+      },
+      "exams": [
+        {
+          "bg": "Удвоена оценка от ДЗИ по БЕЛ, математика или физика (по избор)",
+          "en": "Doubled matura (ДЗИ) grade in Bulgarian language and literature, mathematics or physics (applicant's choice)"
+        },
+        {
+          "bg": "Оценки от дипломата: физика, математика",
+          "en": "Diploma grades: physics, mathematics"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/449-kst-tk-pbak-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсни изпити по биология и химия (утроени оценки) и оценка от ДЗИ по БЕЛ",
+          "en": "Entrance exams in biology and chemistry (tripled grades) and matura (ДЗИ) grade in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/zvena-med-bg/med-spec-m-bg"
+    },
+    {
+      "name": {
+        "bg": "Фармация",
+        "en": "Pharmacy"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по фармация",
+        "en": "Faculty of Pharmacy"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсни изпити по биология и химия (утроени оценки) и оценка от ДЗИ по БЕЛ",
+          "en": "Entrance exams in biology and chemistry (tripled grades) and matura (ДЗИ) grade in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/fak-pharma/pharmacy-spec-m-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицина (обучение на английски език)",
+        "en": "Medicine (taught in English)"
+      },
+      "degree": "master-after-secondary",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "exams": [
+        {
+          "bg": "Конкурсни изпити по биология и химия (удвоени оценки) и оценки по биология и химия от дипломата",
+          "en": "Entrance exams in biology and chemistry (doubled grades) and the biology and chemistry grades from the diploma"
+        }
+      ],
+      "url": "https://btu.bg/index.php/bg/zvena-med-bg/med-spec-m-bg"
+    },
+    {
+      "name": {
+        "bg": "Електроника",
+        "en": "Electronics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/422-elektronika-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/424-elektrotehnika-shpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/778-spec-kst-shpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Софтуерни технологии",
+        "en": "Software Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/801-spec-st-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност: технологии във финансовата сфера",
+        "en": "Cybersecurity: Technologies in the Financial Sector"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2026-kibersigurnost-ftn-3sem-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Техника и технологии в транспорта",
+        "en": "Transport Engineering and Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1467-spec-ttt-2sem-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на материалите и материалознание",
+        "en": "Materials Technology and Materials Science"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/781-spec-tmm-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Биоматериали и медицинско инженерство",
+        "en": "Biomaterials and Medical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2602-spec-biomateriali-shpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Химично инженерство",
+        "en": "Chemical Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/784-spec-hi-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Органични химични технологии",
+        "en": "Organic Chemical Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/789-spec-oxt-3sem-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на нефта и газа",
+        "en": "Petroleum and Gas Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2, 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2, 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/786-spec-tng-2sem-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на водата",
+        "en": "Water Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/790-spec-tv-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на силикатите",
+        "en": "Silicate Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/794-spec-tc-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Химични технологии и психология на кризисните ситуации",
+        "en": "Chemical Technologies and Psychology of Crisis Situations"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1373-spec-htpks-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Анализ и контрол на храните",
+        "en": "Food Analysis and Control"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/795-spec-akx-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Храни, хранене и диететика",
+        "en": "Food, Nutrition and Dietetics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Информатика и информационни технологии в химията и химичното образование",
+        "en": "Informatics and Information Technology in Chemistry and Chemical Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Криминалистична химия",
+        "en": "Forensic Chemistry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицинска химия",
+        "en": "Medical Chemistry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/725-med-chemistry-tpr-fpn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/727-eooc-tpr-fpn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Екология и екологичен мениджмънт",
+        "en": "Ecology and Environmental Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/737-eem-tpr-fpn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/805-pnup-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Съвременни аспекти на образованието в детската градина и началното училище",
+        "en": "Modern Aspects of Education in Kindergarten and Primary School"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Дигитални технологии и иновации в обучението в детската градина и началното училище",
+        "en": "Digital Technologies and Innovation in Kindergarten and Primary School Education"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика – Ресурсен учител",
+        "en": "Special Education – Resource Teacher"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "exams": [
+        {
+          "bg": "Проверка на говорните и комуникативните възможности",
+          "en": "Check of speech and communication skills"
+        }
+      ],
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2023-resursen-uchitel-fon-3sem-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Иновации в обучението по история в средното училище",
+        "en": "Innovation in Teaching History in Secondary School"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по икономика и туризъм",
+        "en": "Teaching Economics and Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2392-ikonomika-i-turizam-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Езикът и литературата – културологични проекции",
+        "en": "Language and Literature – Cultural Projections"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Финансов мениджмънт на предприятието",
+        "en": "Financial Management of the Enterprise"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление и развитие на човешките ресурси",
+        "en": "Human Resource Management and Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Администрация и управление в публичния сектор",
+        "en": "Administration and Management in the Public Sector"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на международния бизнес",
+        "en": "International Business Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Международен туризъм (след ОКС „Бакалавър“)",
+        "en": "International Tourism (after a bachelor's degree)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на туризма (след ОКС „Професионален бакалавър“)",
+        "en": "Tourism Management (after a professional bachelor's degree)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Събитиен туризъм и спорт",
+        "en": "Event Tourism and Sport"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/3082-sabitien-turizam-i-sport-3-sem-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на операциите, процедурите и митническото обслужване при търговия с акцизни стоки",
+        "en": "Management of Operations, Procedures and Customs Services in Excise Goods Trade"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Технологии и мениджмънт на петролната и газовата инфраструктура",
+        "en": "Technologies and Management of Oil and Gas Infrastructure"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на органични индустриални производства",
+        "en": "Management of Organic Industrial Production"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Здравен мениджмънт",
+        "en": "Health Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/741-zdr-men-tpr-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на диабетните грижи",
+        "en": "Diabetes Care Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2601-mdg-shpr-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Балнеология, Спа и Уелнес",
+        "en": "Balneology, Spa and Wellness"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 2 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/2718-balneologiya-tpr-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Здравен туризъм",
+        "en": "Health Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "notes": {
+        "bg": "Срок на обучение: 3 и 4 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 3 and 4 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1491-zdr-turism-tpr-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "exams": [
+        {
+          "bg": "Писмен и устен конкурсен изпит",
+          "en": "Written and oral entrance exam"
+        }
+      ],
+      "notes": {
+        "bg": "Срок на обучение: 2 и 3 семестъра, според придобитата предходна степен.",
+        "en": "Study length: 2 and 3 semesters, depending on the previous degree held."
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1515-uzg-mag-2sem-bg"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/844-eooc-fpn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Елементи и устройства на автоматиката и изчислителната техника",
+        "en": "Elements and Devices of Automation and Computer Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1024-elementi-izch-tehnika-ftn-phd-bg"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/965-kst-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Неорганична химия",
+        "en": "Inorganic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/843-nhimia-fpn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на производството (индустрията)",
+        "en": "Organisation and Management of Production (Industry)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/975-su-oup-fon-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Education"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/974-pnup-fon-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1418-sp-fon-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология за пречистване на водите",
+        "en": "Water Purification Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/964-tpv-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология и преработка на пластмаси и стъклопласти",
+        "en": "Technology and Processing of Plastics and Fibreglass"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на биологично активните вещества",
+        "en": "Technology of Biologically Active Substances"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/1469-tehnologiya-bav-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на композитните материали",
+        "en": "Technology of Composite Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на природните и синтетични горива",
+        "en": "Technology of Natural and Synthetic Fuels"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/966-hpsgoriva-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на силикатите, свързващите вещества и трудно топимите неметални материали",
+        "en": "Technology of Silicates, Binders and Refractory Non-metallic Materials"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/963-tssv-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Туризъм",
+        "en": "Tourism"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по обществени науки",
+        "en": "Faculty of Social Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/3219-su-tourism-fon-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "Химия на високомолекулните съединения",
+        "en": "Chemistry of High-Molecular Compounds"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "url": "https://btu.bg/index.php/bg/stranici/962-hvms-ftn-doc-bg"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://btu.bg/index.php/bg/priem",
+    "https://btu.bg/index.php/bg/priem-bak-m-bg/vazhni-dati-priem-bak-m-bg",
+    "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+    "https://btu.bg/index.php/bg/priem-prof-bak-m-bg/spec-pbak-priem-m-bg",
+    "https://btu.bg/index.php/bg/priem-mag-bg/vazhni-dati-priem-master-m-bg",
+    "https://btu.bg/index.php/bg/priem-mag-bg/spec-mag-priem-m-bg",
+    "https://btu.bg/index.php/bg/priem-medicina-m-bg/vazhni-dati-medicina-m-bg",
+    "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg",
+    "https://btu.bg/images/Priem/2026/pravilnik_za_priem_bak_profbak_2026_2.pdf",
+    "https://btu.bg/index.php/bg/linkove/contacts"
+  ]
+}

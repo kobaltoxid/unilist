@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import AdmissionSection from '../components/university/AdmissionSection.astro';
+import ContactsSection from '../components/university/ContactsSection.astro';
+import DeadlineSection from '../components/university/DeadlineSection.astro';
+import ProgramsSection from '../components/university/ProgramsSection.astro';
+import SourcesSection from '../components/university/SourcesSection.astro';
+import UniversityHeader from '../components/university/UniversityHeader.astro';
+import { translateMessage, localizeText, degreeLevelLabel, formatDate, type Language } from '../i18n';
+import { admissionLevels, getAdmissionTrackDeadlines } from '../lib/deadline';
+
+interface Props { u: CollectionEntry<'universities'>; lang: Language }
+const { u, lang } = Astro.props;
+const university = u.data;
+const name = lang === 'en' ? university.nameEn : university.name;
+const shortName = lang === 'en' ? (university.shortNameEn ?? university.nameEn) : (university.shortName ?? university.name);
+const verified = formatDate(university.lastVerified, lang);
+const hasIntegratedMaster = university.programs.some((program) => program.degree === 'master-after-secondary');
+
+const tracks = admissionLevels.flatMap((level) => {
+  const track = university.admission?.[level];
+  const label = level === 'bachelor' && hasIntegratedMaster
+    ? translateMessage(lang, 'deadlineAfterSecondary')
+    : localizeText(degreeLevelLabel[level], lang);
+  return track ? [{ level, label, track, deadlines: getAdmissionTrackDeadlines(track) }] : [];
+});
+
+---
+<Base title={shortName} description={`${name}: ${translateMessage(lang, 'siteDescription')}`} lang={lang}>
+  <article data-pagefind-body>
+    <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
+    <DeadlineSection university={university} lang={lang} tracks={tracks} />
+    <ContactsSection contacts={university.contacts} lang={lang} />
+    {university.admission && <AdmissionSection admission={university.admission} lang={lang} tracks={tracks} />}
+    <ProgramsSection programs={university.programs} lang={lang} />
+    <SourcesSection sources={university.sources} lang={lang} verified={verified} />
+  </article>
+</Base>

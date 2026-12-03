@@ -1,0 +1,66 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { translateMessage, localizeText, cityName, localePath, degreeLabel, languageName, type Language } from '../i18n';
+import { degrees } from '../data/schema';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+
+const universities = await getCollection('universities');
+const rows = universities
+  .flatMap((u) => u.data.programs.map((p) => ({
+    program: p,
+    uni: lang === 'en' ? (u.data.shortNameEn ?? u.data.nameEn) : (u.data.shortName ?? u.data.name),
+    uniId: u.id,
+    city: u.data.city,
+  })))
+  .sort((a, b) => localizeText(a.program.name, lang).localeCompare(localizeText(b.program.name, lang), lang));
+const cityKeys = [...new Set(rows.map((r) => r.city))].sort((a, b) => cityName(a, lang).localeCompare(cityName(b, lang), lang));
+const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree === d));
+---
+<Base title={translateMessage(lang, 'programsTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
+  <h1>{translateMessage(lang, 'programsTitle')}</h1>
+  <p class="lead">{translateMessage(lang, 'programsLead', { programs: rows.length, universities: universities.length })}</p>
+  <div class="filters">
+    <input id="q" type="search" placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchProgram')} />
+    <select id="degree" aria-label={translateMessage(lang, 'colDegree')}>
+      <option value="">{translateMessage(lang, 'allDegrees')}</option>
+      {presentDegrees.map((d) => <option value={d}>{localizeText(degreeLabel[d], lang)}</option>)}
+    </select>
+    <select id="city" aria-label={translateMessage(lang, 'colCity')}>
+      <option value="">{translateMessage(lang, 'allCities')}</option>
+      {cityKeys.map((c) => <option value={c}>{cityName(c, lang)}</option>)}
+    </select>
+  </div>
+  <div class="section">
+    <table>
+      <thead><tr><th>{translateMessage(lang, 'colProgram')}</th><th>{translateMessage(lang, 'colUniversity')}</th><th>{translateMessage(lang, 'colCity')}</th><th>{translateMessage(lang, 'colDegree')}</th></tr></thead>
+      <tbody id="rows">
+        {rows.map(({ program: p, uni, uniId, city }) => (
+          <tr data-text={`${p.name.bg} ${p.name.en} ${p.faculty?.bg ?? ''} ${p.faculty?.en ?? ''} ${uni}`.toLowerCase()} data-city={city} data-degree={p.degree}>
+            <td>
+              {p.url ? <a href={p.url} rel="noopener">{localizeText(p.name, lang)}</a> : localizeText(p.name, lang)}
+              {p.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(p.language, lang) })}</span>}
+            </td>
+            <td><a href={localePath(lang, `/universities/${uniId}/#${p.degree}`)}>{uni}</a></td>
+            <td>{cityName(city, lang)}</td>
+            <td>{localizeText(degreeLabel[p.degree], lang)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="empty" id="empty" hidden>{translateMessage(lang, 'noPrograms')}</p>
+  </div>
+  <script>
+    import { initializeProgramDirectory } from '../browser/program-directory';
+
+    initializeProgramDirectory({
+      queryInput: document.getElementById('q') as HTMLInputElement,
+      degreeSelect: document.getElementById('degree') as HTMLSelectElement,
+      citySelect: document.getElementById('city') as HTMLSelectElement,
+      rows: [...document.querySelectorAll<HTMLElement>('#rows tr')],
+      emptyState: document.getElementById('empty')!,
+    });
+  </script>
+</Base>

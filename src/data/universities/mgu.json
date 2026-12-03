@@ -1,0 +1,1477 @@
+{
+  "name": "Минно-геоложки университет „Св. Иван Рилски“",
+  "nameEn": "University of Mining and Geology \"St. Ivan Rilski\"",
+  "shortName": "МГУ",
+  "shortNameEn": "UMG",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "Студентски град, ул. „проф. Боян Каменов“, 1700 София",
+    "en": "Studentski grad, 1 Prof. Boyan Kamenov St, 1700 Sofia"
+  },
+  "website": "https://mgu.bg",
+  "admissionsUrl": "https://mgu.bg/",
+  "applyOnlineUrl": "https://mgu.inventum.tech/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Университет (справки)",
+        "en": "University switchboard"
+      },
+      "phones": [
+        "02 806 0201"
+      ],
+      "email": "info@mgu.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "09:00",
+        "to": "13:00",
+        "source": "default"
+      }
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://mgu.inventum.tech/",
+      "programsUrl": "https://mgu.bg/бакалавърски-програми/",
+      "deadline": {
+        "date": "2026-07-02",
+        "note": {
+          "bg": "Подаване на документи до 16:00 ч., включително онлайн; допълнителен прием 13.07 – 31.08.2026.",
+          "en": "Documents by 16:00, including online; additional intake 13 July – 31 August 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Заявление за изпит по математика",
+            "en": "Application for the mathematics exam"
+          },
+          "date": {"bg": "до 11.06.2026", "en": "until 11.06.2026"}
+        },
+        {
+          "label": {
+            "bg": "Изпит по математика",
+            "en": "Mathematics exam"
+          },
+          "date": "13.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (бакалавър и магистър след средно образование)",
+            "en": "Document submission (bachelor and master after secondary school)"
+          },
+          "date": {"bg": "до 02.07.2026", "en": "until 02.07.2026"}
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": "03.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след първо класиране",
+            "en": "Enrolment after first ranking"
+          },
+          "date": "04.07 – 07.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Второ класиране",
+            "en": "Second ranking"
+          },
+          "date": "09.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след второ класиране",
+            "en": "Enrolment after second ranking"
+          },
+          "date": "10.07 – 12.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Допълнителен прием",
+            "en": "Additional intake"
+          },
+          "date": "13.07 – 31.08.2026"
+        },
+        {
+          "label": {
+            "bg": "Откриване на учебната година",
+            "en": "Start of the academic year"
+          },
+          "date": "08.09.2026"
+        }
+      ],
+      "scoring": {
+        "bg": "Изпитът по математика в МГУ не е задължителен, но оценката от него участва в балообразуването с коефициент 4,00.",
+        "en": "The mathematics exam at MGU is optional, but its grade counts in the admission score with a coefficient of 4.00."
+      }
+    },
+    "master": {
+      "url": "https://mgu.inventum.tech/",
+      "programsUrl": "https://mgu.bg/магистърски-програми/",
+      "deadline": {
+        "date": "2026-09-24",
+        "note": {
+          "bg": "Държавна поръчка за бакалаври по базови специалности; платено обучение до 30.09 или 05.10.2026.",
+          "en": "State-funded places for bachelor graduates of base specialties; fee-paying applications until 30 September or 5 October 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи (държавна поръчка, базови специалности)",
+            "en": "Document submission (state-funded, base specialties)"
+          },
+          "date": "09.09 – 24.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": "25.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след първо класиране",
+            "en": "Enrolment after first ranking"
+          },
+          "date": "26.09 – 04.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Списък с класирани резерви",
+            "en": "List of ranked reserves"
+          },
+          "date": "05.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване на класираните резерви",
+            "en": "Enrolment of ranked reserves"
+          },
+          "date": "06.10 – 07.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (платено обучение, извънбазови специалности, чл. 7(3))",
+            "en": "Document submission (fee-paying, non-base specialties, Art. 7(3))"
+          },
+          "date": "26.09 – 30.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (платено обучение, извънбазови специалности, чл. 7(2))",
+            "en": "Document submission (fee-paying, non-base specialties, Art. 7(2))"
+          },
+          "date": "28.09 – 05.10.2026"
+        },
+        {
+          "label": {
+            "bg": "Начало на учебната година",
+            "en": "Start of the academic year"
+          },
+          "date": "12.10.2026"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://mgu.bg/развитие-ас/документи-за-кандидатсване/",
+      "programsUrl": "https://mgu.bg/докторски-програми/",
+      "notes": {
+        "bg": "Срокове за прием на докторанти не са публикувани на сайта; на страницата за конкурси са обявени само академични длъжности.",
+        "en": "No doctoral admission dates are published on the website; the competitions page lists academic positions only."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Автоматика, информационна и управляваща техника",
+        "en": "Automation, Information and Control Engineering"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/аиут-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Газова, горивна и пречиствателна техника и технологии",
+        "en": "Gas, Fuel and Purification Engineering and Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/ггптт-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Електроенергетика и електрообзавеждане",
+        "en": "Electric Power Engineering and Electrical Equipment"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/електроенергетика-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии в инженерната дейност",
+        "en": "Computer Technologies in Engineering"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/компютърни-технологии-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Подземно строителство",
+        "en": "Underground Construction"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/подземно-строителство-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Сондиране, добив и транспорт на нефт и газ",
+        "en": "Drilling, Extraction and Transport of Oil and Gas"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/сондиране-нефт-газ-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Биотехнология",
+        "en": "Biotechnology"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/биотехнология-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Геология и проучване на минерални и енергийни ресурси",
+        "en": "Geology and Exploration of Mineral and Energy Resources"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/гпмер-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/екология-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Механизация на минното производство",
+        "en": "Mechanization of Mining Production"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/механизация-мп-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Приложна геофизика",
+        "en": "Applied Geophysics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/приложна-геофизика-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Управление на ресурси и производствени системи",
+        "en": "Management of Resources and Production Systems"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/управление-ресурси-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Взривна техника и технологии",
+        "en": "Explosives Engineering and Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/взривна-техника-и-технологии/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Геология и геоинформатика",
+        "en": "Geology and Geoinformatics"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/геология-геоинформатика-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Комплексна механизация и компютърно проектиране в машиностроенето",
+        "en": "Complex Mechanization and Computer-Aided Design in Mechanical Engineering"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/комплексна-механизация-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Обогатяване и рециклиране на суровини",
+        "en": "Mineral Processing and Recycling of Raw Materials"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/обогатяване-суровини-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Разработване на полезни изкопаеми",
+        "en": "Development of Mineral Resources"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/разработване-изкопаеми-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Хидрогеология и инженерна геология",
+        "en": "Hydrogeology and Engineering Geology"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://mgu.bg/бакалавърски-програми/хидрогеология-иг-бакалавър/",
+      "exams": [
+        {
+          "bg": "Изпит по математика в МГУ (по желание) или резултат от ДЗИ",
+          "en": "Mathematics exam at MGU (optional) or a state matriculation exam result"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Автоматика, информационна и управляваща техника",
+        "en": "Automation, Information and Control Engineering"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/аиут-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Газова, горивна и пречиствателна техника и технологии",
+        "en": "Gas, Fuel and Purification Engineering and Technologies"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/ггптт/"
+    },
+    {
+      "name": {
+        "bg": "Геотехника",
+        "en": "Geotechnics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/геотехника-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Електроенергетика и електрообзавеждане с възобновяеми източници на енергия",
+        "en": "Electric Power Engineering and Electrical Equipment with Renewable Energy Sources"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/еевие-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Електроенергетика и електрообзавеждане в мините",
+        "en": "Electric Power Engineering and Electrical Equipment in Mines"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/електроенергетика-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Инженерна безопасност",
+        "en": "Engineering Safety"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/инженерна-безопасност-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии в инженерната дейност",
+        "en": "Computer Technologies in Engineering"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/компютърни-технологии-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Маркшайдерско осигуряване, поддръжка и дигитализация на подземната инфраструктура",
+        "en": "Mine Surveying Support, Maintenance and Digitalisation of Underground Infrastructure"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/мопдпи-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт и третиране на отпадъци",
+        "en": "Waste Management and Treatment"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/мениджмънт-третиране-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Петролна геофизика",
+        "en": "Petroleum Geophysics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/петролна-геофизика-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Подземно разработване на полезни изкопаеми",
+        "en": "Underground Mining of Mineral Resources"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/подземно-разработване-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Приложна минералогия",
+        "en": "Applied Mineralogy"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/приложна-минералогия-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на взривните работи – производство на взривни материали",
+        "en": "Blasting Engineering and Technology – Production of Explosives"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/взривни-материали-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Управление качеството на водите",
+        "en": "Water Quality Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/управление-качество-води-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Биотехнология",
+        "en": "Biotechnology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/биотехнология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Газоснабдяване",
+        "en": "Gas Supply"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/газоснабдяване-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Геоинформационни системи при управление на земи и природни ресурси",
+        "en": "Geographic Information Systems in Land and Natural Resources Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/геоинформационни-системи-управление/"
+    },
+    {
+      "name": {
+        "bg": "Електромобили",
+        "en": "Electric Vehicles"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/електромобили-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Икономическа геология",
+        "en": "Economic Geology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/икономическа-геология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Инженерна геология",
+        "en": "Engineering Geology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/инженерна-геология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Машини, апарати и съоръжения за промишлена и битова газификация",
+        "en": "Machines, Apparatus and Equipment for Industrial and Domestic Gasification"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/маспб-газификация-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Механизация за преработка на минерални суровини",
+        "en": "Mechanization of Mineral Processing"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/мпмс-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Открито разработване на полезни изкопаеми",
+        "en": "Open-Pit Mining of Mineral Resources"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/открито-разработване-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Петролна геология",
+        "en": "Petroleum Geology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/петролна-геология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Приложна геофизика",
+        "en": "Applied Geophysics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/приложна-геофизика-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Сондиране и добив на нефт и газ",
+        "en": "Drilling and Extraction of Oil and Gas"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/сондиране-добив-нефт-газ-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Управление на добива и преработката на минерални суровини",
+        "en": "Management of Mining and Mineral Processing"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/удпмс-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Управление на газовата инфраструктура",
+        "en": "Gas Infrastructure Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/управление-газ-инфрас-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Възстановяване на нарушени ландшафти",
+        "en": "Restoration of Disturbed Landscapes"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/възстановяване-нарушени-ландшафти/"
+    },
+    {
+      "name": {
+        "bg": "Геоинформатика",
+        "en": "Geoinformatics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/геоинформатика-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Добив, транспорт и съхраняване на нефт и газ",
+        "en": "Extraction, Transport and Storage of Oil and Gas"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/добив-транспорт-нефт-газ-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/екология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Икономика на изкопаемите горива",
+        "en": "Economics of Fossil Fuels"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/икономика-изкопаеми-горива-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/индустриален-мениджмънт-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Маркшайдерство и геодезия",
+        "en": "Mine Surveying and Geodesy"
+      },
+      "degree": "master-after-secondary",
+      "forms": [
+        "full-time"
+      ],
+      "years": 5,
+      "url": "https://mgu.bg/магистърски-програми/маркшайдерство-геодезия-магистър/",
+      "notes": {
+        "bg": "Магистърска степен след средно образование; редовна форма, 5 години.",
+        "en": "Master's degree after secondary school; full-time, 5 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Механизация на добива и транспорта на минерални суровини",
+        "en": "Mechanization of Mining and Transport of Mineral Resources"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/мдтмс-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Оценка на екологичния риск и устойчиво развитие",
+        "en": "Environmental Risk Assessment and Sustainable Development"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/оценка-екологичен-риск-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Подземно строителство",
+        "en": "Underground Construction"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/подземно-строителство-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Проучвателна геофизика",
+        "en": "Exploration Geophysics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/проучвателна-геофизика-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на взривните работи",
+        "en": "Blasting Engineering and Technology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/техника-взривни-работи-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Управление на твърди и течни отпадъци",
+        "en": "Solid and Liquid Waste Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "url": "https://mgu.bg/магистърски-програми/управление-отпадъци-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Хидрогеология",
+        "en": "Hydrogeology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "years": 1.5,
+      "url": "https://mgu.bg/магистърски-програми/хидрогеология-магистър/"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на минното производство",
+        "en": "Organization and Management of Mining Production"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/оумп-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Минералогия и кристалография",
+        "en": "Mineralogy and Crystallography"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/минералогия-кристалография/"
+    },
+    {
+      "name": {
+        "bg": "Регионална геология",
+        "en": "Regional Geology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/регионална-геология-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Технология за пречистване на води",
+        "en": "Water Treatment Technology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/пречистване-води-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Методи и техника на геоложките изследвания",
+        "en": "Methods and Techniques of Geological Research"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/мтги-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Електроснабдяване и електрообзавеждане (по отрасли)",
+        "en": "Power Supply and Electrical Equipment (by industry)"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/електроснабдяване-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на взривните работи – производство на взривни материали",
+        "en": "Blasting Engineering and Technology – Production of Explosives"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/ттвр-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Подземен добив на полезни изкопаеми",
+        "en": "Underground Mining of Mineral Resources"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/пдпи-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Обогатяване и рециклиране на суровини",
+        "en": "Mineral Processing and Recycling of Raw Materials"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/рециклиране-суровини-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Транспорт и съхраняване на нефт, газ и твърди минерални продукти",
+        "en": "Transport and Storage of Oil, Gas and Solid Mineral Products"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/транспорт-нефт-газ-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Техника на безопасността на труда и противопожарна техника",
+        "en": "Occupational Safety and Fire Protection Engineering"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/тбтпт-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Хидрогеология",
+        "en": "Hydrogeology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/хидрогеология-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Петрология",
+        "en": "Petrology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/петрология-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Геотектоника",
+        "en": "Geotectonics"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/геотектоника-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Технология за оползотворяване и третиране на отпадъци",
+        "en": "Waste Recovery and Treatment Technology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/третиране-отпадъци-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Автоматизация на производството (по отрасли)",
+        "en": "Production Automation (by industry)"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/автоматизация-производство-отрасли/"
+    },
+    {
+      "name": {
+        "bg": "Маркшайдерство",
+        "en": "Mine Surveying"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/маркшайдерство-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Обща, висша и приложна геодезия",
+        "en": "General, Higher and Applied Geodesy"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/висша-приложна-геодезия-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Открит и подводен добив на полезни изкопаеми",
+        "en": "Open-Pit and Underwater Mining of Mineral Resources"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/открит-подводен-добив/"
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на взривните работи",
+        "en": "Blasting Engineering and Technology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/техника-взривни-работи-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Разработка и експлоатация на нефтени, газови и газокондензатни находища",
+        "en": "Development and Operation of Oil, Gas and Gas-Condensate Fields"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/експлоатация-находища-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии в инженерната дейност",
+        "en": "Computer Technologies in Engineering"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/компютърни-технологии-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Инженерна геология",
+        "en": "Engineering Geology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/инженерна-геология-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Палеонтология и стратиграфия",
+        "en": "Palaeontology and Stratigraphy"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/палеонтология-стратиграфия/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на екосистемите",
+        "en": "Ecology and Ecosystem Conservation"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/екология-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Системи и устройства за опазване на околната среда",
+        "en": "Environmental Protection Systems and Devices"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/суоос-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Светлинна техника и източници на светлина",
+        "en": "Lighting Engineering and Light Sources"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/светлинна-техника-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Подземно строителство",
+        "en": "Underground Construction"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/подземно-строителство-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Геология и проучване на полезни изкопаеми",
+        "en": "Geology and Exploration of Mineral Resources"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/гппи-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Механизация на мините",
+        "en": "Mine Mechanization"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/механизация-мини-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Техника и технология на сондирането",
+        "en": "Drilling Engineering and Technology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/технология-сондиране-докторант/"
+    },
+    {
+      "name": {
+        "bg": "Минна аерология",
+        "en": "Mine Aerology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "url": "https://mgu.bg/докторски-програми/минна-аерология-докторант/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://mgu.bg/бакалавърски-програми/",
+    "https://mgu.bg/магистърски-програми/",
+    "https://mgu.bg/докторски-програми/",
+    "https://mgu.bg/wp-content/uploads/2026/07/КАЛЕНДАР-КСК-2026-2027-1.pdf",
+    "https://mgu.bg/wp-content/uploads/2026/07/КАЛЕНДАР-2026-Магистър.doc",
+    "https://mgu.bg/контакти/",
+    "https://mgu.bg/административни-такси/"
+  ]
+}

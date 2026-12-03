@@ -1,0 +1,1039 @@
+{
+  "name": "Национална академия за театрално и филмово изкуство „Кръстьо Сарафов“",
+  "nameEn": "National Academy for Theatre and Film Arts \"Krastyo Sarafov\"",
+  "shortName": "НАТФИЗ",
+  "shortNameEn": "NATFA",
+  "type": "public",
+  "city": "sofia",
+  "branchCities": ["burgas"],
+  "branches": [
+    {
+      "bg": "Бургас",
+      "en": "Burgas"
+    }
+  ],
+  "address": {
+    "bg": "ул. „Г. С. Раковски“ 108А, 1000 София",
+    "en": "108A G. S. Rakovski Str., 1000 Sofia"
+  },
+  "website": "https://natfiz.bg",
+  "admissionsUrl": "https://natfiz.bg/usloviya-i-red-za-kondidatstvane/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Кандидатстудентска кампания",
+        "en": "Admissions campaign"
+      },
+      "phones": [
+        "02 9231 266",
+        "02 9231 275",
+        "02 9231 271"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Учебна дейност (ректорат)",
+        "en": "Academic Activity (rector's office)"
+      },
+      "phones": [
+        "02 9231 225"
+      ],
+      "email": "rector.office@natfiz.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "09:00",
+        "to": "18:00",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Докторанти",
+        "en": "Doctoral admissions"
+      },
+      "phones": [
+        "0887 600 448"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Филиал Бургас",
+        "en": "Burgas branch"
+      },
+      "phones": [
+        "0882 807 866"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://natfiz.bg/usloviya-i-red-za-kondidatstvane/",
+      "programsUrl": "https://natfiz.bg/bakalavarski-spetsialnosti/",
+      "deadline": {
+        "date": "2026-06-20",
+        "note": {
+          "bg": "Онлайн кандидатстване 15–20 юни 2026. Втори прием през септември за някои специалности: документи 26–28 август.",
+          "en": "Online application 15-20 June 2026. Second round in September for some specialties: documents 26-28 August."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Онлайн подаване на документи",
+            "en": "Online application"
+          },
+          "date": "15.06 – 20.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Начало на приемните изпити",
+            "en": "Start of entrance exams"
+          },
+          "date": "01.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори прием: подаване на документи",
+            "en": "Second round: application"
+          },
+          "date": "26.08 – 28.08.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори прием: изпити",
+            "en": "Second round: exams"
+          },
+          "date": "01.09 – 02.09.2026"
+        },
+        {
+          "label": {
+            "bg": "Втори прием: резултати",
+            "en": "Second round: results"
+          },
+          "date": "03.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Онлайн заявление до Ректора",
+          "en": "Online application to the Rector"
+        },
+        {
+          "bg": "Сканирана диплома за средно образование",
+          "en": "Scanned secondary school diploma"
+        },
+        {
+          "bg": "Медицинско удостоверение, че няма противопоказания за избраната специалност",
+          "en": "Medical certificate confirming no contraindications for the chosen specialty"
+        },
+        {
+          "bg": "Удостоверение от психодиспансер, че не се води на отчет",
+          "en": "Certificate from the psychiatric dispensary that the applicant is not registered"
+        },
+        {
+          "bg": "Документ за платена такса",
+          "en": "Receipt for the application fee"
+        },
+        {
+          "bg": "Снимка паспортен формат",
+          "en": "Passport-style photo"
+        },
+        {
+          "bg": "Декларации и съгласие за обработка на лични данни",
+          "en": "Declarations and consent to personal data processing"
+        },
+        {
+          "bg": "Въпросник за Факултет „Екранни изкуства“",
+          "en": "Questionnaire for the Faculty of Screen Arts"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Творчески изпит на кръгове (I, II и III кръг) за Факултет „Сценични изкуства“",
+          "en": "Creative exam in rounds (I, II and III) for the Faculty of Performing Arts"
+        },
+        {
+          "bg": "Портфолио и събеседване с комисия за Факултет „Екранни изкуства“",
+          "en": "Portfolio and interview with a committee for the Faculty of Screen Arts"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Сценични изкуства: 70 евро (I кръг), 45 евро (II кръг), 40 евро (III кръг) за специалност",
+          "en": "Performing Arts: 70 euro (round I), 45 euro (round II), 40 euro (round III) per specialty"
+        },
+        {
+          "bg": "Екранни изкуства: еднократно 70 евро за всички бакалавърски специалности",
+          "en": "Screen Arts: a single 70 euro fee for all bachelor's specialties"
+        },
+        {
+          "bg": "Годишна такса, държавна поръчка: 1230 евро (I–II курс), 1180 евро (III курс), 1100 евро (IV курс); платено обучение: 4470 евро",
+          "en": "Annual tuition, state-funded: 1230 euro (years I-II), 1180 euro (year III), 1100 euro (year IV); paid study: 4470 euro"
+        }
+      ],
+      "notes": {
+        "bg": "От 2026/2027 има платено обучение във всички специалности (45 места за бакалаври). Приемът е в сайта https://ksk.natfiz.bg/",
+        "en": "From 2026/2027 paid study is offered in all specialties (45 bachelor places). The admissions campaign site is https://ksk.natfiz.bg/"
+      }
+    },
+    "master": {
+      "url": "https://natfiz.bg/usloviya-i-red-za-kondidatstvane/",
+      "programsUrl": "https://natfiz.bg/magistarski-specialnosti/",
+      "deadline": {
+        "date": "2026-06-20",
+        "note": {
+          "bg": "Онлайн кандидатстване 15–20 юни 2026; за Театрално изкуство и драматургия има втори прием през септември.",
+          "en": "Online application 15-20 June 2026; Theatre Art and Dramaturgy has a second round in September."
+        }
+      },
+      "documents": [
+        {
+          "bg": "Сканирана диплома за бакалавър",
+          "en": "Scanned bachelor's diploma"
+        },
+        {
+          "bg": "Заявление в свободен текст за магистърска програма и магистърска декларация",
+          "en": "Free-text application for a master's program and a master's declaration"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Годишна такса, държавна поръчка: 1330 евро; платено обучение: 4530 евро",
+          "en": "Annual tuition, state-funded: 1330 euro; paid study: 4530 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Завършили бакалавър в НАТФИЗ с отличен успех (последните три години) се смятат за издържали първия кръг.",
+        "en": "NATFIZ bachelor graduates with an excellent grade (within the last three years) count as having passed the first round."
+      }
+    },
+    "doctor": {
+      "url": "https://natfiz.bg/priem-na-doktoranti/",
+      "programsUrl": "https://natfiz.bg/doktoranti/",
+      "deadline": {
+        "date": "2026-12-20",
+        "note": {
+          "bg": "Два месеца след обявата в Държавен вестник бр. 96 от 20.10.2026; точната дата не е посочена на страницата.",
+          "en": "Two months after the notice in State Gazette issue 96 of 20 October 2026; the page does not state the exact date."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обява в Държавен вестник, бр. 96",
+            "en": "Notice in State Gazette, issue 96"
+          },
+          "date": "20.10.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до Ректора",
+          "en": "Application to the Rector"
+        },
+        {
+          "bg": "Автобиография с адрес и имейл",
+          "en": "CV with address and email"
+        },
+        {
+          "bg": "Нотариално заверени копия на дипломите за магистър и бакалавър с приложенията",
+          "en": "Notarized copies of the master's and bachelor's diplomas with supplements"
+        },
+        {
+          "bg": "Списък на публикациите, ако има такива",
+          "en": "List of publications, if any"
+        },
+        {
+          "bg": "Копие от личната карта и две снимки",
+          "en": "ID copy and two photos"
+        },
+        {
+          "bg": "Документ за платена такса",
+          "en": "Proof of fee payment"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 130 евро",
+          "en": "Application fee: 130 euro"
+        },
+        {
+          "bg": "Годишна такса, държавна поръчка: 1650 евро; платено: 4600 евро",
+          "en": "Annual tuition, state-funded: 1650 euro; paid: 4600 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Документи: ул. „Г. С. Раковски“ 108А, етаж 3, стая А 301. По едно място на специалност, редовна форма.",
+        "en": "Documents go to 108A G. S. Rakovski Str., floor 3, room A 301. One full-time place per specialty."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Актьорство за драматичен театър",
+        "en": "Acting for Drama Theatre"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/aktiorstvo-za-dramatichen-teatar/",
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I кръг: подготвен текст по избор на кандидата (списък от седем заглавия)",
+          "en": "Round I: a prepared text of the applicant's choice (a list of seven titles)"
+        },
+        {
+          "bg": "II кръг: подготвени материали по избор на комисията и задачи върху тях",
+          "en": "Round II: prepared materials chosen by the committee and tasks on them"
+        },
+        {
+          "bg": "III кръг: пластични и вокални способности, непознат текст, събеседване",
+          "en": "Round III: plastic and vocal abilities, an unfamiliar text, an interview"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Актьорство за драматичен театър",
+        "en": "Acting for Drama Theatre"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/aktiorstvo-za-dramatichen-teatar/",
+      "years": 4,
+      "exams": [
+        {
+          "bg": "I кръг: подготвен текст по избор на кандидата (списък от седем заглавия)",
+          "en": "Round I: a prepared text of the applicant's choice (a list of seven titles)"
+        },
+        {
+          "bg": "II кръг: подготвени материали по избор на комисията и задачи върху тях",
+          "en": "Round II: prepared materials chosen by the committee and tasks on them"
+        },
+        {
+          "bg": "III кръг: пластични и вокални способности, непознат текст, събеседване",
+          "en": "Round III: plastic and vocal abilities, an unfamiliar text, an interview"
+        }
+      ],
+      "notes": {
+        "bg": "Във Филиал Бургас.",
+        "en": "At the Burgas branch."
+      }
+    },
+    {
+      "name": {
+        "bg": "Актьорство за куклен театър",
+        "en": "Acting for Puppet Theatre"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/akt-info/"
+    },
+    {
+      "name": {
+        "bg": "Режисура за драматичен театър",
+        "en": "Directing for Drama Theatre"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/rezhisura-za-dramatichen-teatar/"
+    },
+    {
+      "name": {
+        "bg": "Театър на движението – Танцов театър",
+        "en": "Dance Theatre (Theatre of Movement)"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/teatar-na-dvizhenieto-tantsov-teatar/"
+    },
+    {
+      "name": {
+        "bg": "Сценография",
+        "en": "Scenography"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/stsenografiya/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрален мениджмънт",
+        "en": "Theatre Studies and Theatre Management"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/teatroznanie-i-teatralen-menidzhmant/"
+    },
+    {
+      "name": {
+        "bg": "Танц и пърформанс",
+        "en": "Dance and Performance"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/tants-i-parformans/",
+      "notes": {
+        "bg": "Във Филиал Бургас. Нова специалност.",
+        "en": "At the Burgas branch. New specialty."
+      }
+    },
+    {
+      "name": {
+        "bg": "Анимация и филмов дизайн",
+        "en": "Animation and Film Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "url": "https://natfiz.bg/animacia-i-filmov-dizain/",
+      "notes": {
+        "bg": "Във Филиал Бургас. Нова специалност.",
+        "en": "At the Burgas branch. New specialty."
+      }
+    },
+    {
+      "name": {
+        "bg": "Филмова и телевизионна режисура",
+        "en": "Film and Television Directing"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/ftr-2022/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ],
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Филмово и телевизионно операторство",
+        "en": "Film and Television Cinematography"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmovo-i-televizionno-operatorstvo/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Филмов и телевизионен монтаж",
+        "en": "Film and Television Editing"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmov-i-televizionen-montazh/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Филмов и телевизионен звук",
+        "en": "Film and Television Sound"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmov-i-televizionen-zvuk/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Филмово и телевизионно продуценство",
+        "en": "Film and Television Producing"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmovo-i-televizionno-produtsentstvo/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Филмов и телевизионен дизайн",
+        "en": "Film and Television Design"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmov-i-televizionen-dizajn/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Филмова и телевизионна журналистика",
+        "en": "Film and Television Journalism"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/filmova-i-televizionna-zhurnalistika/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Драматургия",
+        "en": "Dramaturgy"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/dramaturgiya/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Фотография",
+        "en": "Photography"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/fotografiya/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Анимация",
+        "en": "Animation"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "url": "https://natfiz.bg/animatsiya/",
+      "exams": [
+        {
+          "bg": "Портфолио с творчески работи и събеседване с комисия",
+          "en": "Portfolio of creative work and an interview with a committee"
+        }
+      ]
+    },
+    {
+      "name": {
+        "bg": "Pathfinder – международна специалност по филм",
+        "en": "Pathfinder – international film specialty"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "language": "en",
+      "years": 3,
+      "url": "https://natfiz.bg/pathfinder/",
+      "notes": {
+        "bg": "Международна бакалавърска програма на FilmEU, обучение на английски. Без приемен изпит, кандидатства се с портфолио.",
+        "en": "International FilmEU bachelor's program taught in English. No entrance exam; applicants submit a portfolio."
+      }
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт в сценичните изкуства и индустрии",
+        "en": "Management in Performing Arts and Industries"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/menidzhmant-v-stsenichnite-izkustva-i-industrii/"
+    },
+    {
+      "name": {
+        "bg": "Режисура в сценичните изкуства",
+        "en": "Directing in Performing Arts"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/rezhisura-v-stsenichnite-izkustva/"
+    },
+    {
+      "name": {
+        "bg": "Театрално изкуство и драматургия",
+        "en": "Theatre Art and Dramaturgy"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/teatralno-izkustvo/"
+    },
+    {
+      "name": {
+        "bg": "Публична реч",
+        "en": "Public Speech"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/publichna-rech/"
+    },
+    {
+      "name": {
+        "bg": "Режисура в куклено-театралните практики",
+        "en": "Directing in Puppet-Theatre Practices"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/rezhisura-v-kukleno-teatralnite-praktiki/"
+    },
+    {
+      "name": {
+        "bg": "Образователен и терапевтичен кукленен театър",
+        "en": "Educational and Therapeutic Puppet Theatre"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/obrazovatelen-i-terapevtichen-kuklen-teatar/"
+    },
+    {
+      "name": {
+        "bg": "Хореография в сценичните изкуства",
+        "en": "Choreography in Performing Arts"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://natfiz.bg/horeografiya-v-stsenichnite-izkustva/"
+    },
+    {
+      "name": {
+        "bg": "Театрално изкуство в образователна среда",
+        "en": "Theatre Art in an Educational Environment"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Сценични изкуства“",
+        "en": "Faculty of Performing Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "notes": {
+        "bg": "Междууниверситетска програма с Академията за музикално, танцово и изобразително изкуство „Проф. Асен Диамандиев“.",
+        "en": "Inter-university program with the Academy of Music, Dance and Fine Arts \"Prof. Assen Diamandiev\"."
+      },
+      "url": "https://natfiz.bg/teatralno-izkustvo-v-obrazovatelna-sreda/"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт в екранните изкуства",
+        "en": "Management in Screen Arts"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "url": "https://natfiz.bg/menidzhmant-v-ekrannite-izkustva/"
+    },
+    {
+      "name": {
+        "bg": "Екранна режисура",
+        "en": "Screen Directing"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "url": "https://natfiz.bg/ekranna-rezhisura/"
+    },
+    {
+      "name": {
+        "bg": "Екранна драматургия",
+        "en": "Screen Dramaturgy"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "url": "https://natfiz.bg/ekranna-dramaturgiya/"
+    },
+    {
+      "name": {
+        "bg": "Фотографско изкуство",
+        "en": "Photographic Art"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "url": "https://natfiz.bg/fotografsko-izkustvo/"
+    },
+    {
+      "name": {
+        "bg": "Анимационна режисура",
+        "en": "Animation Directing"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "years": 1,
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "notes": {
+        "bg": "Обучение и във Филиал Бургас. Едногодишна след четиригодишна бакалавърска степен, двегодишна след тригодишна.",
+        "en": "Also taught at the Burgas branch. One year after a four-year bachelor's degree, two years after a three-year one."
+      },
+      "url": "https://natfiz.bg/animatsionna-rezhisura/"
+    },
+    {
+      "name": {
+        "bg": "Съвременно кино в световната култура",
+        "en": "Contemporary Cinema in World Culture"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Екранни изкуства“",
+        "en": "Faculty of Screen Arts"
+      },
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Събеседване",
+          "en": "Interview"
+        }
+      ],
+      "url": "https://natfiz.bg/savremenno-kino-v-svetovnata-kultura/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрално изкуство – Куклено изкуство",
+        "en": "Theatre Studies and Theatre Art – Puppet Art"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.01, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.01, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрално изкуство – Театрална критика",
+        "en": "Theatre Studies and Theatre Art – Theatre Criticism"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.01, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.01, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрално изкуство – Сценична реч",
+        "en": "Theatre Studies and Theatre Art – Stage Speech"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.01, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.01, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрално изкуство – PR мениджмънт в сценичните изкуства",
+        "en": "Theatre Studies and Theatre Art – PR Management in Performing Arts"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.01, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.01, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Театрознание и театрално изкуство – Танц в мюзикъла",
+        "en": "Theatre Studies and Theatre Art – Dance in Musical"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.01, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.01, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Киноведение, киноизкуство и телевизия – Филмово и телевизионно продуценство",
+        "en": "Film Studies, Cinema Art and Television – Film and TV Producing"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.03, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.03, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Киноведение, киноизкуство и телевизия – Драматургия",
+        "en": "Film Studies, Cinema Art and Television – Dramaturgy"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.03, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.03, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Киноведение, киноизкуство и телевизия – Филмово и телевизионно операторство",
+        "en": "Film Studies, Cinema Art and Television – Film and TV Cinematography"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.03, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.03, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Киноведение, киноизкуство и телевизия – Филмов и телевизионен монтаж",
+        "en": "Film Studies, Cinema Art and Television – Film and TV Editing"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Научна специалност 05.08.03, професионално направление 8.4 Театрално и филмово изкуство. Конкурс 2026/2027: 1 място.",
+        "en": "Scientific specialty 05.08.03, professional field 8.4 Theatre and Film Arts. 2026/2027 competition: 1 place."
+      },
+      "url": "https://natfiz.bg/doktoranti/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://natfiz.bg/usloviya-i-red-za-kondidatstvane/",
+    "https://ksk.natfiz.bg/",
+    "https://ksk.natfiz.bg/dokumenti-za-kandidatstvane/",
+    "https://natfiz.bg/bakalavarski-specialnosti/",
+    "https://natfiz.bg/magistarski-specialnosti/",
+    "https://natfiz.bg/priem-na-doktoranti/",
+    "https://natfiz.bg/doktoranti/",
+    "https://natfiz.bg/natfiz-kontakti/"
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "name": "Лесотехнически университет",
+  "nameEn": "University of Forestry",
+  "shortName": "ЛТУ",
+  "shortNameEn": "UF",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Климент Охридски“ 10, 1797 София",
+    "en": "10 Kliment Ohridski Blvd, 1797 Sofia"
+  },
+  "website": "https://ltu.bg",
+  "admissionsUrl": "https://ltu.bg/прием/",
+  "applyOnlineUrl": "https://ltu.bg/прием/on-line-кандидатстване/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Център за информационно обслужване на кандидат-студенти",
+        "en": "Information centre for applicants"
+      },
+      "phones": [
+        "02 868 86 32",
+        "0888 705 894"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Подготвителни курсове за кандидат-студенти",
+        "en": "Preparatory courses for applicants"
+      },
+      "phones": [
+        "0882 602 009"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Университет (справки)",
+        "en": "University switchboard"
+      },
+      "phones": [
+        "02 962 59 97"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://ltu.bg/прием/как-можете-да-кандидатствате-в-лту/",
+      "programsUrl": "https://ltu.bg/прием/специалности/",
+      "deadline": {
+        "date": "2026-06-30",
+        "note": {
+          "bg": "До 30.06.2026 за кандидати само с ДЗИ; до 25.06.2026 (12:00 ч.) за кандидати, които се явяват на изпит.",
+          "en": "Until 30 June 2026 for applicants using only state matriculation results; until 25 June 2026 (12:00) for applicants sitting an exam."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Предварителен изпит по Биология",
+            "en": "Preliminary Biology exam"
+          },
+          "date": "04.04.2026"
+        },
+        {
+          "label": {
+            "bg": "Предварителен изпит по Рисуване",
+            "en": "Preliminary Drawing exam"
+          },
+          "date": "18.04.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (с изпит)",
+            "en": "Document submission (with exam)"
+          },
+          "date": "18.06 – 25.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Подаване на документи (само ДЗИ)",
+            "en": "Document submission (state exam results only)"
+          },
+          "date": {"bg": "до 30.06.2026", "en": "until 30.06.2026"}
+        },
+        {
+          "label": {
+            "bg": "Кандидатстудентски изпит по Биология",
+            "en": "Biology entrance exam"
+          },
+          "date": "26.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Кандидатстудентски изпит по Рисуване",
+            "en": "Drawing entrance exam"
+          },
+          "date": "27.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Първо класиране / записване",
+            "en": "First ranking / enrolment"
+          },
+          "date": "03.07.2026 / 06.07 – 10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Второ класиране / записване",
+            "en": "Second ranking / enrolment"
+          },
+          "date": "13.07.2026 / 14.07 – 17.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Трето класиране / записване",
+            "en": "Third ranking / enrolment"
+          },
+          "date": "20.07.2026 / 20.07 – 24.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Попълване на незаети места",
+            "en": "Filling of vacant places"
+          },
+          "date": "24.07 – 21.09.2026"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология (2 часа)",
+          "en": "Biology exam (2 hours)"
+        },
+        {
+          "bg": "Изпит по Рисуване",
+          "en": "Drawing exam"
+        }
+      ],
+      "scoring": {
+        "bg": "Бал = една оценка по избор (ДЗИ или изпит в ЛТУ, с коефициент 1,5 или 2 според предмета и специалността) + общият успех от дипломата + оценката от ДЗИ по математика. Максимален бал: 24.",
+        "en": "Score = one grade of the applicant's choice (state matriculation exam or LTU exam, multiplied by 1.5 or 2 depending on the subject and programme) + the diploma average + the matriculation grade in mathematics. Maximum score: 24."
+      },
+      "fees": [
+        {
+          "bg": "40 евро за всеки изпит или оценка от ДЗИ",
+          "en": "40 euro per exam or state matriculation grade"
+        }
+      ],
+      "notes": {
+        "bg": "Приемат се и кандидати със завършена професионална гимназия по сродна специалност с предимство според Правилника за прием.",
+        "en": "Graduates of related vocational schools get preference under the admission rules."
+      }
+    },
+    "master": {
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/",
+      "programsUrl": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/",
+      "deadline": {
+        "date": "2026-07-10",
+        "note": {
+          "bg": "Магистър след бакалавър, 06.07 – 10.07.2026.",
+          "en": "Master's after a bachelor's degree, 6–10 July 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи",
+            "en": "Document submission"
+          },
+          "date": "06.07 – 10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Първо класиране",
+            "en": "First ranking"
+          },
+          "date": "14.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след първо класиране",
+            "en": "Enrolment after first ranking"
+          },
+          "date": "15.07 – 24.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Второ класиране",
+            "en": "Second ranking"
+          },
+          "date": "27.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване след второ класиране",
+            "en": "Enrolment after second ranking"
+          },
+          "date": "27.07 – 30.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Попълване на незаети места",
+            "en": "Filling of vacant places"
+          },
+          "date": "30.07 – 21.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до ректора (при подаване на място)",
+          "en": "Application to the rector (when applying in person)"
+        },
+        {
+          "bg": "Диплома и приложение за завършено висше образование или академична справка",
+          "en": "Higher-education diploma and supplement, or an academic transcript"
+        },
+        {
+          "bg": "Копие на диплома за средно образование",
+          "en": "Copy of the secondary-school diploma"
+        },
+        {
+          "bg": "Платежно нареждане за такса за кандидатстване",
+          "en": "Payment order for the application fee"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "40 евро такса за кандидатстване",
+          "en": "40 euro application fee"
+        }
+      ],
+      "notes": {
+        "bg": "Кандидати с бакалавърска степен по друга специалност преминават подготвително обучение срещу заплащане.",
+        "en": "Applicants with a bachelor's degree in another field take a fee-paying preparatory course."
+      }
+    },
+    "doctor": {
+      "url": "https://ltu.bg/прием/обявени-докторантури/",
+      "programsUrl": "https://ltu.bg/прием/обявени-докторантури/",
+      "deadline": {
+        "date": "2026-10-14",
+        "note": {
+          "bg": "Два месеца от обнародването в Държавен вестник бр. 73 от 14.08.2026 г.",
+          "en": "Two months from publication in State Gazette issue 73 of 14 August 2026."
+        }
+      },
+      "documents": [
+        {
+          "bg": "Заявление по образец",
+          "en": "Application form"
+        },
+        {
+          "bg": "Автобиография със снимка",
+          "en": "CV with a photo"
+        },
+        {
+          "bg": "Копие на диплома за средно образование и на диплома за висше образование с приложение",
+          "en": "Copies of the secondary-school diploma and the higher-education diploma with supplement"
+        }
+      ],
+      "notes": {
+        "bg": "Документите се подават в стая 6 (Обща канцелария), централна сграда на ЛТУ.",
+        "en": "Documents are submitted in room 6 (General Office) of the main LTU building."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Горско стопанство",
+        "en": "Forestry"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-FGS.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на дървесината и мебелите",
+        "en": "Wood and Furniture Technology"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/SPRAVOCHNIK_TDM.pdf"
+    },
+    {
+      "name": {
+        "bg": "Инженерен дизайн (Интериор и дизайн за мебели)",
+        "en": "Engineering Design (Interior and Furniture Design)"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Рисуване в ЛТУ или ДЗИ по Изобразително изкуство",
+          "en": "Drawing exam at LTU or the state matriculation exam in Fine Arts"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/SPRAVOCHNIK_ID.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии в мебелната индустрия",
+        "en": "Computer Technologies in the Furniture Industry"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/SPRAVOCHNIK_KTMI.pdf"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда",
+        "en": "Ecology and Environmental Protection"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-EOOS.pdf"
+    },
+    {
+      "name": {
+        "bg": "Алтернативен туризъм",
+        "en": "Alternative Tourism"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-AT.pdf"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление",
+        "en": "Business Management"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-SU.pdf"
+    },
+    {
+      "name": {
+        "bg": "Агрономство",
+        "en": "Agronomy"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%90%D0%A4-%D0%91%D0%B0%D0%BA-07.2025-%D0%90%D0%B3%D1%80.pdf"
+    },
+    {
+      "name": {
+        "bg": "Планинско земеделие",
+        "en": "Mountain Farming"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%90%D0%A4-%D0%91%D0%B0%D0%BA-07.2025-%D0%9F%D0%BB%D0%97.pdf"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита",
+        "en": "Plant Protection"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%90%D0%A4-%D0%91%D0%B0%D0%BA-07.2025-%D0%A0%D0%97.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ландшафтна архитектура",
+        "en": "Landscape Architecture"
+      },
+      "degree": "master-after-secondary",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Рисуване в ЛТУ или ДЗИ по Изобразително изкуство",
+          "en": "Drawing exam at LTU or the state matriculation exam in Fine Arts"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-LA.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ветеринарна медицина",
+        "en": "Veterinary Medicine"
+      },
+      "degree": "master-after-secondary",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Изпит по Биология в ЛТУ или ДЗИ (по избор, виж балообразуване)",
+          "en": "Biology exam at LTU or a state matriculation exam (by choice, see scoring)"
+        }
+      ],
+      "url": "https://ltu.bg/wp-content/uploads/2025/06/Spravochnik-VM.pdf"
+    },
+    {
+      "name": {
+        "bg": "Горско стопанство – Стопанисване на горите",
+        "en": "Forestry – Forest Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Горско стопанство – Ловно и рибно стопанство",
+        "en": "Forestry – Game and Fish Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Горско стопанство – Лесоползване и икономика на горското стопанство",
+        "en": "Forestry – Forest Utilisation and Forest Economics"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Технология на дървесината и мебелите – Технология на материалите и композитите от дървесина",
+        "en": "Wood and Furniture Technology – Wood Materials and Composites Technology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Технология на дървесината и мебелите – Производство на мебели",
+        "en": "Wood and Furniture Technology – Furniture Production"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Технология на дървесината и мебелите – Консервация и реставрация на продукти от дървесина",
+        "en": "Wood and Furniture Technology – Conservation and Restoration of Wood Products"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Технология на дървесината и мебелите – Дървообработващи машини и съоръжения",
+        "en": "Wood and Furniture Technology – Woodworking Machines and Equipment"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Инженерен дизайн – Продуктов дизайн",
+        "en": "Engineering Design – Product Design"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Инженерен дизайн – Дизайн на обитаемата среда",
+        "en": "Engineering Design – Living Environment Design"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Инженерен дизайн – Дизайн на градската среда",
+        "en": "Engineering Design – Urban Environment Design"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда – Селищна екология",
+        "en": "Ecology and Environmental Protection – Settlement Ecology"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда – Възстановяване на околната среда и екологичен мониторинг",
+        "en": "Ecology and Environmental Protection – Environmental Restoration and Ecological Monitoring"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита – Контрол на вредителите по растенията",
+        "en": "Plant Protection – Plant Pest Control"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита – Контрол и употреба на продукти за растителна защита",
+        "en": "Plant Protection – Control and Use of Plant Protection Products"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Зеленчукопроизводство",
+        "en": "Vegetable Growing"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Трайни насаждения",
+        "en": "Perennial Crops"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Регенеративно земеделие",
+        "en": "Regenerative Agriculture"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Полевъдство",
+        "en": "Field Crop Production"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Управление на алтернативния туризъм",
+        "en": "Alternative Tourism Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление",
+        "en": "Business Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Инженерство в околната среда (съвместна програма с Технически университет – Габрово)",
+        "en": "Environmental Engineering (joint programme with the Technical University of Gabrovo)"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Дистанционни методи за мониторинг и моделиране на околната среда (съвместна програма с МГУ)",
+        "en": "Remote Sensing Methods for Environmental Monitoring and Modelling (joint programme with the University of Mining and Geology)"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Мебелна индустрия 4.0 (съвместна програма с Технически университет – Габрово)",
+        "en": "Furniture Industry 4.0 (joint programme with the Technical University of Gabrovo)"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Прецизно земеделие (съвместна програма с Технически университет – Габрово)",
+        "en": "Precision Agriculture (joint programme with the Technical University of Gabrovo)"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Екологосъобразно управление на вредители по културните растения (съвместна програма с Шуменски университет)",
+        "en": "Environmentally Sound Management of Crop Pests (joint programme with Shumen University)"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/окс-магистър-след-висше-образовани/"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на екосистемите",
+        "en": "Ecology and Ecosystem Conservation"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Технология, механизация и автоматизация на дървообработващата и мебелната промишленост",
+        "en": "Technology, Mechanization and Automation of the Woodworking and Furniture Industry"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Технология, механизация и автоматизация на горското стопанство и добива на дървесина",
+        "en": "Technology, Mechanization and Automation of Forestry and Timber Harvesting"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Машини и съоръжения за горското стопанство, дърводобива, дървообработващата и мебелната промишленост",
+        "en": "Machines and Equipment for Forestry, Timber Harvesting, Woodworking and the Furniture Industry"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Ергономия и промишлен дизайн",
+        "en": "Ergonomics and Industrial Design"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Зеленчукопроизводство",
+        "en": "Vegetable Growing"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Растителна защита",
+        "en": "Plant Protection"
+      },
+      "degree": "doctor",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Епизоотология, инфекциозни болести и профилактика на заразните заболявания по животните",
+        "en": "Epizootiology, Infectious Diseases and Prevention of Contagious Animal Diseases"
+      },
+      "degree": "doctor",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Патология на животните",
+        "en": "Animal Pathology"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Ловно стопанство",
+        "en": "Game Management"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Лесовъдство (вкл. Дендрология)",
+        "en": "Silviculture (incl. Dendrology)"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Лесомелиорация, защита на горите и специални ползвания в горите",
+        "en": "Forest Melioration, Forest Protection and Special Forest Uses"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Горски култури, селекция и семепроизводство",
+        "en": "Forest Cultures, Selection and Seed Production"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    },
+    {
+      "name": {
+        "bg": "Лесоустройство и таксация",
+        "en": "Forest Management Planning and Mensuration"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://ltu.bg/прием/обявени-докторантури/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://ltu.bg/прием/",
+    "https://ltu.bg/прием/как-можете-да-кандидатствате-в-лту/",
+    "https://ltu.bg/wp-content/uploads/2026/UO/Website_Pravilnik_bach_2026.pdf",
+    "https://ltu.bg/wp-content/uploads/Календарен-график-КСК-2026_website.pdf",
+    "https://ltu.bg/прием/окс-магистър-след-висше-образовани/",
+    "https://ltu.bg/прием/обявени-докторантури/",
+    "https://ltu.bg/прием/контакти/",
+    "https://ltu.bg/обучение/информация-за-специалностите/"
+  ]
+}

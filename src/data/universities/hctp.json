@@ -1,0 +1,727 @@
+{
+  "name": "Висше училище по телекомуникации и пощи",
+  "nameEn": "University of Telecommunications and Post",
+  "shortName": "ВУТП",
+  "shortNameEn": "UTP",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "ул. „Акад. Стефан Младенов“ 1, София",
+    "en": "1 Akad. Stefan Mladenov St, Sofia"
+  },
+  "website": "https://www.utp.bg",
+  "admissionsUrl": "https://www.utp.bg/begin/admission-of-students/",
+  "applyOnlineUrl": "http://priem.utp.bg",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Учебен отдел (прием)",
+        "en": "Academic office (admissions)"
+      },
+      "phones": [
+        "02 8062180",
+        "0882 431 872"
+      ],
+      "email": "admission@utp.bg"
+    },
+    {
+      "label": {
+        "bg": "Университет (справки)",
+        "en": "University switchboard"
+      },
+      "phones": [
+        "02 4120225"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Докторантски прием (стая 204)",
+        "en": "Doctoral admissions (room 204)"
+      },
+      "phones": [
+        "02 8621034"
+      ],
+      "room": {
+        "bg": "стая 204",
+        "en": "room 204"
+      }
+    },
+    {
+      "label": {
+        "bg": "Кандидатстудентски изпити онлайн",
+        "en": "Online entrance exams"
+      },
+      "phones": [
+        "0888 793 781"
+      ]
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://www.utp.bg/прием-на-бакалаври/",
+      "programsUrl": "https://www.utp.bg/прием-на-бакалаври/",
+      "deadline": {
+        "date": "2027-06-30",
+        "note": {
+          "bg": "Онлайн приемане на документи от 18.01 до 30.06.2027 г.; допълнителен прием 03.07 – 31.07.2027 г. (за кампания 2026/2027: до 30.06.2026 г.).",
+          "en": "Online applications from 18 January to 30 June 2027; additional intake 3–31 July 2027 (for the 2026/2027 campaign: until 30 June 2026)."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Прием на документи (онлайн)",
+            "en": "Document submission (online)"
+          },
+          "date": "18.01 – 30.06.2027"
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": "01.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": "02.07 – 16.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Допълнителен прием на документи",
+            "en": "Additional document submission"
+          },
+          "date": "03.07 – 31.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Класиране (допълнителен прием)",
+            "en": "Ranking (additional intake)"
+          },
+          "date": "01.09.2027"
+        },
+        {
+          "label": {
+            "bg": "Записване (допълнителен прием)",
+            "en": "Enrolment (additional intake)"
+          },
+          "date": "03.09 – 10.09.2027"
+        },
+        {
+          "label": {
+            "bg": "Изпити по математика (в зала 220, от 10:00 ч.)",
+            "en": "Mathematics exams (room 220, from 10:00)"
+          },
+          "date": {
+            "bg": "23.01, 20.02, 20.03, 17.04, 22.05, 12.06 и 26.06.2027",
+            "en": "23.01, 20.02, 20.03, 17.04, 22.05, 12.06 and 26.06.2027"
+          }
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "notes": {
+        "bg": "Кандидатстването е онлайн; изпитът се провежда след предварителна регистрация поне един ден по-рано.",
+        "en": "Applications are online; the exam requires registration at least one day before."
+      }
+    },
+    "master": {
+      "url": "https://www.utp.bg/admission-of-students/taking-masters/",
+      "programsUrl": "https://www.utp.bg/admission-of-students/taking-masters/",
+      "deadline": {
+        "date": "2027-07-09",
+        "note": {
+          "bg": "Основен прием до 09.07.2027 г.; допълнителен прием 24.07 – 09.10.2027 г.",
+          "en": "Main intake until 9 July 2027; additional intake 24 July – 9 October 2027."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Прием на документи (онлайн)",
+            "en": "Document submission (online)"
+          },
+          "date": {
+            "bg": "до 09.07.2027",
+            "en": "until 09.07.2027"
+          }
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": "09.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Записване",
+            "en": "Enrolment"
+          },
+          "date": "12.07 – 23.07.2027"
+        },
+        {
+          "label": {
+            "bg": "Допълнителен прием",
+            "en": "Additional intake"
+          },
+          "date": "24.07 – 09.10.2027"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Онлайн формуляр за кандидатстване",
+          "en": "Online application form"
+        },
+        {
+          "bg": "Диплома за завършено висше образование или уверение за това",
+          "en": "Higher-education diploma or a certificate of completion"
+        },
+        {
+          "bg": "Документ за платена такса за кандидатстване",
+          "en": "Proof of payment of the application fee"
+        }
+      ],
+      "scoring": {
+        "bg": "Приемът е по документи; изисква се успех от дипломата най-малко Добър (3,50).",
+        "en": "Admission is by documents; a diploma average of at least Good (3.50) is required."
+      }
+    },
+    "doctor": {
+      "url": "https://www.utp.bg/priem-doktoranti/",
+      "programsUrl": "https://www.utp.bg/priem-doktoranti/",
+      "deadline": {
+        "date": "2026-10-28",
+        "note": {
+          "bg": "Конкурс за редовни докторанти за 2026/2027 г., обнародван в Държавен вестник бр. 79 от 28.08.2026 г.",
+          "en": "Competition for full-time doctoral students for 2026/2027, published in State Gazette issue 79 of 28 August 2026."
+        }
+      },
+      "documents": [
+        {
+          "bg": "Заявление по образец",
+          "en": "Application form"
+        },
+        {
+          "bg": "Диплома за степен „магистър“ с приложението",
+          "en": "Master's diploma with its supplement"
+        },
+        {
+          "bg": "Автобиография (европейски формат)",
+          "en": "CV (European format)"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Такса за кандидатстване: 70 евро (изпит по специалността и по чужд език)",
+          "en": "Application fee: 70 euro (exam in the specialty and in a foreign language)"
+        }
+      ],
+      "campaign": "2026/2027"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Комуникационни системи за обслужване на въздушното движение",
+        "en": "Communication Systems for Air Traffic Services"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/komunikacionni-sistemi-obslujvane-vazdushnoto-dvijenie/",
+      "notes": {
+        "bg": "Съвместна програма с Висше военновъздушно училище „Георги Бенковски“ (Долна Митрополия): семестри 1 – 4 във ВУТП, семестри 5 – 8 в Долна Митрополия.",
+        "en": "Joint programme with the „Georgi Benkovski“ Air Force Academy (Dolna Mitropolia): semesters 1–4 at VUTP, semesters 5–8 in Dolna Mitropolia."
+      }
+    },
+    {
+      "name": {
+        "bg": "Телемедицина",
+        "en": "Telemedicine"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/telemedicina/",
+      "notes": {
+        "bg": "Съвместна програма с Медицинските университети в Пловдив и Плевен.",
+        "en": "Joint programme with the Medical Universities of Plovdiv and Pleven."
+      }
+    },
+    {
+      "name": {
+        "bg": "Софтуерно проектиране в медицината",
+        "en": "Software Design in Medicine"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/softuerno-proektirane-medicinata/",
+      "notes": {
+        "bg": "Съвместна програма с Медицинските университети в Пловдив и Плевен.",
+        "en": "Joint programme with the Medical Universities of Plovdiv and Pleven."
+      }
+    },
+    {
+      "name": {
+        "bg": "Телекомуникационни технологии",
+        "en": "Telecommunication Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/telekomunikacionni-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Телекомуникационни технологии за безпилотни летателни апарати",
+        "en": "Telecommunication Technologies for Unmanned Aerial Vehicles"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/ttbla/"
+    },
+    {
+      "name": {
+        "bg": "Компютърни технологии",
+        "en": "Computer Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/kompyutarni-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност на комуникационните технологии",
+        "en": "Cybersecurity of Communication Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/kibersigurnost-komunikacionnite-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност в бизнеса",
+        "en": "Cybersecurity in Business"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/kibersigurnost-v-biznesa/"
+    },
+    {
+      "name": {
+        "bg": "Дигитално предприемачество и високи технологии",
+        "en": "Digital Entrepreneurship and High Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/digitalno-predpriemachestvo-i-visoki-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Дигитална публична администрация (Цифровизация и публична администрация)",
+        "en": "Digital Public Administration (Digitalisation and Public Administration)"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/digitalna-publichna-administraciya/"
+    },
+    {
+      "name": {
+        "bg": "Дигитално предприемачество и изкуствен интелект",
+        "en": "Digital Entrepreneurship and Artificial Intelligence"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/digitalno-predpriemachestvo-izkustven-intelekt/"
+    },
+    {
+      "name": {
+        "bg": "Алтернативни енергийни технологии",
+        "en": "Alternative Energy Technologies"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/alternativni-energiyni-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт и изкуствен интелект",
+        "en": "Management and Artificial Intelligence"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт в телекомуникациите и пощите",
+        "en": "Management in Telecommunications and Postal Services"
+      },
+      "degree": "bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/прием-на-бакалаври/menidjmant-telekomunikaciite-poshtite/"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност на високите технологии",
+        "en": "Cybersecurity of High Technologies"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-professional-bachelors/specialties/%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%B2%D0%B8%D1%81%D0%BE%D0%BA%D0%B8%D1%82%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3/"
+    },
+    {
+      "name": {
+        "bg": "Безжични комуникации",
+        "en": "Wireless Communications"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-professional-bachelors/specialties/bkr/"
+    },
+    {
+      "name": {
+        "bg": "Компютърно администриране на софтуерни приложения",
+        "en": "Computer Administration of Software Applications"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-professional-bachelors/specialties/kasp/"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно проектиране",
+        "en": "Software Design"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-professional-bachelors/specialties/sp/"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт и информационни технологии в телекомуникациите и пощите",
+        "en": "Management and Information Technologies in Telecommunications and Postal Services"
+      },
+      "degree": "professional-bachelor",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [
+        {
+          "bg": "Кандидатстудентски изпит по математика (общообразователен изпит онлайн)",
+          "en": "Entrance exam in mathematics (general-education exam, online)"
+        }
+      ],
+      "url": "https://www.utp.bg/training/admission-of-students/taking-professional-bachelors/specialties/mittp/"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии",
+        "en": "Information Technologies"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/begin/admission-of-students/taking-masters/specialties/it/"
+    },
+    {
+      "name": {
+        "bg": "Мобилни комуникации и Интернет",
+        "en": "Mobile Communications and the Internet"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/begin/admission-of-students/taking-masters/specialties/mki/"
+    },
+    {
+      "name": {
+        "bg": "Communication Networks and Cyberinvestigation",
+        "en": "Communication Networks and Cyberinvestigation"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-masters/specialties/communication-networks-and-cyber-crime-investigation-cncci/"
+    },
+    {
+      "name": {
+        "bg": "Управление на услуги",
+        "en": "Service Management"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/begin/admission-of-students/taking-masters/specialties/uu/"
+    },
+    {
+      "name": {
+        "bg": "Смарт лидерство",
+        "en": "Smart Leadership"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/begin/admission-of-students/taking-masters/specialties/smart-leadership/"
+    },
+    {
+      "name": {
+        "bg": "Дигитално лидерство",
+        "en": "Digital Leadership"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-masters/specialties/digitalno-lidertsvo/"
+    },
+    {
+      "name": {
+        "bg": "Smart управление на регенеративни технологии",
+        "en": "Smart Management of Regenerative Technologies"
+      },
+      "degree": "master",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://www.utp.bg/admission-of-students/taking-masters/specialties/smart-upravlenie-regenerativni-tehnologii/"
+    },
+    {
+      "name": {
+        "bg": "Теоретични основи на комуникационната техника",
+        "en": "Theoretical Foundations of Communication Engineering"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.utp.bg/priem-doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии, комуникационни мрежи и киберсигурност",
+        "en": "Information Technologies, Communication Networks and Cybersecurity"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.utp.bg/priem-doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Индустриален инженеринг",
+        "en": "Industrial Engineering"
+      },
+      "degree": "doctor",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.utp.bg/priem-doktoranti/"
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://www.utp.bg/прием-на-бакалаври/",
+    "https://www.utp.bg/admission-of-students/taking-professional-bachelors/",
+    "https://www.utp.bg/admission-of-students/taking-masters/",
+    "https://www.utp.bg/priem-doktoranti/",
+    "https://www.utp.bg/admission-of-students/taxes/",
+    "https://www.utp.bg/begin/admission-of-students/"
+  ]
+}

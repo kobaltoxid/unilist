@@ -1,0 +1,45 @@
+{
+  "name": "Висше училище по агробизнес и развитие на регионите",
+  "nameEn": "University of Agribusiness and Rural Development",
+  "shortName": "ВУАРР",
+  "shortNameEn": "VUARR",
+  "type": "private",
+  "city": "plovdiv",
+  "branchCities": ["ruse", "veliko-tarnovo"],
+  "branches": [
+    { "bg": "Филиал Русе", "en": "Ruse branch" },
+    { "bg": "Филиал Велико Търново", "en": "Veliko Tarnovo branch" }
+  ],
+  "address": { "bg": "бул. „Дунав“ 78, 4003 Пловдив", "en": "78 Dunav Blvd., 4003 Plovdiv" },
+  "website": "https://uard.bg/",
+  "admissionsUrl": "https://uard.bg/bg/pages/view/120",
+  "applyOnlineUrl": "https://isao.vuarr.com/",
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": { "url": "https://uard.bg/bg/pages/view/55", "deadline": { "date": "2027-02-10", "note": { "bg": "Последен публикуван срок за летния семестър; графикът посочва и зимен прием в същата кампания.", "en": "Latest published deadline for the summer semester; the schedule also lists a winter intake in the same campaign." } } },
+    "master": { "url": "https://uard.bg/bg/pages/view/107", "deadline": { "date": "2027-02-10", "note": { "bg": "Последен публикуван срок за летния семестър; приемът е редовен, задочен или дистанционен.", "en": "Latest published deadline for the summer semester; full-time, part-time and distance study are offered." } } },
+    "doctor": { "url": "https://uard.bg/bg/pages/view/327" }
+  },
+  "programs": [
+    { "name": { "bg": "Аграрна икономика", "en": "Agricultural Economics" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Финанси", "en": "Finance" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Счетоводство", "en": "Accounting" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Икономика на туризма", "en": "Tourism Economics" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Бизнес и предприемачество", "en": "Business and Entrepreneurship" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Стопанско управление", "en": "Business Management" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Управление на агробизнеса", "en": "Agribusiness Management" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Управление на човешките ресурси", "en": "Human Resources Management" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Управление на информационните системи", "en": "Information Systems Management" }, "degree": "bachelor", "url": "https://uard.bg/bg/pages/view/55" },
+    { "name": { "bg": "Икономика и управление на агробизнеса", "en": "Agribusiness Economics and Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Финанси и банково дело", "en": "Finance and Banking" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Счетоводство и одит", "en": "Accounting and Auditing" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Стопанско управление", "en": "Business Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Управление на проекти", "en": "Project Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Мениджмънт на човешките ресурси", "en": "Human Resources Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Здравен мениджмънт", "en": "Healthcare Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
+    { "name": { "bg": "Финанси и банково дело", "en": "Finance and Banking" }, "degree": "doctor", "url": "https://uard.bg/bg/pages/view/327" }
+  ],
+  "completeness": "complete",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://uard.bg/bg/pages/view/55", "https://uard.bg/bg/pages/view/56", "https://uard.bg/bg/pages/view/120", "https://uard.bg/bg/pages/view/107", "https://uard.bg/bg/pages/view/327"]
+}

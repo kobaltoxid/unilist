@@ -1,0 +1,11 @@
+---
+import type { Language } from '../../i18n';
+import { translateMessage } from '../../i18n';
+
+interface Props { sources: string[]; lang: Language; verified: string }
+const { sources, lang, verified } = Astro.props;
+---
+<section class="section sources" data-pagefind-ignore>
+  <strong>{translateMessage(lang, 'sources')}</strong> ({translateMessage(lang, 'checkedOn', { date: verified })}):
+  <ul>{sources.map((source) => <li><a href={source} rel="noopener">{source}</a></li>)}</ul>
+</section>

@@ -1,0 +1,1817 @@
+{
+  "name": "Медицински университет – София",
+  "nameEn": "Medical University of Sofia",
+  "shortName": "МУ – София",
+  "shortNameEn": "MU-Sofia",
+  "type": "public",
+  "city": "sofia",
+  "branchCities": ["vratsa"],
+  "branches": [
+    {
+      "bg": "Враца (Филиал „Проф. д-р Иван Митев“)",
+      "en": "Vratsa (Branch \"Prof. Dr. Ivan Mitev\")"
+    }
+  ],
+  "address": {
+    "bg": "София 1431, бул. „Акад. Иван Гешов“ № 15",
+    "en": "15 Acad. Ivan Geshov Blvd., Sofia 1431"
+  },
+  "website": "https://mu-sofia.bg/",
+  "admissionsUrl": "https://mu-sofia.bg/priem/ksk/grafik/",
+  "applyOnlineUrl": "https://admission.mu-sofia.bg/",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Учебен отдел (Медицина, Дентална медицина, Фармация)",
+        "en": "Academic Affairs Department (Medicine, Dental Medicine, Pharmacy)"
+      },
+      "phones": [
+        "02 9152 123",
+        "02 9152 148",
+        "02 9152 159"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Факултет по обществено здраве – прием",
+        "en": "Faculty of Public Health – admissions"
+      },
+      "phones": [
+        "02 9432 205",
+        "02 9432 292",
+        "02 9432 216",
+        "02 9432 267",
+        "02 9432 579",
+        "02 9432 304",
+        "02 9432 127"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Филиал Враца – учебен отдел",
+        "en": "Vratsa branch – academic office"
+      },
+      "phones": [
+        "092 645 176"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Медицински колеж „Йорданка Филаретова“",
+        "en": "Medical College \"Yordanka Filaretova\""
+      },
+      "phones": [
+        "02 915 46 26",
+        "02 915 46 27"
+      ]
+    },
+    {
+      "label": {
+        "bg": "Отдел „Наука и акредитация“ – докторанти",
+        "en": "Science and Accreditation Department – doctoral students"
+      },
+      "phones": [
+        "02 9152 139",
+        "02 9152 143",
+        "02 9152 153"
+      ],
+      "email": "ddimitrova@mu-sofia.bg",
+      "room": {
+        "bg": "ет. 12, стая 11",
+        "en": "floor 12, room 11"
+      }
+    }
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+      "programsUrl": "https://mu-sofia.bg/priem/ksk/spravochnik-kandidatstudenti/",
+      "deadline": {
+        "date": "2026-06-24",
+        "note": {
+          "bg": "Медицина, Дентална медицина и Фармация: онлайн документи до 13:00 ч. на 24 юни 2026 г. (предварителна сесия: до 18 март). Факултет по обществено здраве, колеж и филиал имат други срокове.",
+          "en": "Medicine, Dental Medicine and Pharmacy: online documents until 13:00 on 24 June 2026 (preliminary session: until 18 March). The Faculty of Public Health, the college and the branch have different deadlines."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Медицина, Дентална медицина, Фармация: предварителни изпити (биология / химия)",
+            "en": "Medicine, Dental Medicine, Pharmacy: preliminary exams (biology / chemistry)"
+          },
+          "date": {"bg": "21 и 22.03.2026", "en": "21 and 22.03.2026"}
+        },
+        {
+          "label": {
+            "bg": "Медицина, Дентална медицина, Фармация: подаване на документи",
+            "en": "Medicine, Dental Medicine, Pharmacy: document submission"
+          },
+          "date": "10.06 – 24.06.2026"
+        },
+        {
+          "label": {
+            "bg": "Редовни изпити (биология / химия)",
+            "en": "Regular exams (biology / chemistry)"
+          },
+          "date": {"bg": "27 и 28.06.2026", "en": "27 and 28.06.2026"}
+        },
+        {
+          "label": {
+            "bg": "Класиране",
+            "en": "Ranking"
+          },
+          "date": "10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Платено обучение: документи / класиране",
+            "en": "Fee-paying places: documents / ranking"
+          },
+          "date": "27.07 – 31.07.2026 / 31.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Медицински колеж: подаване на документи",
+            "en": "Medical College: document submission"
+          },
+          "date": "24.06 – 07.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Факултет по обществено здраве, бакалавър: документи / изпити / класиране",
+            "en": "Public Health, bachelor: documents / exams / ranking"
+          },
+          "date": "15.06 – 03.07 / 06–08.07 / 10.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Филиал Враца: документи / изпити / класиране",
+            "en": "Vratsa branch: documents / exams / ranking"
+          },
+          "date": "10.03 – 24.07 / 28–29.07 / 30.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Начало на учебната година",
+            "en": "Start of the academic year"
+          },
+          "date": "14.09.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Онлайн състезателен картон с реда на специалностите",
+          "en": "Online competition card with the order of programmes"
+        },
+        {
+          "bg": "Онлайн декларации по образец",
+          "en": "Online declarations (template in the platform)"
+        },
+        {
+          "bg": "Сканирано копие на дипломата за средно образование",
+          "en": "Scanned copy of the secondary-school diploma"
+        },
+        {
+          "bg": "Удостоверение за лауреат на олимпиада по биология или химия (ако е приложимо)",
+          "en": "Olympiad laureate certificate in biology or chemistry (if applicable)"
+        },
+        {
+          "bg": "Документи за облекчени условия по чл. 68, ал. 3 от ЗВО (ако е приложимо)",
+          "en": "Documents for eased admission conditions under Art. 68(3) of the Higher Education Act (if applicable)"
+        },
+        {
+          "bg": "Документ за платена такса за подаване и обработка на документи (26 евро)",
+          "en": "Proof of the paid document-processing fee (26 euro)"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Медицина, Дентална медицина, Фармация: писмени изпити по биология и химия (по 2 часа)",
+          "en": "Medicine, Dental Medicine, Pharmacy: written biology and chemistry exams (2 hours each)"
+        },
+        {
+          "bg": "Медицински колеж: писмен изпит „Мотивация за осъществяване на здравни грижи“; Зъботехник – и изпит по моделиране",
+          "en": "Medical College: written exam \"Motivation for providing healthcare\"; Dental Technician also a modelling exam"
+        },
+        {
+          "bg": "Факултет по обществено здраве и Враца: устен изпит или тест по биология според специалността",
+          "en": "Public Health and Vratsa: oral exam or biology test depending on the programme"
+        }
+      ],
+      "scoring": {
+        "bg": "Медицина, Дентална медицина, Фармация: ДЗИ по български език и литература плюс утроените оценки по биология и химия; максимум 42,00, минимум 24,00. Колеж: ДЗИ по български плюс удвоена оценка от мотивационния изпит (максимум 18; Зъботехник – 30). Факултет по обществено здраве и Враца: максимум 18 (Лекарски асистент и Кинезитерапия във ФОЗ – 24 при ДЗИ или тест по биология).",
+        "en": "Medicine, Dental Medicine, Pharmacy: matura in Bulgarian plus three times the biology and chemistry grades; maximum 42.00, minimum 24.00. College: Bulgarian matura plus the doubled motivation-exam grade (maximum 18; Dental Technician 30). Public Health and Vratsa: maximum 18 (Physician Assistant and Kinesitherapy at the Public Health faculty: 24 with a matura or biology test grade)."
+      },
+      "fees": [
+        {
+          "bg": "Такса за подаване и обработка на документи: 26 евро",
+          "en": "Document submission and processing fee: 26 euro"
+        }
+      ],
+      "enrollmentDocuments": [
+        {
+          "bg": "Диплома за средно образование (оригинал и копие)",
+          "en": "Secondary-school diploma (original and copy)"
+        },
+        {
+          "bg": "Лична карта",
+          "en": "ID card"
+        },
+        {
+          "bg": "Медицинско свидетелство от личен лекар",
+          "en": "Medical certificate from a general practitioner"
+        },
+        {
+          "bg": "Две снимки 4x6 см и студентски формуляри",
+          "en": "Two 4x6 cm photos and student forms"
+        },
+        {
+          "bg": "Декларации за доставки и че не учи в друго държавно висше училище",
+          "en": "Declarations on supplies and on not studying at another state university"
+        },
+        {
+          "bg": "Документ за платена такса",
+          "en": "Proof of fee payment"
+        }
+      ],
+      "notes": {
+        "bg": "Записването е лично във факултета, колежа или филиала. Данните са от справочника за кандидат-студенти 2026/2027 и графика за прием.",
+        "en": "Enrolment is in person at the faculty, college or branch. The data comes from the 2026/2027 applicant handbook and the admission schedule."
+      }
+    },
+    "master": {
+      "url": "https://foz.mu-sofia.bg/?page_id=2283",
+      "programsUrl": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "deadline": {
+        "date": "2026-07-07",
+        "note": {
+          "bg": "Магистри във Факултет по обществено здраве: документи онлайн и на място от 15.06 до 07.07.2026 г. Програмите на английски език: до 11.09.2026 г.",
+          "en": "Master's programmes at the Faculty of Public Health: documents online and in person from 15 June to 7 July 2026. English-taught programmes: until 11 September 2026."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Подаване на документи",
+            "en": "Document submission"
+          },
+          "date": "15.06 – 07.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Изпити",
+            "en": "Exams"
+          },
+          "date": "09.07 – 14.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Резултати",
+            "en": "Results"
+          },
+          "date": "15.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Класиране: държавна поръчка / платено",
+            "en": "Ranking: state-funded / fee-paying"
+          },
+          "date": "16.07 / 21.07.2026"
+        },
+        {
+          "label": {
+            "bg": "Записване: държавна поръчка / платено",
+            "en": "Enrolment: state-funded / fee-paying"
+          },
+          "date": {"bg": "17 и 20.07 / 22–24.07.2026", "en": "17 and 20.07 / 22–24.07.2026"}
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит; оценката се удвоява (максимален бал 12)",
+          "en": "Oral exam; the grade is doubled (maximum score 12)"
+        }
+      ],
+      "scoring": {
+        "bg": "Балът е удвоената оценка от устния изпит; максимум 12.",
+        "en": "The score is the doubled oral-exam grade; maximum 12."
+      },
+      "fees": [
+        {
+          "bg": "Такса за подаване и обработка на документи: 26 евро",
+          "en": "Document submission and processing fee: 26 euro"
+        }
+      ],
+      "notes": {
+        "bg": "Магистърските програми на Факултета по обществено здраве са в задочна и дистанционна форма за завършили бакалавър или магистър. Програмата „Оценка на здравните технологии с фармакоикономика“ е във Фармацевтичния факултет.",
+        "en": "The Faculty of Public Health master's programmes are part-time and distance for bachelor's or master's graduates. The Health Technology Assessment programme belongs to the Faculty of Pharmacy."
+      }
+    },
+    "doctor": {
+      "url": "https://mu-sofia.bg/nauka/doktoranti/priem-doktoranti/",
+      "programsUrl": "https://mu-sofia.bg/nauka/akreditacii/doktorski-programi/",
+      "deadline": {
+        "date": "2026-10-07",
+        "note": {
+          "bg": "Срокът е два месеца след обнародването на обявата в „Държавен вестник“ (бр. 71 от 07.08.2026 г.).",
+          "en": "The deadline is two months after the notice was published in the State Gazette (issue 71 of 7 August 2026)."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обява в „Държавен вестник“, бр. 71",
+            "en": "Notice in the State Gazette, issue 71"
+          },
+          "date": "07.08.2026"
+        },
+        {
+          "label": {
+            "bg": "Предишен конкурс (редовни и задочни места)",
+            "en": "Previous call"
+          },
+          "date": "24.02.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до декана на съответния факултет",
+          "en": "Application to the dean of the faculty"
+        },
+        {
+          "bg": "Автобиография в европейски формат",
+          "en": "CV in European format"
+        },
+        {
+          "bg": "Нотариално заверено копие на диплома за магистър с приложението или уверение за положени държавни изпити и академична справка",
+          "en": "Notarised copy of the master's diploma with its supplement, or a certificate of passed state exams and an academic transcript"
+        },
+        {
+          "bg": "Копие на трудов договор (за задочна докторантура)",
+          "en": "Copy of the employment contract (for part-time doctoral study)"
+        },
+        {
+          "bg": "Други документи за интереси и постижения в научната област",
+          "en": "Other documents showing interests and achievements in the field"
+        }
+      ],
+      "fees": [
+        {
+          "bg": "Докторантът заплаща такса за обучение съгласно Закона за висшето образование",
+          "en": "Doctoral students pay a tuition fee under the Higher Education Act"
+        }
+      ],
+      "notes": {
+        "bg": "Редовна докторантура – 3 години, задочна – 4 години. Документите се подават в деканата на съответния факултет.",
+        "en": "Full-time doctoral study lasts 3 years, part-time 4 years. Documents are submitted to the dean's office of the relevant faculty."
+      }
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Писмен изпит по биология (2 часа)",
+          "en": "Written biology exam (2 hours)"
+        },
+        {
+          "bg": "Писмен изпит по химия (2 часа)",
+          "en": "Written chemistry exam (2 hours)"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-medicina/",
+      "years": 6
+    },
+    {
+      "name": {
+        "bg": "Дентална медицина",
+        "en": "Dental Medicine"
+      },
+      "faculty": {
+        "bg": "Факултет по дентална медицина",
+        "en": "Faculty of Dental Medicine"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Писмен изпит по биология (2 часа)",
+          "en": "Written biology exam (2 hours)"
+        },
+        {
+          "bg": "Писмен изпит по химия (2 часа)",
+          "en": "Written chemistry exam (2 hours)"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-dentalna-medicina/",
+      "years": 5
+    },
+    {
+      "name": {
+        "bg": "Фармация",
+        "en": "Pharmacy"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Писмен изпит по биология (2 часа)",
+          "en": "Written biology exam (2 hours)"
+        },
+        {
+          "bg": "Писмен изпит по химия (2 часа)",
+          "en": "Written chemistry exam (2 hours)"
+        },
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/farmacevtichen-fakultet/"
+    },
+    {
+      "name": {
+        "bg": "Обществено здраве и здравен мениджмънт",
+        "en": "Public Health and Health Management"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Общият успех от дипломата за средно образование (удвоен)",
+          "en": "Diploma average of secondary education (doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Писмен тест по социална медицина и здравен мениджмънт",
+          "en": "Written test in social medicine and health management"
+        },
+        {
+          "bg": "Устен изпит",
+          "en": "Oral exam"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "За кандидати с диплома за полувисше медицинско образование или „специалист по…“.",
+        "en": "For applicants with a post-secondary medical diploma or a \"specialist in…\" diploma."
+      }
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Биология: оценка от ДЗИ или писмен тест (×1,5), или оценка от диплома за средно образование",
+          "en": "Biology: matura grade or written test (x1.5), or the diploma grade"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия (на английски език)",
+        "en": "Kinesitherapy (taught in English)"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "Прием от 27.07 до 11.09.2026 г.; изпити на 17 и 18.09.2026 г.",
+        "en": "Applications from 27 July to 11 September 2026; entrance exams on 17 and 18 September 2026."
+      }
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Physician Assistant"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Биология: оценка от ДЗИ или писмен тест (×1,5), или оценка от диплома за средно образование",
+          "en": "Biology: matura grade or written test (x1.5), or the diploma grade"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра (на английски език)",
+        "en": "Nursing (taught in English)"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "Прием от 27.07 до 11.09.2026 г.; изпити на 17 и 18.09.2026 г.",
+        "en": "Applications from 27 July to 11 September 2026; entrance exams on 17 and 18 September 2026."
+      }
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "faculty": {
+        "bg": "Филиал „Проф. д-р Иван Митев“ – Враца",
+        "en": "Branch \"Prof. Dr. Ivan Mitev\" – Vratsa"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/filial-vraca/",
+      "notes": {
+        "bg": "Филиал във Враца.",
+        "en": "Branch in Vratsa."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "faculty": {
+        "bg": "Филиал „Проф. д-р Иван Митев“ – Враца",
+        "en": "Branch \"Prof. Dr. Ivan Mitev\" – Vratsa"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/filial-vraca/",
+      "notes": {
+        "bg": "Филиал във Враца.",
+        "en": "Branch in Vratsa."
+      }
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Physician Assistant"
+      },
+      "faculty": {
+        "bg": "Филиал „Проф. д-р Иван Митев“ – Враца",
+        "en": "Branch \"Prof. Dr. Ivan Mitev\" – Vratsa"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Тест по биология (оценката се удвоява)",
+          "en": "Biology test (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/filial-vraca/",
+      "notes": {
+        "bg": "Филиал във Враца.",
+        "en": "Branch in Vratsa."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицински лаборант",
+        "en": "Medical Laboratory Technician"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Рентгенов лаборант",
+        "en": "X-ray Technician"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Зъботехник",
+        "en": "Dental Technician"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        },
+        {
+          "bg": "Изпит по моделиране (оценката се удвоява)",
+          "en": "Modelling exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Рехабилитатор",
+        "en": "Rehabilitator"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/",
+      "notes": {
+        "bg": "Изисква се оценка или „издържал“ по физическо възпитание в дипломата за средно образование.",
+        "en": "A grade or \"passed\" in physical education on the secondary-school diploma is required."
+      }
+    },
+    {
+      "name": {
+        "bg": "Помощник-фармацевт",
+        "en": "Pharmacist Assistant"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Инспектор по обществено здраве",
+        "en": "Public Health Inspector"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Медицинска козметика",
+        "en": "Medical Cosmetics"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Писмен изпит „Мотивация за осъществяване на здравни грижи на нуждаещите се“ (оценката се удвоява)",
+          "en": "Written exam \"Motivation for providing healthcare to those in need\" (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/"
+    },
+    {
+      "name": {
+        "bg": "Масажист",
+        "en": "Masseur"
+      },
+      "faculty": {
+        "bg": "Медицински колеж „Йорданка Филаретова“ – София",
+        "en": "Medical College \"Yordanka Filaretova\" – Sofia"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "ДЗИ по български език и литература",
+          "en": "Matura in Bulgarian language and literature"
+        },
+        {
+          "bg": "Устно събеседване на темата „Мотивация за осъществяване на здравни грижи“",
+          "en": "Oral interview on \"Motivation for providing healthcare\""
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/",
+      "notes": {
+        "bg": "За лица с увредено зрение, удостоверено с решение на ТЕЛК.",
+        "en": "For people with impaired vision confirmed by a medical expert commission (TELK) decision."
+      }
+    },
+    {
+      "name": {
+        "bg": "Обществено здраве и здравен мениджмънт",
+        "en": "Public Health and Health Management"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Стратегически мениджмънт на фармацевтичната дейност",
+        "en": "Strategic Management of Pharmaceutical Activity"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Трудова медицина и работоспособност",
+        "en": "Occupational Medicine and Work Capacity"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Управление на клинични изпитвания",
+        "en": "Clinical Trials Management"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Промотивни и превантивни здравни грижи",
+        "en": "Promotive and Preventive Health Care"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/"
+    },
+    {
+      "name": {
+        "bg": "Управление на клинични изпитвания (на английски език)",
+        "en": "Clinical Trials Management (taught in English)"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "part-time",
+        "distance"
+      ],
+      "exams": [],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "Прием от 27.07 до 11.09.2026 г.; изпити на 17 и 18.09.2026 г.",
+        "en": "Applications from 27 July to 11 September 2026; entrance exams on 17 and 18 September 2026."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицинска рехабилитация и балнеология",
+        "en": "Medical Rehabilitation and Balneology"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "Приема завършили професионален бакалавър от медицински колежи.",
+        "en": "For graduates of a professional bachelor degree from medical colleges."
+      }
+    },
+    {
+      "name": {
+        "bg": "Естетични грижи",
+        "en": "Aesthetic Care"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [
+        {
+          "bg": "Устен изпит (оценката се удвоява)",
+          "en": "Oral exam (grade doubled)"
+        }
+      ],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+      "notes": {
+        "bg": "Приема завършили професионален бакалавър от медицински колежи.",
+        "en": "For graduates of a professional bachelor degree from medical colleges."
+      }
+    },
+    {
+      "name": {
+        "bg": "Оценка на здравните технологии с фармакоикономика",
+        "en": "Health Technology Assessment with Pharmacoeconomics"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "exams": [],
+      "url": "https://mu-sofia.bg/obuchenie/specialnosti/farmacevtichen-fakultet/",
+      "years": 1.5,
+      "notes": {
+        "bg": "Международна магистърска програма с обучение на български и английски език; втора магистърска степен, модулно обучение, 3 семестъра.",
+        "en": "International master's programme taught in Bulgarian and English; a second master's degree, modular, 3 semesters."
+      }
+    },
+    {
+      "name": {
+        "bg": "Акушерство и гинекология",
+        "en": "Obstetrics and Gynaecology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Анестезиология и интензивно лечение",
+        "en": "Anaesthesiology and Intensive Care"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Белодробни болести",
+        "en": "Pulmonary Diseases"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Инфекциозни болести",
+        "en": "Infectious Diseases"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Кардиология",
+        "en": "Cardiology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицинска биохимия",
+        "en": "Medical Biochemistry"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицинска генетика",
+        "en": "Medical Genetics"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Неврология",
+        "en": "Neurology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Образна диагностика и интервенционална рентгенология",
+        "en": "Diagnostic Imaging and Interventional Radiology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Онкология",
+        "en": "Oncology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Ортопедия и травматология",
+        "en": "Orthopaedics and Traumatology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Педиатрия",
+        "en": "Paediatrics"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Урология",
+        "en": "Urology"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Хранене и диететика",
+        "en": "Nutrition and Dietetics"
+      },
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.1 Медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.1 Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Дентална, орална и лицево-челюстна хирургия",
+        "en": "Dental, Oral and Maxillofacial Surgery"
+      },
+      "faculty": {
+        "bg": "Факултет по дентална медицина",
+        "en": "Faculty of Dental Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.2 Дентална медицина. Места през 2026/2027: редовно 0, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.2 Dental Medicine. Places in 2026/2027: full-time 0, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Обществено дентално здраве",
+        "en": "Public Dental Health"
+      },
+      "faculty": {
+        "bg": "Факултет по дентална медицина",
+        "en": "Faculty of Dental Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.2 Дентална медицина. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.2 Dental Medicine. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Терапевтична дентална медицина",
+        "en": "Therapeutic Dental Medicine"
+      },
+      "faculty": {
+        "bg": "Факултет по дентална медицина",
+        "en": "Faculty of Dental Medicine"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.2 Дентална медицина. Места през 2026/2027: редовно 1, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.2 Dental Medicine. Places in 2026/2027: full-time 1, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Технология на лекарствените форми и биофармация",
+        "en": "Pharmaceutical Technology and Biopharmacy"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Токсикология",
+        "en": "Toxicology"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фармакогнозия и фитохимия",
+        "en": "Pharmacognosy and Phytochemistry"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 0, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 0, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фармакоикономика и фармацевтична регулация",
+        "en": "Pharmacoeconomics and Pharmaceutical Regulation"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "years": 4,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 0, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 0, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фармакология (вкл. фармакокинетика и химиотерапия)",
+        "en": "Pharmacology (including pharmacokinetics and chemotherapy)"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Фармацевтична химия",
+        "en": "Pharmaceutical Chemistry"
+      },
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.3 Фармация. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.3 Pharmacy. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.4 Обществено здраве. Места през 2026/2027: редовно 3, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.4 Public Health. Places in 2026/2027: full-time 3, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Медицина на бедствените ситуации",
+        "en": "Disaster Medicine"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.4 Обществено здраве. Места през 2026/2027: редовно 1, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.4 Public Health. Places in 2026/2027: full-time 1, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Социална медицина и организация на здравеопазването и фармацията",
+        "en": "Social Medicine and Organisation of Healthcare and Pharmacy"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.4 Обществено здраве. Места през 2026/2027: редовно 3, задочно 0. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.4 Public Health. Places in 2026/2027: full-time 3, part-time 0. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    },
+    {
+      "name": {
+        "bg": "Здравни грижи в системата на здравеопазването",
+        "en": "Health Care in the Healthcare System"
+      },
+      "faculty": {
+        "bg": "Факултет по обществено здраве „Проф. д-р Цекомир Воденичаров, дмн“",
+        "en": "Faculty of Public Health \"Prof. Dr. Tsekomir Vodenicharov, DMSc\""
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "years": 3,
+      "exams": [],
+      "url": "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+      "notes": {
+        "bg": "Професионално направление 7.5 Здравни грижи. Места през 2026/2027: редовно 2, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
+        "en": "Professional field 7.5 Healthcare. Places in 2026/2027: full-time 2, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
+      }
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://mu-sofia.bg/priem/ksk/grafik/",
+    "https://mu-sofia.bg/priem/ksk/spravochnik-kandidatstudenti/",
+    "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+    "https://mu-sofia.bg/kontakti/",
+    "https://mu-sofia.bg/nauka/doktoranti/priem-doktoranti/",
+    "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf"
+  ]
+}

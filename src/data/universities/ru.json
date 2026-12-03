@@ -1,0 +1,143 @@
+{
+  "name": "Русенски университет „Ангел Кънчев“",
+  "nameEn": "Angel Kanchev University of Ruse",
+  "shortName": "РУ",
+  "shortNameEn": "UoR",
+  "type": "public",
+  "city": "ruse",
+  "branchCities": ["razgrad", "silistra", "vidin"],
+  "branches": [{ "bg": "Филиал Разград", "en": "Razgrad branch" }, { "bg": "Филиал Силистра", "en": "Silistra branch" }, { "bg": "Филиал Видин", "en": "Vidin branch" }],
+  "address": { "bg": "ул. „Студентска“ 8, Русе", "en": "8 Studentska St., Ruse" },
+  "website": "https://www.uni-ruse.bg/",
+  "admissionsUrl": "https://www.uni-ruse.bg/admission/Pages/default.aspx",
+  "applyOnlineUrl": "https://online.uni-ruse.bg/",
+  "contacts": [],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://www.uni-ruse.bg/admission/Pages/default.aspx",
+      "programsUrl": "https://www.uni-ruse.bg/admission/bachelors/",
+      "deadline": {
+        "date": "2026-07-01",
+        "note": {
+          "bg": "Онлайн кандидатстване за първото класиране. За приемен изпит се подава заявка до два работни дни преди изпита.",
+          "en": "Apply online for the first ranking. Entrance exam registration closes two working days before the exam."
+        },
+        "sourceUrl": "https://www.uni-ruse.bg/admission/bachelors/guide/regulations/"
+      }
+    },
+    "master": {
+      "url": "https://www.uni-ruse.bg/admission/masters/",
+      "programsUrl": "https://www.uni-ruse.bg/admission/masters/",
+      "deadline": {
+        "date": "2026-07-10",
+        "label": {
+          "bg": "Магистър · първо класиране",
+          "en": "Master’s · first round"
+        },
+        "note": {
+          "bg": "Първо класиране за зимния семестър.",
+          "en": "First round for the winter semester."
+        },
+        "sourceUrl": "https://www.uni-ruse.bg/admission/masters/guide/Documents/Spravochnik_magistri_26_27.pdf#page=9"
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2026-10-02",
+          "label": {
+            "bg": "Магистър · второ класиране",
+            "en": "Master’s · second round"
+          },
+          "note": {
+            "bg": "Второ класиране за зимния семестър.",
+            "en": "Second round for the winter semester."
+          },
+          "sourceUrl": "https://www.uni-ruse.bg/admission/masters/guide/Documents/Spravochnik_magistri_26_27.pdf#page=9"
+        },
+        {
+          "date": "2027-02-05",
+          "label": {
+            "bg": "Магистър · удължение за „Национална сигурност“",
+            "en": "Master’s · National Security extension"
+          },
+          "note": {
+            "bg": "Удължението за летния семестър на 2026/2027 г. обхваща само „Правен режим на защитата на националната сигурност“ и „Стратегическо управление и лидерство в сферата на националната сигурност“.",
+            "en": "The summer semester extension for 2026/2027 applies only to Legal Framework for National Security Protection and Strategic Management and Leadership in National Security."
+          },
+          "sourceUrl": "https://www.uni-ruse.bg/admission/masters",
+          "project": false
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://kr.uni-ruse.bg/index.php?r=competition%2Findex",
+      "programsUrl": "https://kr.uni-ruse.bg/index.php?r=competition%2Findex",
+      "deadline": {
+        "date": "2026-11-30",
+        "note": {
+          "bg": "Срокът за подаване на документи за обявените конкурси е до 30 ноември 2026 г.",
+          "en": "The application deadline for the announced doctoral competitions is 30 November 2026."
+        }
+      }
+    }
+  },
+  "programs": [
+    { "name": { "bg": "Компютърни системи и технологии", "en": "Computer Systems and Technologies" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/" },
+    { "name": { "bg": "Индустриално инженерство", "en": "Industrial Engineering" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/" },
+    { "name": { "bg": "Медицинска сестра", "en": "Nursing" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/" },
+    { "name": { "bg": "Предучилищна и начална училищна педагогика", "en": "Preschool and Primary School Education" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/" },
+    { "name": { "bg": "Бизнес мениджмънт", "en": "Business Management" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/" },
+    { "name": { "bg": "Правен режим на защитата на националната сигурност", "en": "Legal Framework for National Security Protection" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/" },
+    { "name": { "bg": "Стратегическо управление и лидерство в сферата на националната сигурност", "en": "Strategic Management and Leadership in National Security" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/" },
+    { "name": { "bg": "Защита на населението и критичната инфраструктура", "en": "Protection of Population and Critical Infrastructure" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/" },
+    { "name": { "bg": "Земеделска техника и технологии", "en": "Agricultural Machinery and Technologies" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/agricultural-and-industrial-engineering" },
+    { "name": { "bg": "Мениджмънт и сервиз на техниката", "en": "Machinery Management and Service" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/agricultural-and-industrial-engineering" },
+    { "name": { "bg": "Компютърни технологии в машинното инженерство", "en": "Computer Technologies in Mechanical Engineering" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/mtf" },
+    { "name": { "bg": "Автоматика и мехатроника", "en": "Automation and Mechatronics" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/feea" },
+    { "name": { "bg": "Електроенергетика и електрообзавеждане", "en": "Power Engineering and Electrical Equipment" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/feea" },
+    { "name": { "bg": "Автомобилна техника", "en": "Automotive Engineering" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/tf" },
+    { "name": { "bg": "Бизнес администрация", "en": "Business Administration" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/fbm" },
+    { "name": { "bg": "Софтуерно инженерство", "en": "Software Engineering" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/fpno" },
+    { "name": { "bg": "Предучилищна и начална училищна педагогика", "en": "Preschool and Primary School Education" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/fpno" },
+    { "name": { "bg": "Кинезитерапия", "en": "Kinesitherapy" }, "degree": "master", "url": "https://www.uni-ruse.bg/admission/masters/guide/master-programs/fozzg" },
+    { "name": { "bg": "Комуникационни мрежи и системи", "en": "Communication Networks and Systems" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Buletin_17_%202024.pdf" },
+    { "name": { "bg": "Теоретични основи на комуникационната техника", "en": "Theoretical Foundations of Communication Engineering" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/education/foreign/specialities/educationalDoctor" },
+    { "name": { "bg": "Общо и сравнително езикознание", "en": "General and Comparative Linguistics" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Български език", "en": "Bulgarian Language" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Диференциални уравнения", "en": "Differential Equations" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Математическо моделиране и приложение на математиката", "en": "Mathematical Modelling and Applications of Mathematics" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Информатика", "en": "Informatics" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Автоматизирани системи за обработка на информация и управление (по отрасли)", "en": "Automated Information Processing and Control Systems (by Industry)" }, "degree": "doctor", "url": "https://www.uni-ruse.bg/university/accreditation/Documents/Byuletin_%202021.pdf" },
+    { "name": { "bg": "Автоматизация на области от нематериалната сфера", "en": "Automation of Non-material Spheres" }, "degree": "doctor", "url": "https://kr.uni-ruse.bg/index.php?r=competition%2Findex" },
+    { "name": { "bg": "Компютърни науки", "en": "Computer Science" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Софтуерно инженерство", "en": "Software Engineering" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Финансова математика", "en": "Financial Mathematics" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Български език и история", "en": "Bulgarian Language and History" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Начална училищна педагогика и чужд език", "en": "Primary School Education and a Foreign Language" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Социална педагогика", "en": "Social Pedagogy" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Лекарски асистент", "en": "Physician Assistant" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Кинезитерапия", "en": "Kinesitherapy" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Ерготерапия", "en": "Occupational Therapy" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Акушерство", "en": "Midwifery" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Противодействие на престъпността и опазване на обществения ред", "en": "Crime Prevention and Protection of Public Order" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Електроинженерство", "en": "Electrical Engineering" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Автомобилно инженерство", "en": "Automotive Engineering" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Химични технологии", "en": "Chemical Technologies" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Биотехнологии", "en": "Biotechnology" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Технология на храните", "en": "Food Technology" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Земеделска техника и технологии", "en": "Agricultural Machinery and Technologies" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Електроника", "en": "Electronics" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" },
+    { "name": { "bg": "Технология и управление на транспорта", "en": "Transport Technology and Management" }, "degree": "bachelor", "url": "https://www.uni-ruse.bg/admission/bachelors/guide/specialities/" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://www.uni-ruse.bg/admission/Pages/default.aspx",
+    "https://www.uni-ruse.bg/admission/bachelors/",
+    "https://www.uni-ruse.bg/admission/masters",
+    "https://www.uni-ruse.bg/admission/masters/guide/Documents/Spravochnik_magistri_26_27.pdf#page=9",
+    "https://www.uni-ruse.bg/university/Pages/branches.aspx",
+    "https://www.uni-ruse.bg/admission/bachelors/guide/regulations/"
+  ]
+}

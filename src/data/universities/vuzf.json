@@ -1,0 +1,668 @@
+{
+  "name": "Университет по застраховане и финанси",
+  "nameEn": "University of Insurance and Finance",
+  "shortName": "УЗФ (преди ВУЗФ)",
+  "shortNameEn": "UIF (formerly VUZF)",
+  "type": "private",
+  "city": "sofia",
+  "branches": [],
+  "address": {
+    "bg": "ж.к. „Овча купел“, ул. „Гусла“ 1, 1618 София",
+    "en": "1 Gusla Str., Ovcha Kupel, 1618 Sofia"
+  },
+  "website": "https://uzf.bg/",
+  "admissionsUrl": "https://uzf.bg/priem-i-srokove",
+  "applyOnlineUrl": "https://uzf.bg/kandidatstvay-sega",
+  "contacts": [
+    {
+      "label": {
+        "bg": "Прием – фронт офис (Милена Илиева)",
+        "en": "Admissions front office"
+      },
+      "phones": [
+        "+359 2 401 58 11",
+        "+359 88 810 1382"
+      ],
+      "email": "priem@uzf.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:30",
+        "to": "17:00",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Консултации за кандидат-студенти (маркетинг и комуникация)",
+        "en": "Applicant consultations (marketing and communication)"
+      },
+      "phones": [
+        "+359 2 401 58 07",
+        "+359 88 844 3096"
+      ],
+      "email": "jgeorgieva@uzf.bg",
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:30",
+        "to": "17:00",
+        "source": "official"
+      }
+    },
+    {
+      "label": {
+        "bg": "Докторантски програми",
+        "en": "Doctoral programmes"
+      },
+      "phones": [
+        "+359 2 401 58 29"
+      ],
+      "email": "PhD@uzf.bg",
+      "room": {
+        "bg": "стая 406",
+        "en": "Room 406"
+      },
+      "callHours": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "from": "08:30",
+        "to": "17:00",
+        "source": "official"
+      }
+    }
+  ],
+  "admission": {
+    "campaign": "2027/2028",
+    "bachelor": {
+      "url": "https://uzf.bg/priem-i-srokove",
+      "programsUrl": "https://uzf.bg/programs/uzf_bakalavar",
+      "deadline": {
+        "date": "2027-09-20",
+        "note": {
+          "bg": "Краят на редовния прием (1 април – 20 септември 2027 г.). Ранният прием е от 1 октомври 2026 до 31 март 2027 г. със 20 % и 15 % отстъпка. Справочникът за кандидати посочва 15 септември.",
+          "en": "End of the regular intake (1 April to 20 September 2027). Early admission runs from 1 October 2026 to 31 March 2027 with 20% and 15% fee discounts. The applicant guide gives 15 September."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Ранен прием, I етап (20 % отстъпка от таксата за първата година)",
+            "en": "Early admission, stage 1 (20% off first-year fee)"
+          },
+          "date": "01.10.2026 – 31.01.2027"
+        },
+        {
+          "label": {
+            "bg": "Ранен прием, II етап (15 % отстъпка)",
+            "en": "Early admission, stage 2 (15% off)"
+          },
+          "date": "01.02.2027 – 31.03.2027"
+        },
+        {
+          "label": {
+            "bg": "Редовен прием",
+            "en": "Regular intake"
+          },
+          "date": "01.04.2027 – 20.09.2027"
+        },
+        {
+          "label": {
+            "bg": "Срок за кандидатстване за общежитие",
+            "en": "Dormitory application deadline"
+          },
+          "date": {
+            "bg": "до 31.08.2027",
+            "en": "until 31.08.2027"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Онлайн форма за кандидатстване (онлайн или на място)",
+          "en": "Online application form (online or on site)"
+        },
+        {
+          "bg": "Препоръка от учител, изпратена на priem@uzf.bg",
+          "en": "Teacher recommendation sent to priem@uzf.bg"
+        },
+        {
+          "bg": "Една дигитална снимка в паспортен формат",
+          "en": "One digital passport-size photo"
+        },
+        {
+          "bg": "Копие от дипломата за средно образование (след получаването ѝ)",
+          "en": "Copy of the secondary school diploma (after it is issued)"
+        }
+      ],
+      "exams": [],
+      "scoring": {
+        "bg": "Няма приемен изпит: приемът е по документи и препоръка от учител.",
+        "en": "There is no entrance exam: admission is based on documents and a teacher recommendation."
+      },
+      "fees": [
+        {
+          "bg": "Такса за обработка на документи: 65 евро",
+          "en": "Document processing fee: EUR 65"
+        },
+        {
+          "bg": "При записване се плаща 25 % от семестриалната такса",
+          "en": "25% of the semester fee is paid at enrolment"
+        },
+        {
+          "bg": "Семестриална такса 2026/2027: 1 100 евро (1 250 евро за ИТ и бизнес мениджмънт, 1 800 евро за програмата на английски)",
+          "en": "Semester fee 2026/2027: EUR 1,100 (EUR 1,250 for IT and Business Management, EUR 1,800 for the English-language programme)"
+        }
+      ],
+      "notes": {
+        "bg": "Обучението е 4 години (8 семестъра), редовно или дистанционно.",
+        "en": "Study takes 4 years (8 semesters), full-time or distance."
+      }
+    },
+    "master": {
+      "url": "https://uzf.bg/kandidat-magistri",
+      "programsUrl": "https://uzf.bg/programs/uzf_magistar",
+      "deadline": {
+        "date": "2027-02-20",
+        "note": {
+          "bg": "Прием за летен семестър 2026/2027. Приемът за зимен семестър 2027/2028 е от 1 април до 20 октомври 2027 г.",
+          "en": "Intake for the 2026/2027 summer semester. The 2027/2028 winter semester intake runs from 1 April to 20 October 2027."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Прием за летен семестър 2026/2027",
+            "en": "Summer semester 2026/2027 intake"
+          },
+          "date": "30.11.2026 – 20.02.2027"
+        },
+        {
+          "label": {
+            "bg": "Прием за зимен семестър 2027/2028",
+            "en": "Winter semester 2027/2028 intake"
+          },
+          "date": "01.04.2027 – 20.10.2027"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Онлайн формуляр за желаните програми и форми на обучение",
+          "en": "Online form with the chosen programmes and study forms"
+        },
+        {
+          "bg": "Копие от дипломата за средно образование",
+          "en": "Copy of the secondary school diploma"
+        },
+        {
+          "bg": "Копие от дипломата за бакалавър (или уверение със среден успех, ако дипломата още не е издадена)",
+          "en": "Copy of the bachelor diploma (or a certificate with the average grade if the diploma is not yet issued)"
+        },
+        {
+          "bg": "Една дигитална снимка в паспортен формат",
+          "en": "One digital passport-size photo"
+        },
+        {
+          "bg": "Документ за платена такса за обработка",
+          "en": "Proof of payment of the processing fee"
+        }
+      ],
+      "exams": [],
+      "scoring": {
+        "bg": "Приемат се кандидати със успех не по-нисък от „добър“ в дипломата си.",
+        "en": "Applicants need at least a grade of \"good\" on their previous diploma."
+      },
+      "fees": [
+        {
+          "bg": "Такса за обработка на документи: 65 евро",
+          "en": "Document processing fee: EUR 65"
+        },
+        {
+          "bg": "Семестриална такса: от 1 200 до 1 300 евро; 1 950 евро и 3 425 евро за програмите на английски",
+          "en": "Semester fee: EUR 1,200 to 1,300; EUR 1,950 and EUR 3,425 for the English-language programmes"
+        }
+      ],
+      "notes": {
+        "bg": "Обучението е 2 семестъра (бакалавър в икономика), 3 семестъра (друго направление) или 4 семестъра (професионален бакалавър). Лекциите са онлайн през уикендите.",
+        "en": "Study takes 2 semesters (economics bachelor), 3 semesters (other field) or 4 semesters (professional bachelor). Lectures are online at weekends."
+      },
+      "campaign": "2026/2027"
+    },
+    "doctor": {
+      "url": "https://uzf.bg/priem-na-doktoranti",
+      "programsUrl": "https://uzf.bg/doktorski-programi",
+      "deadline": {
+        "date": "2026-03-06",
+        "note": {
+          "bg": "Последен конкурс за платена редовна докторантура, обнародван в ДВ бр. 1 от 06.01.2026 г.; срок два месеца от обнародването.",
+          "en": "Latest competition for a paid full-time PhD place, published in State Gazette no. 1 of 6 January 2026; the deadline is two months from publication."
+        }
+      },
+      "keyDates": [
+        {
+          "label": {
+            "bg": "Обнародване на конкурса (ДВ бр. 1)",
+            "en": "Competition published (State Gazette no. 1)"
+          },
+          "date": "06.01.2026"
+        }
+      ],
+      "documents": [
+        {
+          "bg": "Заявление до ректора, подадено в Центъра за научни изследвания и докторантско обучение",
+          "en": "Application to the rector, submitted to the Centre for Research and Doctoral Training"
+        },
+        {
+          "bg": "Диплома за магистър (чуждестранни дипломи се проверяват в НАЦИД)",
+          "en": "Master's diploma (foreign diplomas are checked with NACID)"
+        }
+      ],
+      "exams": [
+        {
+          "bg": "Конкурсен изпит по специалността и изпит по английски език",
+          "en": "Entrance exam in the specialty and an English exam"
+        }
+      ],
+      "notes": {
+        "bg": "Приемът за редовна и задочна форма е с конкурс и изпити; самостоятелната подготовка се приема без конкурс през цялата година.",
+        "en": "Full-time and part-time places are filled through a competition and exams; self-study candidates are admitted all year without a competition."
+      },
+      "campaign": "2026/2027"
+    }
+  },
+  "programs": [
+    {
+      "name": {
+        "bg": "Бизнес мениджмънт и маркетинг (с преподаване на английски език)",
+        "en": "Business Management and Marketing (taught in English)"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/biznes-menidzhmant-i-marketing-s-prepodavane-na-angliyski-ezik_2",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Бизнес психология и човешки ресурси",
+        "en": "Business Psychology and Human Resources"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/biznes-psihologiya-i-choveshki-resursi",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Бизнес стратегии и управление на проекти",
+        "en": "Business Strategies and Project Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/biznes-strategii-i-upravlenie-na-proekti",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Финанси и международен бизнес",
+        "en": "Finance and International Business"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/finansi-i-mezhdunaroden-biznes",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт, маркетинг и дигитален бизнес",
+        "en": "Management, Marketing and Digital Business"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/menidzhmant-marketing-i-digitalen-biznes",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии и бизнес мениджмънт",
+        "en": "Information Technology and Business Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/nova-informatsionni-tehnologii-i-biznes-menidzhmantbrdiv-stylecolorrgb22815929savmestna-programa-s-velikotarnovski-universitet-sv-sv-kiril-i-metodiydiv",
+      "years": 4,
+      "notes": {
+        "bg": "Съвместна програма с Великотърновския университет „Св. св. Кирил и Методий“.",
+        "en": "Joint programme with St. Cyril and St. Methodius University of Veliko Tarnovo."
+      }
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и одит",
+        "en": "Accounting and Auditing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/schetovodstvo-i-odit",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Застраховане и осигуряване",
+        "en": "Insurance and Social Security"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_bakalavar/zastrahovane-i-osiguryavane",
+      "years": 4
+    },
+    {
+      "name": {
+        "bg": "Банков мениджмънт и инвестиционна дейност",
+        "en": "Bank Management and Investment Activity"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/bankov-menidzhmant-i-investitsionna-deynost",
+      "notes": {
+        "bg": "В партньорство с Fibank.",
+        "en": "In partnership with Fibank."
+      }
+    },
+    {
+      "name": {
+        "bg": "Бизнес софтуер и ERP платформи",
+        "en": "Business Software and ERP Platforms"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/biznes-softuer-i-erp-platformi",
+      "notes": {
+        "bg": "В партньорство с ERP Academy.",
+        "en": "In partnership with ERP Academy."
+      }
+    },
+    {
+      "name": {
+        "bg": "Дигитален маркетинг",
+        "en": "Digital Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/digitalen-marketing"
+    },
+    {
+      "name": {
+        "bg": "Финанси",
+        "en": "Finance"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/finansimag"
+    },
+    {
+      "name": {
+        "bg": "Финтех, финанси и дигитални иновации",
+        "en": "Fintech, Finance and Digital Innovation"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/finteh-finansi-i-digitalni-inovatsiibrdiv-stylecolorrgb22815929v-partnyorstvo-s-balgarska-finteh-asotsiatsiyadiv",
+      "notes": {
+        "bg": "В партньорство с Българската финтех асоциация.",
+        "en": "In partnership with the Bulgarian Fintech Association."
+      }
+    },
+    {
+      "name": {
+        "bg": "Финансов мениджмънт и маркетинг",
+        "en": "Financial Management and Marketing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/Mag_finansov-menidzhmant-i-marketing"
+    },
+    {
+      "name": {
+        "bg": "Международно банкиране и финанси (с преподаване на английски език)",
+        "en": "International Banking and Finance (taught in English)"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/nova-mezhdunarodno-bankirane-i-finansi-s-prepodavane-na-angliyski-ezik"
+    },
+    {
+      "name": {
+        "bg": "Застрахователен бизнес и финансови технологии",
+        "en": "Insurance Business and Financial Technologies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/nova-zastrahovatelen-biznes-i-finansovi-tehnologii"
+    },
+    {
+      "name": {
+        "bg": "Икономика и организация на лечебните заведения",
+        "en": "Economics and Organisation of Healthcare Facilities"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/novaikonomika-i-organizatsiya-na-lechebnite-zavedeniyabrdiv-stylecolorrgb22815929savmestna-programa-s-meditsinski-universitet-plevendiv",
+      "notes": {
+        "bg": "Съвместна програма с Медицинския университет – Плевен.",
+        "en": "Joint programme with the Medical University of Pleven."
+      }
+    },
+    {
+      "name": {
+        "bg": "Счетоводство, одит и корпоративен анализ",
+        "en": "Accounting, Auditing and Corporate Analysis"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/schetovodstvo-odit-i-korporativen-analiz"
+    },
+    {
+      "name": {
+        "bg": "Застрахователен бизнес и риск мениджмънт",
+        "en": "Insurance Business and Risk Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/zastrahovatelen-biznes-i-risk-menidzhmant"
+    },
+    {
+      "name": {
+        "bg": "Зелена икономика и устойчиво развитие",
+        "en": "Green Economy and Sustainable Development"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar/zelena-ikonomika-i-ustoychivo-razvitie"
+    },
+    {
+      "name": {
+        "bg": "Управление на човешките ресурси и лидерско поведение",
+        "en": "Human Resource Management and Leadership Behaviour"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar",
+      "notes": {
+        "bg": "Посочена е в справочника и в таксите на УЗФ; няма отделна страница на сайта.",
+        "en": "Listed in the UIF applicant guide and fee list; it has no page of its own on the site."
+      }
+    },
+    {
+      "name": {
+        "bg": "Бизнес мениджмънт и маркетинг (с преподаване на английски език)",
+        "en": "Business Management and Marketing (taught in English)"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time",
+        "distance"
+      ],
+      "url": "https://uzf.bg/programs/uzf_magistar",
+      "notes": {
+        "bg": "Посочена е в справочника и в таксите на УЗФ; няма отделна страница на сайта.",
+        "en": "Listed in the UIF applicant guide and fee list; it has no page of its own on the site."
+      }
+    },
+    {
+      "name": {
+        "bg": "Финанси, застраховане и осигуряване",
+        "en": "Finance, Insurance and Social Security"
+      },
+      "degree": "doctor",
+      "faculty": {
+        "bg": "Професионално направление Икономика",
+        "en": "Professional field: Economics"
+      },
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://uzf.bg/doktorski-programi",
+      "notes": {
+        "bg": "Редовна и задочна форма с конкурс; самостоятелна подготовка без конкурс през цялата година.",
+        "en": "Full-time and part-time through a competition; self-study track without a competition all year."
+      }
+    },
+    {
+      "name": {
+        "bg": "Счетоводство, контрол и анализ",
+        "en": "Accounting, Control and Analysis"
+      },
+      "degree": "doctor",
+      "faculty": {
+        "bg": "Професионално направление Икономика",
+        "en": "Professional field: Economics"
+      },
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://uzf.bg/doktorski-programi",
+      "notes": {
+        "bg": "Редовна и задочна форма с конкурс; самостоятелна подготовка без конкурс през цялата година.",
+        "en": "Full-time and part-time through a competition; self-study track without a competition all year."
+      }
+    }
+  ],
+  "completeness": "complete",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://uzf.bg/",
+    "https://uzf.bg/priem-i-srokove",
+    "https://uzf.bg/programs/uzf_bakalavar",
+    "https://uzf.bg/programs/uzf_magistar",
+    "https://uzf.bg/semestrialni-taksi",
+    "https://uzf.bg/dokumenti-za-kandidatstvane-za-magistri",
+    "https://uzf.bg/prodalzhitelnost-na-obuchenieto",
+    "https://uzf.bg/doktorski-programi",
+    "https://uzf.bg/priem-na-doktoranti",
+    "https://uzf.bg/konkursi",
+    "https://uzf.bg/kontakti",
+    "https://uzf.bg/akreditatsii"
+  ]
+}

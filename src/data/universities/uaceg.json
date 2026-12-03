@@ -1,0 +1,31 @@
+{
+  "name": "Университет по архитектура, строителство и геодезия",
+  "nameEn": "University of Architecture, Civil Engineering and Geodesy",
+  "shortName": "УАСГ",
+  "shortNameEn": "UACEG",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": { "bg": "бул. „Христо Смирненски“ 1, 1046 София", "en": "1 Hristo Smirnenski Blvd., 1046 Sofia" },
+  "website": "https://uacg.bg/",
+  "admissionsUrl": "https://uacg.bg/page/kandidatstvai",
+  "applyOnlineUrl": "https://ksk.uacg.bg/",
+  "admission": { "campaign": "2026/2027", "bachelor": { "url": "https://uacg.bg/page/sled-sredno-obrazovanie", "deadline": { "date": "2026-07-03", "note": { "bg": "Документи за кандидатстване и класиране се подават от 22 юни до 3 юли 2026 г.", "en": "Application and ranking documents are submitted from 22 June through 3 July 2026." } } }, "doctor": { "url": "https://uacg.bg/page/tekushhi-konkursi-doktoranti", "deadline": { "date": "2026-11-18", "note": { "bg": "Краен срок по конкурса за докторанти за 2026/2027 г.", "en": "Deadline in the 2026/2027 doctoral admissions call." } } } },
+  "programs": [
+    { "name": { "bg": "Архитектура", "en": "Architecture" }, "degree": "master-after-secondary", "forms": ["full-time"], "years": 5, "url": "https://uacg.bg/page/kandidatstvai" },
+    { "name": { "bg": "Строителство на сгради и съоръжения", "en": "Building and Civil Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://uacg.bg/page/sled-sredno-obrazovanie" },
+    { "name": { "bg": "Транспортно строителство", "en": "Transport Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://uacg.bg/page/sled-sredno-obrazovanie" },
+    { "name": { "bg": "Водоснабдяване и канализация", "en": "Water Supply and Sewerage" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://uacg.bg/page/sled-sredno-obrazovanie" },
+    { "name": { "bg": "Геодезия", "en": "Geodesy" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "years": 4, "url": "https://uacg.bg/page/sled-sredno-obrazovanie" },
+    { "name": { "bg": "Урбанизъм", "en": "Urban Planning" }, "degree": "bachelor", "forms": ["full-time"], "years": 4, "url": "https://uacg.bg/page/sled-sredno-obrazovanie" },
+    { "name": { "bg": "Управление на проекти в строителството", "en": "Construction Project Management" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/usloviya-za-priem-magistr-sled-bakalavrmagistr" },
+    { "name": { "bg": "Опазване на културното наследство", "en": "Cultural Heritage Conservation" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/usloviya-za-priem-magistr-sled-bakalavrmagistr" },
+    { "name": { "bg": "Инженерна екология", "en": "Environmental Engineering" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/usloviya-za-priem-magistr-sled-bakalavrmagistr" },
+    { "name": { "bg": "Архитектура на сградите, конструкции, съоръжения и детайли", "en": "Architecture of Buildings, Structures, Facilities and Details" }, "degree": "doctor", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/doktor" },
+    { "name": { "bg": "Строителни конструкции", "en": "Structural Engineering" }, "degree": "doctor", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/doktor" },
+    { "name": { "bg": "Фотограметрия и дистанционни методи", "en": "Photogrammetry and Remote Methods" }, "degree": "doctor", "forms": ["full-time", "part-time"], "url": "https://uacg.bg/index.php/page/doktor" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://uacg.bg/page/kandidatstvai", "https://uacg.bg/page/sled-sredno-obrazovanie", "https://uacg.bg/upload/editor/pravilnik-za-priemane-na-studenti-2026-27-uasg.pdf", "https://ksk.uacg.bg/"]
+}

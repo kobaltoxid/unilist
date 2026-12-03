@@ -1,0 +1,23 @@
+{
+  "name": "Висше строително училище „Любен Каравелов“",
+  "nameEn": "Lyuben Karavelov Higher School of Civil Engineering",
+  "shortName": "ВСУ „Любен Каравелов“",
+  "shortNameEn": "VSU Lyuben Karavelov",
+  "type": "public",
+  "city": "sofia",
+  "branches": [],
+  "address": { "bg": "ул. „Шанца“ 1, 1421 София", "en": "1 Shantsa St., 1421 Sofia" },
+  "website": "https://vsu.bg/",
+  "admissionsUrl": "https://priem.vsu.bg/",
+  "admission": { "campaign": "2026/2027", "bachelor": { "url": "https://priem.vsu.bg/", "deadline": { "date": "2026-09-02", "note": { "bg": "Краен срок на третата изпитна сесия; датите са от официалното съобщение за прием 2026.", "en": "Deadline of the third examination session; dates are from the official 2026 admissions notice." } } } },
+  "programs": [
+    { "name": { "bg": "Строителство на сгради и съоръжения", "en": "Building and Civil Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
+    { "name": { "bg": "Строителен мениджмънт", "en": "Construction Management" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
+    { "name": { "bg": "Строително инженерство", "en": "Civil Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
+    { "name": { "bg": "Архитектура", "en": "Architecture" }, "degree": "master-after-secondary", "forms": ["full-time"], "years": 5.5, "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
+    { "name": { "bg": "Управление на инвестиционни проекти", "en": "Investment Project Management" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/" }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": ["https://priem.vsu.bg/", "https://priem.vsu.bg/sled-sredno-obrazovanie/", "https://priem.vsu.bg/sled-visshe-obrazovanie/", "https://priem.vsu.bg/wp-content/uploads/2026/08/Съобщение-прием.pdf"]
+}

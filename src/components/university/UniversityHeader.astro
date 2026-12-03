@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Language } from '../../i18n';
+import { translateMessage, localizeText, cityName, typeLabel, completenessLabel } from '../../i18n';
+
+interface Props { university: CollectionEntry<'universities'>['data']; lang: Language; name: string; verified: string }
+const { university, lang, name, verified } = Astro.props;
+---
+<h1>{name}</h1>
+<p class="meta">
+  {localizeText(typeLabel[university.type], lang)} {translateMessage(lang, 'university')} · {cityName(university.city, lang)}{university.branches.length > 0 && ` · ${translateMessage(lang, 'branches')}: ${university.branches.map((branch) => localizeText(branch, lang)).join(', ')}`}
+  {university.address && <><br />{localizeText(university.address, lang)}</>}
+</p>
+<p class="meta" data-pagefind-ignore>
+  <a href={university.website} rel="noopener">{translateMessage(lang, 'officialSite')}</a>
+  {university.admissionsUrl && <> · <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a></>}
+  {university.applyOnlineUrl && <> · <a href={university.applyOnlineUrl} rel="noopener">{translateMessage(lang, 'applyOnline')}</a></>}
+</p>
+{university.completeness !== 'complete' && (
+  <p class="notice" data-pagefind-ignore>
+    {translateMessage(lang, 'incompleteNotice', { status: localizeText(completenessLabel[university.completeness], lang), date: verified })}
+  </p>
+)}

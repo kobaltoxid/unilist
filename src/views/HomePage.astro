@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import UniversityCard from '../components/university/UniversityCard.astro';
+import { translateMessage, cityName, type Language } from '../i18n';
+import { currentDateInSofia } from '../lib/deadline';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+
+const nameField = lang === 'en' ? 'nameEn' : 'name';
+const universities = (await getCollection('universities')).sort((first, second) =>
+  first.data[nameField].localeCompare(second.data[nameField], lang));
+const universityCities = universities.flatMap(({ data }) => [data.city, ...(data.branchCities ?? [])]);
+const cityKeys = [...new Set(universityCities)].sort((first, second) =>
+  cityName(first, lang).localeCompare(cityName(second, lang), lang));
+
+const today = currentDateInSofia();
+---
+<Base title="unilist.bg" lang={lang}>
+  <h1>{translateMessage(lang, 'homeTitle')}</h1>
+  <p class="lead">{translateMessage(lang, 'homeLead')}</p>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder={translateMessage(lang, 'searchUniversity')} aria-label={translateMessage(lang, 'searchUniversity')} />
+    <select id="city" aria-label={translateMessage(lang, 'colCity')}>
+      <option value="">{translateMessage(lang, 'allCities')}</option>
+      {cityKeys.map((c) => <option value={c}>{cityName(c, lang)}</option>)}
+    </select>
+    <select id="type" aria-label={translateMessage(lang, 'allTypes')}>
+      <option value="">{translateMessage(lang, 'allTypes')}</option>
+      <option value="public">{translateMessage(lang, 'publicPlural')}</option>
+      <option value="private">{translateMessage(lang, 'privatePlural')}</option>
+    </select>
+    <select id="sort" aria-label={translateMessage(lang, 'sortUniversities')}>
+      <option value="name">{translateMessage(lang, 'sortByName')}</option>
+      <option value="deadline">{translateMessage(lang, 'sortByDeadline')}</option>
+    </select>
+  </div>
+
+  <div class="grid" id="list">
+    {universities.map((university, index) => (
+      <UniversityCard university={university} language={lang} order={index} currentDate={today} />
+    ))}
+  </div>
+  <p class="empty" id="empty" hidden>{translateMessage(lang, 'noUniversities')}</p>
+
+  <script>
+    import { initializeUniversityDirectory } from '../browser/university-directory';
+
+    initializeUniversityDirectory({
+      queryInput: document.getElementById('q') as HTMLInputElement,
+      citySelect: document.getElementById('city') as HTMLSelectElement,
+      typeSelect: document.getElementById('type') as HTMLSelectElement,
+      sortSelect: document.getElementById('sort') as HTMLSelectElement,
+      list: document.getElementById('list')!,
+      emptyState: document.getElementById('empty')!,
+    });
+  </script>
+</Base>

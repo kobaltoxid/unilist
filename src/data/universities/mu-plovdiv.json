@@ -1,0 +1,351 @@
+{
+  "name": "Медицински университет – Пловдив",
+  "nameEn": "Medical University – Plovdiv",
+  "shortName": "МУ – Пловдив",
+  "shortNameEn": "MU-Plovdiv",
+  "type": "public",
+  "city": "plovdiv",
+  "branches": [],
+  "address": {
+    "bg": "бул. „Васил Априлов“ 15А, 4002 Пловдив",
+    "en": "15A Vasil Aprilov Blvd., 4002 Plovdiv"
+  },
+  "website": "https://mu-plovdiv.bg/",
+  "admissionsUrl": "https://mu-plovdiv.bg/priem/priem-v-spetsialnosti-s-obuchenie-na-bal/",
+  "programs": [
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Дентална медицина",
+        "en": "Dental Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Фармация",
+        "en": "Pharmacy"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицина",
+        "en": "Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://mu-plovdiv.bg/admission-info/",
+      "forms": [],
+      "language": "en"
+    },
+    {
+      "name": {
+        "bg": "Дентална медицина",
+        "en": "Dental Medicine"
+      },
+      "degree": "master-after-secondary",
+      "url": "https://mu-plovdiv.bg/admission-info/",
+      "forms": [],
+      "language": "en"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "degree": "bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "degree": "bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Physician Assistant"
+      },
+      "degree": "bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Управление на здравни грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "bachelor",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Помощник-фармацевт",
+        "en": "Assistant Pharmacist"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицински лаборант",
+        "en": "Medical Laboratory Technician"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Рентгенов лаборант",
+        "en": "Radiologic Technologist"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Рехабилитатор",
+        "en": "Rehabilitation Therapist"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Инспектор по обществено здраве",
+        "en": "Public Health Inspector"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Зъботехник",
+        "en": "Dental Technician"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Инструктор диетично хранене",
+        "en": "Dietetics Instructor"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицински оптик",
+        "en": "Medical Optician"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицинска козметика",
+        "en": "Medical Cosmetics"
+      },
+      "degree": "professional-bachelor",
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Управление на здравни грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Обществено здраве и здравен мениджмънт",
+        "en": "Public Health and Health Management"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на медико-социалните дейности и обществено здраве",
+        "en": "Management of Medical and Social Services and Public Health"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Фармацевтичен бизнес мениджмънт",
+        "en": "Pharmaceutical Business Management"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Рехабилитация, уелнес, СПА и балнеолечение",
+        "en": "Rehabilitation, Wellness, Spa and Balneotherapy"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Диететика",
+        "en": "Dietetics"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицинска речева и езикова патология",
+        "en": "Medical Speech and Language Pathology"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Медицинска микробиология и лабораторна имунология за медико-диагностични лаборатории",
+        "en": "Medical Microbiology and Laboratory Immunology for Diagnostic Laboratories"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Спортна физиология, спортна кардиология и спортна травматология",
+        "en": "Sports Physiology, Sports Cardiology and Sports Traumatology"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Обществено здраве и здравен мениджмънт",
+        "en": "Public Health and Health Management"
+      },
+      "degree": "master",
+      "url": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "forms": [],
+      "language": "en"
+    },
+    {
+      "name": {
+        "bg": "Анатомия, хистология и цитология",
+        "en": "Anatomy, Histology and Cytology"
+      },
+      "degree": "doctor",
+      "url": "https://mu-plovdiv.bg/d-r-zlatizara-hristova-todorova/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Патологоанатомия и цитопатология",
+        "en": "Anatomical Pathology and Cytopathology"
+      },
+      "degree": "doctor",
+      "url": "https://mu-plovdiv.bg/nauchna-deynost/doktorski-programi/akreditirani-doktorski-programi/",
+      "forms": []
+    },
+    {
+      "name": {
+        "bg": "Клетъчна биология",
+        "en": "Cell Biology"
+      },
+      "degree": "doctor",
+      "url": "https://mu-plovdiv.bg/d-r-nadezhda-dimitrova-petrova/",
+      "forms": []
+    }
+  ],
+  "completeness": "partial",
+  "lastVerified": "2026-12-03",
+  "sources": [
+    "https://mu-plovdiv.bg/",
+    "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
+    "https://mu-plovdiv.bg/priem/priem-v-spetsialnosti-s-obuchenie-na-bal/",
+    "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+    "https://mu-plovdiv.bg/priem/priem-v-spetsialnosti-kandidatstvane/",
+    "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+    "https://mu-plovdiv.bg/nauchna-deynost/doktorski-programi/",
+    "https://mu-plovdiv.bg/nauchna-deynost/doktorski-programi/dokumenti-kandidatstvane/"
+  ],
+  "admission": {
+    "campaign": "2026/2027",
+    "bachelor": {
+      "url": "https://mu-plovdiv.bg/priem/priem-v-spetsialnosti-s-obuchenie-na-bal/",
+      "programsUrl": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/Specialties_ksk_2026_priem_BG_anotations_compressed.pdf",
+      "deadline": {
+        "date": "2026-06-26",
+        "note": {
+          "bg": "Кандидатстване след средно образование за специалности с обучение на български език.",
+          "en": "Applications after secondary education for Bulgarian-taught programs."
+        }
+      }
+    },
+    "master": {
+      "url": "https://mu-plovdiv.bg/priem/priem-v-spetsialnosti-kandidatstvane/",
+      "programsUrl": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/",
+      "deadline": {
+        "date": "2026-10-15",
+        "note": {
+          "bg": "Български програми във Факултета по обществено здраве.",
+          "en": "Bulgarian-taught programs at the Faculty of Public Health."
+        },
+        "sourceUrl": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/"
+      },
+      "additionalDeadlines": [
+        {
+          "date": "2026-11-01",
+          "note": {
+            "bg": "Англоезична магистратура по обществено здраве и здравен мениджмънт.",
+            "en": "English-taught master’s in Public Health and Health Management."
+          },
+          "sourceUrl": "https://mu-plovdiv.bg/priem-v-magistarskite-programi-na-fak/"
+        }
+      ]
+    },
+    "doctor": {
+      "url": "https://mu-plovdiv.bg/nauchna-deynost/doktorski-programi/",
+      "programsUrl": "https://mu-plovdiv.bg/nauchna-deynost/doktorski-programi/dokumenti-kandidatstvane/"
+    }
+  }
+}
