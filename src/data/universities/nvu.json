@@ -2054,6 +2054,86 @@
         "bg": "Темите за приема се обявяват ежегодно със заповед на министъра на отбраната.",
         "en": "Admission topics are announced each year by order of the Minister of Defence."
       }
+    },
+    {
+      "name": {
+        "bg": "Инженерна екология и безопасни условия на труд",
+        "en": "Environmental Engineering and Safe Working Conditions"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“, Велико Търново",
+        "en": "Faculty of Logistics and Technologies, Veliko Tarnovo"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar"
+    },
+    {
+      "name": {
+        "bg": "Системи за управление при бедствия и аварии",
+        "en": "Management Systems for Disasters and Accidents"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Логистика и технологии“, Велико Търново",
+        "en": "Faculty of Logistics and Technologies, Veliko Tarnovo"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar"
+    },
+    {
+      "name": {
+        "bg": "Енергетични материали и боеприпаси",
+        "en": "Energetic Materials and Ammunition"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Артилерия, ПВО и КИС“, Шумен",
+        "en": "Faculty of Artillery, Air Defence and CIS, Shumen"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar"
+    },
+    {
+      "name": {
+        "bg": "Геопространствени технологии при управление на кризи",
+        "en": "Geospatial Technologies in Crisis Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма със Софийския университет; посочена само в таблицата с таксите на страницата",
+        "en": "Joint programme with Sofia University; named only in the fee table on the page"
+      },
+      "url": "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar"
+    },
+    {
+      "name": {
+        "bg": "Геоинформационен мениджмънт и приложения",
+        "en": "Geoinformation Management and Applications"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна програма със Софийския университет; посочена само в таблицата с таксите на страницата",
+        "en": "Joint programme with Sofia University; named only in the fee table on the page"
+      },
+      "url": "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar"
     }
   ],
   "completeness": "partial",
@@ -2067,6 +2147,8 @@
     "https://nvu.bg/bg/priem-za-obuchenie-v-oks-magistar",
     "https://nvu.bg/bg/obuchenie-po-ons-doktor",
     "https://nvu.bg/bg/kontakti",
-    "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar"
+    "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-bakalavar",
+    "https://www.nvu.bg/bg/priem-za-obuchenie-v-oks-magistar",
+    "https://www.nvu.bg/sites/default/files/priem/2026/KKK-2026.pdf"
   ]
 }

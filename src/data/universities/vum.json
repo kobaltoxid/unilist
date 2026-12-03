@@ -55,7 +55,7 @@
         "bg": "Софтуерни системи и технологии",
         "en": "Software Systems and Technologies"
       },
-      "degree": "bachelor",
+      "degree": "professional-bachelor",
       "language": "en",
       "url": "https://vum.bg/bachelors-degrees-2/"
     },
@@ -85,6 +85,99 @@
       "degree": "master",
       "language": "en",
       "url": "https://vum.bg/master-of-international-hospitality-and-tourism-management/"
+    },
+    {
+      "name": {
+        "bg": "Гастрономия и кулинарни изкуства",
+        "en": "Gastronomy and Culinary Arts"
+      },
+      "degree": "professional-bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://vum.bg/gastronomy-and-culinary-arts/"
+    },
+    {
+      "name": {
+        "bg": "Хотелиерство и кулинарни изкуства",
+        "en": "Hospitality and Culinary Arts"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://vum.bg/hospitality-and-culinary-arts/"
+    },
+    {
+      "name": {
+        "bg": "Хранителни технологии в кулинарните изкуства",
+        "en": "Food Technologies in Culinary Arts"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://vum.bg/bg/hranitelni-tehnologii-kulinarni-izkustva/"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по хотелиерство и ресторантьорство",
+        "en": "Teacher Training in Hospitality and Restaurant Management"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Формата на обучение не е посочена на страницата.",
+        "en": "The study form is not stated on the page."
+      },
+      "url": "https://vum.bg/bg/pedagogika-obuchenieto-hotelierstvo-restorantiorstvo/"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по икономика и мениджмънт",
+        "en": "Teacher Training in Economics and Management"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Формата на обучение не е посочена на страницата.",
+        "en": "The study form is not stated on the page."
+      },
+      "url": "https://vum.bg/bg/pedagogika-obuchenieto-ikonomika-menidjmant/"
+    },
+    {
+      "name": {
+        "bg": "Маркетинг и управление на туристически услуги",
+        "en": "Marketing and Management of Hospitality and Tourism"
+      },
+      "degree": "professional-bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://vum.bg/marketing-and-management-of-hospitality-and-tourism/"
+    },
+    {
+      "name": {
+        "bg": "Магистратура за борба с корупцията и конфликта на интереси",
+        "en": "Anti-Corruption and Conflict of Interest"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://vum.bg/bg/magistratura-borba-korupciqta-konflikt-interesi/"
     }
   ],
   "completeness": "partial",
@@ -93,6 +186,11 @@
     "https://neaa.government.bg/akreditirani-institucii/visshi-uchilischa",
     "https://vum.bg/admissions/",
     "https://vum.bg/programmes/bachelor/",
-    "https://vum.bg/apply-online/"
+    "https://vum.bg/apply-online/",
+    "https://vum.bg/bachelors-degrees-2/",
+    "https://vum.bg/academic-schools-2/",
+    "https://vum.bg/bg/bakalavarski-programi/",
+    "https://vum.bg/bg/magistarski-programi/",
+    "https://vum.bg/wp-content/uploads/2025/06/2025-EU-Applicants-Guide.pdf"
   ]
 }

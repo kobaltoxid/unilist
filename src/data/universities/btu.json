@@ -2816,6 +2816,337 @@
         "en": "Faculty of Technical Sciences"
       },
       "url": "https://btu.bg/index.php/bg/stranici/962-hvms-ftn-doc-bg"
+    },
+    {
+      "name": {
+        "bg": "История и психология",
+        "en": "History and Psychology"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/758-istoria-psihologia-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Медицинска електроника",
+        "en": "Medical Electronics"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/416-medicinska-elektronika-ftn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Екология и екологичен мениджмънт",
+        "en": "Ecology and Environmental Management"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/719-eem-fpn-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по математика и информационни технологии",
+        "en": "Teaching Mathematics and Information Technologies"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/3080-math-it-fon-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Хранителни биотехнологии",
+        "en": "Food Biotechnology"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/776-spec-hbt-bak"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на хотела и ресторанта",
+        "en": "Organisation and Management of Hotels and Restaurants"
+      },
+      "degree": "professional-bachelor",
+      "faculty": {
+        "bg": "Колеж по туризъм",
+        "en": "College of Tourism"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/749-ouhr-kt-prof-bak-bg"
+    },
+    {
+      "name": {
+        "bg": "Балнео, Спа и Уелнес мениджмънт",
+        "en": "Balneo, Spa and Wellness Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по обществено здраве и здравни грижи",
+        "en": "Faculty of Public Health and Health Care"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/747-spa-tpr-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Изкуствен интелект и виртуална реалност",
+        "en": "Artificial Intelligence and Virtual Reality"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/780-spec-iivr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Иновации и мултидисциплинарност в задължителната подготовка по математика, компютърно моделиране и информационни технологии",
+        "en": "Innovations and Interdisciplinarity in Compulsory Mathematics, Computer Modelling and Information Technologies Training"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/739-inovacii-mathematics-it-fpn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "История и философия – Иновативни подходи в обучението по философия в средното училище",
+        "en": "History and Philosophy – Innovative Approaches to Teaching Philosophy in Secondary School"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/815-inov-podhodi-filosofiya-if-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Маркетинг мениджмънт",
+        "en": "Marketing Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/826-mm-market-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по математика и информационни технологии – 3 семестъра",
+        "en": "Teaching Mathematics and Information Technologies – 3 semesters"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/3081-math-it-fon-mag-3sem-bg"
+    },
+    {
+      "name": {
+        "bg": "ПНУП – Алтернативни педагогически технологии в ДГ и НУ",
+        "en": "Preschool and Primary Education – Alternative Pedagogical Technologies in Kindergarten and Primary School"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/812-alternativni-tehn-pnup-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "ПНУП – Интегрирано обучение на деца със СОП",
+        "en": "Preschool and Primary Education – Integrated Education of Children with SEN"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/806-integr-obuch-pnup-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "ПНУП – Информационни технологии в обучението 1–4 клас",
+        "en": "Preschool and Primary Education – Information Technologies in Teaching Grades 1–4"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/807-inform-tehn-1-4-klas-pnup-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика – Социално-педагогическо консултиране",
+        "en": "Social Pedagogy – Socio-Pedagogical Counselling"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/810-soc-konsultirane-sp-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика – Интегрирано обучение на деца със СОП",
+        "en": "Social Pedagogy – Integrated Education of Children with SEN"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/811-integr-obuchenie-sop-sp-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Технология на неорганичните вещества",
+        "en": "Technology of Inorganic Substances"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/792-spec-tnv-tpr-ftn-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Туризъм – Мениджмънт на туристическа дестинация",
+        "en": "Tourism – Tourist Destination Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по педагогика и хуманитарни науки",
+        "en": "Faculty of Pedagogy and Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/830-mtd-tur-shpr-fon-mag-bg"
+    },
+    {
+      "name": {
+        "bg": "Химия на бъдещето",
+        "en": "Chemistry of the Future"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://btu.bg/index.php/bg/stranici/728-chemistry-for-the-future-fpn-mag-bg"
     }
   ],
   "completeness": "partial",
@@ -2830,6 +3161,9 @@
     "https://btu.bg/index.php/bg/priem-medicina-m-bg/vazhni-dati-medicina-m-bg",
     "https://btu.bg/index.php/bg/doc-bg/spec-doc-obuch-bg",
     "https://btu.bg/images/Priem/2026/pravilnik_za_priem_bak_profbak_2026_2.pdf",
-    "https://btu.bg/index.php/bg/linkove/contacts"
+    "https://btu.bg/index.php/bg/linkove/contacts",
+    "https://btu.bg/index.php/bg/bak-obuch-bg/spec-bak-obuch-bg",
+    "https://btu.bg/index.php/bg/pbak-obuch-bg/spec-pbak-obuch-bg",
+    "https://btu.bg/index.php/bg/mag-obuch-bg/spec-mag-obuch-bg"
   ]
 }

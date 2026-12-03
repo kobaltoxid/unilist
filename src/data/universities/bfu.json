@@ -1148,6 +1148,26 @@
         "en": "Full-time, part-time or independent study."
       },
       "url": "https://www.bfu.bg/bg/doktorski-programi/tsentar-po-humanitarni-nauki/doktorska-programa-po-preduchilishtna-i-nachalna-uchilishtna-pedagogika"
+    },
+    {
+      "name": {
+        "bg": "Право",
+        "en": "Law"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Център по юридически науки",
+        "en": "Center for Legal Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Listed on the official master admissions page, which is for holders of a bachelor's or master's degree. Verify that it differs from the existing law programme after secondary education.",
+        "en": "Listed on the official master admissions page, which is for holders of a bachelor's or master's degree. Verify that it differs from the existing law programme after secondary education."
+      },
+      "url": "https://www.bfu.bg/bg/priem-magistarski-programi"
     }
   ],
   "completeness": "partial",

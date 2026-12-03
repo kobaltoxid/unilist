@@ -15,7 +15,155 @@
     { "name": { "bg": "Строителен мениджмънт", "en": "Construction Management" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
     { "name": { "bg": "Строително инженерство", "en": "Civil Engineering" }, "degree": "bachelor", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
     { "name": { "bg": "Архитектура", "en": "Architecture" }, "degree": "master-after-secondary", "forms": ["full-time"], "years": 5.5, "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/" },
-    { "name": { "bg": "Управление на инвестиционни проекти", "en": "Investment Project Management" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/" }
+    { "name": { "bg": "Управление на инвестиционни проекти", "en": "Investment Project Management" }, "degree": "master", "forms": ["full-time", "part-time"], "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/" },
+    {
+      "name": {
+        "bg": "Строителство и архитектура на сгради и съоръжения",
+        "en": "Building Construction and Architecture of Buildings and Structures"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Инженер-архитект, бакалавър (АФ), след средно образование.",
+        "en": "Engineer-architect, bachelor (AF), after secondary education."
+      },
+      "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "ССС – Строителни конструкции",
+        "en": "SSS – Building Structures"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "ССС – Технология и управление на строителството",
+        "en": "SSS – Construction Technology and Management"
+      },
+      "degree": "master-after-secondary",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-sredno-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Строителни конструкции",
+        "en": "Building Structures"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Технология и управление на строителството",
+        "en": "Construction Technology and Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Технология на строителното производство",
+        "en": "Construction Production Technology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Опазване на архитектурното наследство",
+        "en": "Conservation of Architectural Heritage"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Урбанизъм",
+        "en": "Urban Planning"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Строителна геоекология",
+        "en": "Construction Geoecology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Фасаден инженеринг",
+        "en": "Façade Engineering"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Дизайн",
+        "en": "Design"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    },
+    {
+      "name": {
+        "bg": "Защита на населението (Строителна пожарна и аварийна безопасност)",
+        "en": "Protection of the Population (Construction Fire and Emergency Safety)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://priem.vsu.bg/sled-visshe-obrazovanie/"
+    }
   ],
   "completeness": "partial",
   "lastVerified": "2026-12-03",

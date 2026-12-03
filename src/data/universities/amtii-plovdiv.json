@@ -516,6 +516,23 @@
       "degree": "doctor",
       "url": "https://artacademyplovdiv.com/doktoranti/dokt-planove.html",
       "forms": []
+    },
+    {
+      "name": {
+        "bg": "Изпълнителско изкуство - пиано",
+        "en": "Performing Arts - Piano"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 2,
+      "notes": {
+        "bg": "Съвместно с Държавна музикална консерватория „Фаусто Торефранко“, Вибо Валенсия, Италия",
+        "en": "Joint programme with the Conservatorio di Musica 'Fausto Torrefranca', Vibo Valentia, Italy"
+      },
+      "url": "https://artacademyplovdiv.com/priem/KSS-AMTII.pdf#page=15"
     }
   ],
   "completeness": "partial",
@@ -527,7 +544,9 @@
     "https://artacademyplovdiv.com/priem/docs-srokove.html",
     "https://artacademyplovdiv.com/specialnosti/all.html",
     "https://artacademyplovdiv.com/doktoranti/konkurs.html",
-    "https://artacademyplovdiv.com/doktoranti/dokt-planove.html"
+    "https://artacademyplovdiv.com/doktoranti/dokt-planove.html",
+    "https://artacademyplovdiv.com/priem/KSS-AMTII.pdf",
+    "https://artacademyplovdiv.com/amtii/Akreditaciq/naoa-dp.html"
   ],
   "admission": {
     "campaign": "2026/2027",

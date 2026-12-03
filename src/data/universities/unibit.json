@@ -1182,6 +1182,27 @@
         "part-time"
       ],
       "url": "https://www.unibit.bg/apply/apply-ph-d/regular-part-time-phd"
+    },
+    {
+      "name": {
+        "bg": "Архиви и институции",
+        "en": "Archives and Institutions"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет по библиотекознание и културно наследство",
+        "en": "Faculty of Library Studies and Cultural Heritage"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Професионално направление 2.2 История и археология. Формата е по общата информация за магистърското обучение (редовно и задочно).",
+        "en": "Professional field 2.2 History and Archaeology. Forms follow the general master's information (full-time and part-time)."
+      },
+      "url": "https://www.unibit.bg/learning-activity/master/master-specialties"
     }
   ],
   "completeness": "partial",
@@ -1193,6 +1214,8 @@
     "https://www.unibit.bg/learning-activity/master/master-specialties",
     "https://www.unibit.bg/apply/apply-ph-d/regular-part-time-phd",
     "https://www.unibit.bg/about-unibit/overview/specialties",
-    "https://www.unibit.bg/en/about-unibit/overview/specialties"
+    "https://www.unibit.bg/en/about-unibit/overview/specialties",
+    "https://www.unibit.bg/learning-activity/professional-bachelor/professional-bachelor-specialties",
+    "https://www.unibit.bg/learning-activity/ph-d/current-information-masters-pd"
   ]
 }

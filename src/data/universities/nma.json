@@ -1544,6 +1544,18 @@
         "en": "Professional field 8.3 Music and Dance Art. Full-time study or independent study."
       },
       "url": "https://nma.bg/obuchenie/doktoranti/"
+    },
+    {
+      "name": {
+        "bg": "Музикотерапия",
+        "en": "Music Therapy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://nma.bg/priem/magistar-sled-bakalavar/"
     }
   ],
   "completeness": "partial",

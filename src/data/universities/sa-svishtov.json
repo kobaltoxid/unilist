@@ -73,9 +73,404 @@
     { "name": { "bg": "Финанси, парично обръщение, кредит и застраховка", "en": "Finance, Money, Credit and Insurance" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.uni-svishtov.bg/bg/admission/phd" },
     { "name": { "bg": "Финанси, парично обръщение, кредит и застраховка (финанси)", "en": "Finance, Money, Credit and Insurance (Finance)" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.uni-svishtov.bg/bg/admission/phd" },
     { "name": { "bg": "Организация и управление извън сферата на материалното производство", "en": "Organisation and Management Outside Material Production" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.uni-svishtov.bg/bg/admission/phd" },
-    { "name": { "bg": "Социално управление", "en": "Social Management" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.uni-svishtov.bg/bg/admission/phd" }
+    { "name": { "bg": "Социално управление", "en": "Social Management" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://www.uni-svishtov.bg/bg/admission/phd" },
+    {
+      "name": {
+        "bg": "Електронна търговия",
+        "en": "E-commerce"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Информационни системи и технологии в бизнеса",
+        "en": "Information Systems and Technologies in Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Статистическо бизнес консултиране",
+        "en": "Statistical Business Consulting"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Здравен мениджмънт",
+        "en": "Health Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Социален мениджмънт",
+        "en": "Social Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Икономика и мениджмънт на туризма",
+        "en": "Economics and Management of Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на туризма",
+        "en": "Tourism Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на търговската дейност",
+        "en": "Trade Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Търговско посредничество и инвестиционно банкиране",
+        "en": "Trade Brokerage and Investment Banking"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Маркетингов мениджмънт",
+        "en": "Marketing Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Международен туризъм",
+        "en": "International Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Валутен, митнически и данъчен контрол",
+        "en": "Currency, Customs and Tax Control"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Финансов анализ и контрол",
+        "en": "Financial Analysis and Control"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Финансов контрол и външен одит",
+        "en": "Financial Control and External Audit"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и одит в банките",
+        "en": "Accounting and Audit in Banks"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и одит в нефинансовите предприятия",
+        "en": "Accounting and Audit in Non-Financial Enterprises"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и одит в публичния сектор",
+        "en": "Accounting and Audit in the Public Sector"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Бизнес планиране",
+        "en": "Business Planning"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Управление на международни проекти",
+        "en": "International Project Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Управление на проекти",
+        "en": "Project Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Банков мениджмънт",
+        "en": "Banking Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Инвестиционен мениджмънт",
+        "en": "Investment Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Финансово управление в публичния сектор",
+        "en": "Financial Management in the Public Sector"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Образователен мениджмънт",
+        "en": "Educational Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Регионалистика",
+        "en": "Regional Studies"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Бизнесадминистрация",
+        "en": "Business Administration"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Фирмен мениджмънт и контролинг",
+        "en": "Corporate Management and Controlling"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/master/majors"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление (търговия)",
+        "en": "Economics and Management (Trade)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://www.uni-svishtov.bg/bg/admission/phd"
+    }
   ],
   "completeness": "partial",
   "lastVerified": "2026-12-03",
-  "sources": ["https://www.uni-svishtov.bg/bg/admission/bachelor/instructions", "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/srokove-za-kandidatstvane", "https://www.uni-svishtov.bg/bg/admission/bachelor/majors"]
+  "sources": ["https://www.uni-svishtov.bg/bg/admission/bachelor/instructions", "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/srokove-za-kandidatstvane", "https://www.uni-svishtov.bg/bg/admission/bachelor/majors",
+    "https://www.uni-svishtov.bg/bg/admission/master/majors",
+    "https://www.uni-svishtov.bg/bg/admission/phd"
+  ]
 }

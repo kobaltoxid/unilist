@@ -5,7 +5,10 @@
   "shortNameEn": "SHU",
   "type": "public",
   "city": "shumen",
-  "branchCities": ["varna", "dobrich"],
+  "branchCities": [
+    "varna",
+    "dobrich"
+  ],
   "branches": [
     {
       "bg": "Варна (ДИКПО)",
@@ -3338,6 +3341,530 @@
         "en": "Places in the 2026/2027 competition."
       },
       "url": "https://www.shu.bg/doktoranti/phd-konkurs/konkursi-za-doktorski-programi-obnarodvani-v-dv-br-63-10-07-2026-g/"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по български език и литература",
+        "en": "Methodology of Teaching Bulgarian Language and Literature"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по история",
+        "en": "Methodology of Teaching History"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Българска литература",
+        "en": "Bulgarian Literature"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Теория и история на литературата",
+        "en": "Theory and History of Literature"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Руска литература",
+        "en": "Russian Literature"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Български език",
+        "en": "Bulgarian Language"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Нова и най-нова обща история",
+        "en": "Modern and Contemporary General History"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Журналистика",
+        "en": "Journalism"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Методика на обучението по география",
+        "en": "Methodology of Teaching Geography"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Астрофизика",
+        "en": "Astrophysics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Неорганична химия",
+        "en": "Inorganic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Изчислителна математика",
+        "en": "Computational Mathematics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Informatics"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложение на принципите и методите на кибернетиката в различни области на науката",
+        "en": "Application of the Principles and Methods of Cybernetics in Various Fields of Science"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Обща, висша и приложна геодезия",
+        "en": "General, Higher and Applied Geodesy"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Картография (вкл. тематично географско картографиране)",
+        "en": "Cartography (incl. Thematic Geographic Mapping)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Организационна сигурност",
+        "en": "Organizational Security"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Административна сигурност",
+        "en": "Administrative Security"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Корпоративна сигурност",
+        "en": "Corporate Security"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "notes": {
+        "bg": "Акредитирана докторска програма; не е сред местата в конкурса за 2026/2027 година.",
+        "en": "Accredited doctoral programme; not among the places in the 2026/2027 competition."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Журналистика и реклама",
+        "en": "Journalism and Advertising"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Само на страницата на факултета, не е в Справочник 2026.",
+        "en": "Listed only on the faculty page, not in the 2026 reference."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/588-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Приложна лингвистика: английски език и турски език",
+        "en": "Applied Linguistics: English and Turkish"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по хуманитарни науки",
+        "en": "Faculty of Humanities"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Само на страницата на факултета, не е в Справочник 2026.",
+        "en": "Listed only on the faculty page, not in the 2026 reference."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/229-kvalifikaciya-07-22-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни информационни технологии",
+        "en": "Computer Information Technologies"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по математика и информатика",
+        "en": "Faculty of Mathematics and Computer Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Посочено на страницата на факултета и в приема след средно образование, не е в Справочник 2026.",
+        "en": "Listed on the faculty and post-secondary admission pages, not in the 2026 reference."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/159-kvalifikaciya-07-07-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Астрономия и метеорология",
+        "en": "Astronomy and Meteorology"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по природни науки",
+        "en": "Faculty of Natural Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Посочено на страницата на факултета, не е в Справочник 2026. Документът за програмата е от 2024 г.",
+        "en": "Listed on the faculty page, not in the 2026 reference. The program document is dated 2024."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/540-kvalifikaciya-2024.pdf"
+    },
+    {
+      "name": {
+        "bg": "Комуникационни и информационни системи",
+        "en": "Communication and Information Systems"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет по технически науки",
+        "en": "Faculty of Technical Sciences"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Бакалавърска програма по Справочник 2026 (стр. Технически науки).",
+        "en": "Bachelor program in the 2026 reference (Faculty of Technical Sciences)."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/studentski-ekomplekt/kvalifikaciya/265-kvalifikaciya-07-20-2026.pdf"
+    },
+    {
+      "name": {
+        "bg": "Интегрирани системи за дистанционно наблюдение и контрол",
+        "en": "Integrated Systems for Remote Monitoring and Control"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна магистърска програма с ВВМУ и ИУ – Варна, прием 2026/2027.",
+        "en": "Joint master program with the Naval Academy and UE Varna, admission 2026/2027."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/ksk/proekt/ISDNK-26.pdf"
+    },
+    {
+      "name": {
+        "bg": "Съвременни системи в земеделието",
+        "en": "Modern Systems in Agriculture"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна магистърска програма с ТУ – Варна и ИУ – Варна, прием 2026/2027.",
+        "en": "Joint master program with TU Varna and UE Varna, admission 2026/2027."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/ksk/proekt/SSZ-26.pdf"
+    },
+    {
+      "name": {
+        "bg": "Уеб дизайн и сигурност",
+        "en": "Web Design and Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Съвместна магистърска програма с ВВМУ и ИУ – Варна, прием 2026/2027.",
+        "en": "Joint master program with the Naval Academy and UE Varna, admission 2026/2027."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/ksk/proekt/WDS-26.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в геодезията",
+        "en": "Information Technologies in Geodesy"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Програма по проект за архитектура, строителство и геодезия, прием 2026/2027.",
+        "en": "Program under the architecture, construction and geodesy modernization project, admission 2026/2027."
+      },
+      "url": "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/ksk/proekt/ITG-26.pdf"
     }
   ],
   "completeness": "partial",
@@ -3351,6 +3878,10 @@
     "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/razvitie/doktoranti/Akr_DOKTOR_14.10.2026.pdf",
     "https://www.shu.bg/faculties-fhn/specialnosti/",
     "https://www.shu.bg/en/admission-en/bachelors-degree-programmes/",
-    "https://www.shu.bg/en/admission-en/masters-degree-programmes/"
+    "https://www.shu.bg/en/admission-en/masters-degree-programmes/",
+    "https://www.shu.bg/wp-content/uploads/file-manager-advanced/users/ksk/Spravochnici/Spravochnik%202026%20g..pdf",
+    "https://www.shu.bg/faculties-fmi/specialnosti/",
+    "https://www.shu.bg/faculties-fpn/specialnosti/",
+    "https://www.shu.bg/faculties-ftn/specialnosti/"
   ]
 }

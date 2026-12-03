@@ -1802,6 +1802,54 @@
         "bg": "Професионално направление 7.5 Здравни грижи. Места през 2026/2027: редовно 2, задочно 1. Редовна докторантура – 3 години, задочна – 4 години.",
         "en": "Professional field 7.5 Healthcare. Places in 2026/2027: full-time 2, part-time 1. Full-time doctoral study lasts 3 years, part-time 4 years."
       }
+    },
+    {
+      "name": {
+        "bg": "Медицина (на английски език)",
+        "en": "Medicine (taught in English)"
+      },
+      "degree": "master-after-secondary",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Faculty of Medicine"
+      },
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/"
+    },
+    {
+      "name": {
+        "bg": "Дентална медицина (на английски език)",
+        "en": "Dental Medicine (taught in English)"
+      },
+      "degree": "master-after-secondary",
+      "faculty": {
+        "bg": "Факултет по дентална медицина",
+        "en": "Faculty of Dental Medicine"
+      },
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/"
+    },
+    {
+      "name": {
+        "bg": "Фармация (на английски език)",
+        "en": "Pharmacy (taught in English)"
+      },
+      "degree": "master-after-secondary",
+      "faculty": {
+        "bg": "Фармацевтичен факултет",
+        "en": "Faculty of Pharmacy"
+      },
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/"
     }
   ],
   "completeness": "partial",
@@ -1812,6 +1860,13 @@
     "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
     "https://mu-sofia.bg/kontakti/",
     "https://mu-sofia.bg/nauka/doktoranti/priem-doktoranti/",
-    "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf"
+    "https://mu-sofia.bg/wp-content/uploads/2026/08/OBYAVA-na-MU-Sofia-za-priem-na-doktoranti_2026-2027_DV71_07-08-2026.pdf",
+    "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-medicina/",
+    "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-dentalna-medicina/",
+    "https://mu-sofia.bg/obuchenie/specialnosti/farmacevtichen-fakultet/",
+    "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-obstestveno-zdrave/",
+    "https://mu-sofia.bg/obuchenie/specialnosti/filial-vraca/",
+    "https://mu-sofia.bg/obuchenie/specialnosti/medicinski-kolezh/",
+    "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/"
   ]
 }

@@ -426,6 +426,446 @@
       "degree": "doctor",
       "url": "https://uft-plovdiv.bg/обучение/докторанти/докторски-програми/",
       "forms": []
+    },
+    {
+      "name": {
+        "bg": "Икономика и дигитален маркетинг",
+        "en": "Digital Economics and Marketing"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Туризъм, хотелиерство и ресторантьорство",
+        "en": "Tourism, Hotel and Restaurant Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Машини и апарати за хранително-вкусовата и биотехнологичната промишленост",
+        "en": "Machines and Apparatus for the Food and Biotechnology Industry"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Мехатроника, роботика и изкуствен интелект",
+        "en": "Mechatronics, Robotics and Artificial Intelligence"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и технологии",
+        "en": "Computer Systems and Technologies"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Топлинна, хладилна и климатична техника",
+        "en": "Thermal, Refrigeration and Climate Engineering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Хранителни и фармацевтични биотехнологии",
+        "en": "Food and Pharmaceutical Biotechnology"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Екотехнологии и продоволствена сигурност",
+        "en": "Ecotechnologies and Food Security"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Кетъринг",
+        "en": "Catering"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Храни, хранене и диететика",
+        "en": "Foods, Nutrition and Dietetics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Хранене и туризъм",
+        "en": "Nutrition and Tourism"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Опаковане и логистика",
+        "en": "Packaging and Logistics"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Индустриален мениджмънт",
+        "en": "Industrial Management"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=6"
+    },
+    {
+      "name": {
+        "bg": "Биотехнологии за храни и здраве",
+        "en": "Biotechnology for Food and Health"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Храни, гастрономия и туризъм",
+        "en": "Food, Gastronomy and Tourism"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Индустриално инженерство и мениджмънт (храни, козметика и биопродукти)",
+        "en": "Industrial Engineering and Management (Food, Cosmetics and Bioproducts)"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на храни и кулинария",
+        "en": "Food and Culinary Management"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_F.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Екология и опазване на околната среда в хранителната индустрия",
+        "en": "Ecology and Environmental Protection in the Food Industry"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "notes": {
+        "bg": "Таблица 1Б (2-годишен срок), задочна форма, платено обучение",
+        "en": "Table 1B (2-year term), part-time, paid study"
+      },
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_%D0%9C.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Технология на виното и напитките на винена основа",
+        "en": "Technology of Wine and Wine-Based Beverages"
+      },
+      "degree": "master",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Обучение на английски език; изисква сертификат за английски",
+        "en": "Taught in English; an English language certificate is required"
+      },
+      "url": "https://uft-plovdiv.bg/site_files/file/KSK2026/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%20%D0%9A%D0%A1%D0%9A_2026_%D0%9C.pdf#page=7"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление (хранителна индустрия)",
+        "en": "Economics and Management (Food Industry)"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Неорганична химия",
+        "en": "Inorganic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Органична химия",
+        "en": "Organic Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Аналитична химия",
+        "en": "Analytical Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Физикохимия",
+        "en": "Physical Chemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Биохимия",
+        "en": "Biochemistry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Микробиология",
+        "en": "Microbiology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Машини и апарати за хранителната и вкусовата промишленост",
+        "en": "Machines and Apparatus for the Food and Flavour Industry"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Индустриална електроника",
+        "en": "Industrial Electronics"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Автоматизация на производството",
+        "en": "Production Automation"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Елементи и устройства на автоматиката и изчислителна техника",
+        "en": "Elements and Devices of Automation and Computing Technology"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи, комплекси и мрежи",
+        "en": "Computer Systems, Complexes and Networks"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Промишлена топлотехника",
+        "en": "Industrial Heat Engineering"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Хладилни машини и апарати за охлаждане и кондициониране",
+        "en": "Refrigeration Machines and Apparatus for Cooling and Air Conditioning"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Технология на биологично активните вещества",
+        "en": "Technology of Biologically Active Substances"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Анализ и контрол на хранителни продукти",
+        "en": "Analysis and Control of Food Products"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+    },
+    {
+      "name": {
+        "bg": "Технология на хляба, хлебните и сладкарските изделия",
+        "en": "Technology of Bread, Bakery and Confectionery Products"
+      },
+      "degree": "doctor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://uft-plovdiv.bg/%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
     }
   ],
   "completeness": "partial",

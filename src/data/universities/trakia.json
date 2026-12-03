@@ -240,14 +240,6 @@
     },
     {
       "name": {
-        "bg": "Управление на здравните грижи",
-        "en": "Health Care Management"
-      },
-      "degree": "bachelor",
-      "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/"
-    },
-    {
-      "name": {
         "bg": "Педагогика на обучението по изобразително изкуство и графичен дизайн",
         "en": "Teaching Visual Arts and Graphic Design"
       },
@@ -401,6 +393,1441 @@
       ],
       "years": 3,
       "url": "https://trakia-uni.bg/bg/admission/admission-after-secondary-education/specialties/rehabilitation-therapist/"
+    },
+    {
+      "name": {
+        "bg": "Лекарски асистент",
+        "en": "Medical Assistant"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 4,
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Акушерка",
+        "en": "Midwifery"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Филиал Хасково",
+        "en": "Haskovo branch"
+      },
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска сестра",
+        "en": "Nursing"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Филиал Хасково",
+        "en": "Haskovo branch"
+      },
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Кинезитерапия",
+        "en": "Kinesitherapy"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Социална педагогика",
+        "en": "Social Pedagogy"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Pedagogy"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика с чужд език",
+        "en": "Primary School Pedagogy with a Foreign Language"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика",
+        "en": "Special Education"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна педагогика",
+        "en": "Preschool Pedagogy"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по информационни технологии",
+        "en": "Pedagogy of Teaching Information Technologies"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по икономика и информатика",
+        "en": "Pedagogy of Teaching Economics and Informatics"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Аграрна икономика и търговия",
+        "en": "Agrarian Economics and Trade"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Регионална икономика и управление",
+        "en": "Regional Economics and Management"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Бизнес икономика",
+        "en": "Business Economics"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Местни финанси",
+        "en": "Local Finance"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Софтуерно инженерство",
+        "en": "Software Engineering"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Дигитални и зелени технологии“",
+        "en": "Факултет „Дигитални и зелени технологии“"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии",
+        "en": "Information Technologies"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Дигитални и зелени технологии“",
+        "en": "Факултет „Дигитални и зелени технологии“"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Киберсигурност и електронно управление",
+        "en": "Cybersecurity and E-Governance"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Дигитални и зелени технологии“",
+        "en": "Факултет „Дигитални и зелени технологии“"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Дизайн, технологии и мениджмънт на модната индустрия",
+        "en": "Design, Technologies and Management of the Fashion Industry"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автотранспортна и земеделска техника",
+        "en": "Automotive and Agricultural Machinery"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автоматика и компютърни системи",
+        "en": "Automation and Computer Systems"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и комуникации",
+        "en": "Computer Systems and Communications"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Топло- и газоснабдяване",
+        "en": "Heat and Gas Supply"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Индустриално инженерство",
+        "en": "Industrial Engineering"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на храните",
+        "en": "Food Technology"
+      },
+      "degree": "bachelor",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Помощник-фармацевт",
+        "en": "Pharmacy Assistant"
+      },
+      "degree": "professional-bachelor",
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Медицински колеж"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицински оптик",
+        "en": "Medical Optician"
+      },
+      "degree": "professional-bachelor",
+      "faculty": {
+        "bg": "Медицински колеж",
+        "en": "Медицински колеж"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "years": 3,
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на мляко и млечни продукти",
+        "en": "Dairy Technology"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технология на месо и месни продукти",
+        "en": "Meat Technology"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Репродуктивни биотехнологии в животновъдството",
+        "en": "Reproductive Biotechnologies in Animal Husbandry"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Хранене на животни и технология на комбинирани фуражи",
+        "en": "Animal Nutrition and Technology of Compound Feeds"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Промишлено птицевъдство",
+        "en": "Industrial Poultry Farming"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Аквакултура",
+        "en": "Aquaculture"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Специални отрасли",
+        "en": "Special Branches of Animal Husbandry"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Промишлено свиневъдство",
+        "en": "Industrial Pig Farming"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Производствени системи и селекция в говедовъдството и биволовъдството",
+        "en": "Production Systems and Selection in Cattle and Buffalo Breeding"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Производствени системи и селекция в овцевъдството и козевъдството",
+        "en": "Production Systems and Selection in Sheep and Goat Breeding"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Управление на системите за безопасност и качество на храните",
+        "en": "Management of Food Safety and Quality Systems"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Племенно коневъдство",
+        "en": "Breeding of Horses"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Развъждане на селскостопански животни",
+        "en": "Breeding of Farm Animals"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Консултантска дейност, разработване и управление на проекти в животновъдството",
+        "en": "Consulting, Project Development and Management in Animal Husbandry"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Агротроника",
+        "en": "Agrotronics"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Производство на посевен и посадъчен материал",
+        "en": "Production of Seed and Planting Material"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Биологично земеделие",
+        "en": "Organic Farming"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Консултантска дейност, разработване и управление на проекти в растениевъдството",
+        "en": "Consulting, Project Development and Management in Crop Production"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Растителнозащитни технологии в растениевъдството",
+        "en": "Plant Protection Technologies in Crop Production"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Устойчиво производство на фуражни култури",
+        "en": "Sustainable Production of Forage Crops"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Земеделска техника",
+        "en": "Agricultural Machinery"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Възобновяеми енергийни източници в аграрния сектор",
+        "en": "Renewable Energy Sources in the Agrarian Sector"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Аграрен факултет",
+        "en": "Аграрен факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ветеринарна администрация",
+        "en": "Veterinary Administration"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Ветеринарномедицински факултет",
+        "en": "Ветеринарномедицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Санитарна микробиология и безопасност на храните",
+        "en": "Sanitary Microbiology and Food Safety"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Ветеринарномедицински факултет",
+        "en": "Ветеринарномедицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Интегрирани системи за управление на качеството и безопасността на храните",
+        "en": "Integrated Quality and Food Safety Management Systems"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Ветеринарномедицински факултет",
+        "en": "Ветеринарномедицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Ветеринарномедицински бизнес и мениджмънт",
+        "en": "Veterinary Business and Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Ветеринарномедицински факултет",
+        "en": "Ветеринарномедицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Здравен мениджмънт",
+        "en": "Health Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Управление на здравните грижи",
+        "en": "Health Care Management"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Медицински факултет",
+        "en": "Медицински факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Стратегическо развитие и администриране на образователни и социални институции",
+        "en": "Strategic Development and Administration of Educational and Social Institutions"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика (логопедия)",
+        "en": "Special Education (Speech Therapy)"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Специална педагогика (ресурсен учител)",
+        "en": "Special Education (Resource Teacher)"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Предучилищна и начална училищна педагогика",
+        "en": "Preschool and Primary School Pedagogy"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Начална училищна педагогика. Информационни и комуникационни технологии в началното училище",
+        "en": "Primary School Pedagogy. ICT in Primary School"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Технологии на обучението по математика, информатика и информационни технологии",
+        "en": "Technologies of Teaching Mathematics, Informatics and Information Technologies"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по изобразително изкуство и арт терапия",
+        "en": "Pedagogy of Teaching Visual Arts and Art Therapy"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по компютърно моделиране, технологии и предприемачество",
+        "en": "Pedagogy of Teaching Computer Modelling, Technologies and Entrepreneurship"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по биология и здравно образование",
+        "en": "Pedagogy of Teaching Biology and Health Education"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Педагогика на обучението по физическо възпитание",
+        "en": "Pedagogy of Teaching Physical Education"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Физическо възпитание и спорт",
+        "en": "Physical Education and Sport"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Педагогически факултет",
+        "en": "Педагогически факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика на алтернативния туризъм",
+        "en": "Economics of Alternative Tourism"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономически анализи и проекти за регионално развитие",
+        "en": "Economic Analysis and Projects for Regional Development"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика и мениджмънт на човешките ресурси",
+        "en": "Economics and Management of Human Resources"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Корпоративно предприемачество",
+        "en": "Corporate Entrepreneurship"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Биоикономика и екопредприемачество",
+        "en": "Bioeconomy and Eco-entrepreneurship"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Биобазирани индустрии и устойчив растеж",
+        "en": "Bio-based Industries and Sustainable Growth"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика на възобновяемите енергийни източници",
+        "en": "Economics of Renewable Energy Sources"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на системата на продоволствената сигурност",
+        "en": "Economics and Management of the Food Security System"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Администрация и управление на регионите",
+        "en": "Administration and Management of Regions"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Стопански факултет",
+        "en": "Стопански факултет"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автотранспортна и земеделска техника",
+        "en": "Automotive and Agricultural Machinery"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Организация и управление на транспорта",
+        "en": "Organisation and Management of Transport"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Дизайн, технологии и мениджмънт на модната индустрия",
+        "en": "Design, Technologies and Management of the Fashion Industry"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Автоматика и компютърни системи",
+        "en": "Automation and Computer Systems"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Информационни и комуникационни технологии в образованието",
+        "en": "Information and Communication Technologies in Education"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Компютърни системи и комуникации",
+        "en": "Computer Systems and Communications"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Топло- и газоснабдяване",
+        "en": "Heat and Gas Supply"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Индустриално инженерство",
+        "en": "Industrial Engineering"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Енергийна ефективност",
+        "en": "Energy Efficiency"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Отопление, вентилация и климатизация",
+        "en": "Heating, Ventilation and Air Conditioning"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
+    },
+    {
+      "name": {
+        "bg": "Безопасност и качество на храните",
+        "en": "Food Safety and Quality"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет „Техника и технологии“ – Ямбол",
+        "en": "Факултет „Техника и технологии“ – Ямбол"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://trakia-uni.bg/wp-content/uploads/2026/05/SPRAV_2026-2027_OK.pdf"
     }
   ],
   "completeness": "partial",

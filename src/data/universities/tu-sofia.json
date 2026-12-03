@@ -6818,6 +6818,70 @@
         "bg": "Филиал Сливен",
         "en": "Sliven branch"
       }
+    },
+    {
+      "name": {
+        "bg": "Електронно инженерство (на английски език)",
+        "en": "Electronic Engineering"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://tu-sofia.bg/bg/specialty/elektronno-inzhenerstvo-na-angliyski-ezik"
+    },
+    {
+      "name": {
+        "bg": "Енергопреобразуващи технологии и енергийна ефективност в сгради и промишлени обекти",
+        "en": "Energy Conversion Technologies and Energy Efficiency in Buildings and Industrial Facilities"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://tu-sofia.bg/bg/specialty/energopreobrazuvashti-tehnologii-i-energiyna-efektivnost-v-sgradi-i-promishleni-obekti-3"
+    },
+    {
+      "name": {
+        "bg": "Проектиране и технологии за облекло и текстил",
+        "en": "Design and Technologies for Apparel and Textiles"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Същият код DTCT като „Дизайн и технологии за облекло и текстил“ в официалния списък; проверете дали са две различни програми.",
+        "en": "Same code DTCT as Design and Technologies for Apparel and Textiles on the official list; check whether these are two different programs."
+      },
+      "url": "https://tu-sofia.bg/bg/specialty/proektirane-i-tehnologii-za-obleklo-i-tekstil-2"
+    },
+    {
+      "name": {
+        "bg": "Автомобилно инженерство (на английски език)",
+        "en": "Automotive Engineering"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://tu-sofia.bg/bg/specialty/avtomobilno-inzhenerstvo-na-angliyski-ezik"
+    },
+    {
+      "name": {
+        "bg": "Информационни технологии в транспорта (на английски език)",
+        "en": "Information Technologies in Transport"
+      },
+      "degree": "bachelor",
+      "language": "en",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://tu-sofia.bg/bg/specialty/informatsionni-tehnologii-v-transporta-na-angliyski-ezik"
     }
   ],
   "completeness": "complete",
@@ -6833,6 +6897,24 @@
     "https://priem.tu-sofia.bg/bg/doctoral-programs-phd/",
     "https://priem.tu-sofia.bg/bg/schedule-phd/",
     "https://priem.tu-sofia.bg/bg/desks-bachelor/",
-    "https://priem.tu-sofia.bg/documents/AC_KSK_Pravilnik_2026_12012026_v2.pdf"
+    "https://priem.tu-sofia.bg/documents/AC_KSK_Pravilnik_2026_12012026_v2.pdf",
+    "https://tu-sofia.bg/bg/faculties",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-electrical-engineering",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-electronic-engineering-and-technologies",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-power-engineering",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-transport",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-engineering-and-pedagogy-sliven",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-automation",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-applied-mathematics-and-informatics",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-computer-systems-and-technologies",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-economics",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-electronics-and-automation",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-industrial-technology",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-mechanical-engineering",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-mechanical-engineering-and-instrumentation",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-telecommunications",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-english-engineering-education",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-french-engineering-education",
+    "https://tu-sofia.bg/bg/faculties/faculty-of-german-engineering-education-and-industrial-management"
   ]
 }

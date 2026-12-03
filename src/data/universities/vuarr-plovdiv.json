@@ -37,7 +37,128 @@
     { "name": { "bg": "Управление на проекти", "en": "Project Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
     { "name": { "bg": "Мениджмънт на човешките ресурси", "en": "Human Resources Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
     { "name": { "bg": "Здравен мениджмънт", "en": "Healthcare Management" }, "degree": "master", "url": "https://uard.bg/bg/pages/view/56" },
-    { "name": { "bg": "Финанси и банково дело", "en": "Finance and Banking" }, "degree": "doctor", "url": "https://uard.bg/bg/pages/view/327" }
+    { "name": { "bg": "Финанси и банково дело", "en": "Finance and Banking" }, "degree": "doctor", "url": "https://uard.bg/bg/pages/view/327" },
+    {
+      "name": {
+        "bg": "Икономика и управление на регионите със специализация Маркетинг в публичния сектор",
+        "en": "Economics and Regional Management, specialisation Marketing in the Public Sector"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://uard.bg/bg/pages/view/93"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на регионите със специализация Туризъм",
+        "en": "Economics and Regional Management, specialisation Tourism"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://uard.bg/bg/pages/view/92"
+    },
+    {
+      "name": {
+        "bg": "Икономика и управление на образованието (образователен мениджмънт)",
+        "en": "Economics and Management of Education (Educational Management)"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://uard.bg/bg/pages/view/460"
+    },
+    {
+      "name": {
+        "bg": "Международен бизнес",
+        "en": "International Business"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://uard.bg/bg/pages/view/188"
+    },
+    {
+      "name": {
+        "bg": "Бизнес логистика",
+        "en": "Business Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://uard.bg/bg/pages/view/452"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление със специализация Национална сигурност",
+        "en": "Business Administration, specialisation National Security"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "url": "https://uard.bg/bg/pages/view/387"
+    },
+    {
+      "name": {
+        "bg": "Стопанско управление със специализация Управление на агробизнеса",
+        "en": "Business Administration, specialisation Agribusiness Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "url": "https://uard.bg/bg/pages/view/239"
+    },
+    {
+      "name": {
+        "bg": "Социална икономика и социално предприемачество",
+        "en": "Social Economy and Social Entrepreneurship"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time",
+        "distance"
+      ],
+      "notes": {
+        "bg": "Създадена в рамките на Европейски университет ИНВЕСТ.",
+        "en": "Created within the European University INVEST."
+      },
+      "url": "https://uard.bg/bg/news/view/1402"
+    },
+    {
+      "name": {
+        "bg": "Мениджмънт на храните и храненето",
+        "en": "Food Management and Nutrition"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "full-time",
+        "part-time"
+      ],
+      "url": "https://uard.bg/bg/pages/view/56"
+    }
   ],
   "completeness": "complete",
   "lastVerified": "2026-12-03",

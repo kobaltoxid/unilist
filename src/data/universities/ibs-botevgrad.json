@@ -45,7 +45,103 @@
     { "name": { "bg": "Предприемачество и иновации", "en": "Entrepreneurship and Innovation" }, "degree": "master", "forms": ["distance"], "years": 1.5, "url": "https://ibsedu.bg/specialties/predpriemachestvo-i-inovaczii/" },
     { "name": { "bg": "Администрация и управление (бизнес администрация)", "en": "Administration and Management (Business Administration)" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://ibsedu.bg/obrazovanie/konkurs-za-kandidatstvane/" },
     { "name": { "bg": "Икономика и управление (индустрия)", "en": "Economics and Management (Industry)" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://ibsedu.bg/obrazovanie/konkurs-za-kandidatstvane/" },
-    { "name": { "bg": "Икономика и управление (туризъм)", "en": "Economics and Management (Tourism)" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://ibsedu.bg/obrazovanie/konkurs-za-kandidatstvane/" }
+    { "name": { "bg": "Икономика и управление (туризъм)", "en": "Economics and Management (Tourism)" }, "degree": "doctor", "forms": ["full-time", "part-time", "distance"], "url": "https://ibsedu.bg/obrazovanie/konkurs-za-kandidatstvane/" },
+    {
+      "name": {
+        "bg": "Логистика",
+        "en": "Logistics"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "url": "https://ibsedu.bg/specialties/logistika/"
+    },
+    {
+      "name": {
+        "bg": "Ризорт и СПА мениджмънт",
+        "en": "Resort and Spa Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "url": "https://ibsedu.bg/specialties/rizort-i-spa-menidzhmant/"
+    },
+    {
+      "name": {
+        "bg": "Управление на проекти",
+        "en": "Project Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "url": "https://ibsedu.bg/specialties/upravlenie-na-proekti/"
+    },
+    {
+      "name": {
+        "bg": "Управление на туризма",
+        "en": "Tourism Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "distance"
+      ],
+      "url": "https://ibsedu.bg/specialties/upravlenie-na-turizma/"
+    },
+    {
+      "name": {
+        "bg": "Управление на човешките ресурси и трудова психология",
+        "en": "Human Resource Management and Work Psychology"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "notes": {
+        "bg": "В партньорство с Adecco",
+        "en": "In partnership with Adecco"
+      },
+      "url": "https://ibsedu.bg/specialties/upravlenie-na-choveshkite-resursi-i-trudova-psihologiya/"
+    },
+    {
+      "name": {
+        "bg": "Счетоводство и одитинг",
+        "en": "Accounting and Auditing"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "notes": {
+        "bg": "С KPMG България",
+        "en": "With KPMG Bulgaria"
+      },
+      "url": "https://ibsedu.bg/specialties/schetovodstvo-i-oditing/"
+    },
+    {
+      "name": {
+        "bg": "Фармацевтичен мениджмънт",
+        "en": "Pharmaceutical Management"
+      },
+      "degree": "master",
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "notes": {
+        "bg": "В партньорство с TEVA",
+        "en": "In partnership with TEVA"
+      },
+      "url": "https://ibsedu.bg/specialties/zdraven-menidzhmant-kurs-po-kvalifikacziya-2/"
+    }
   ],
   "completeness": "partial",
   "lastVerified": "2026-12-03",
@@ -69,6 +165,7 @@
     "https://ibsedu.bg/specialties/mezhdunaroden-hospitaliti-menidzhmant/",
     "https://ibsedu.bg/specialties/predpriemachestvo-i-inovaczii/",
     "https://ibsedu.bg/obrazovanie/konkurs-za-kandidatstvane/",
-    "https://ibsedu.bg/obrazovanie/"
+    "https://ibsedu.bg/obrazovanie/",
+    "https://ibsedu.bg/obrazovanie/doktor/programi/"
   ]
 }

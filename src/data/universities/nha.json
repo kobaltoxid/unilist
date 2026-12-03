@@ -1756,6 +1756,26 @@
         "bg": "Докторска програма „Изкуствознание и изобразителни изкуства“, редовна форма.",
         "en": "Doctoral program \"Art Studies and Fine Arts\", full-time."
       }
+    },
+    {
+      "name": {
+        "bg": "Реставрация",
+        "en": "Restoration"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Факултет за приложни изкуства и дизайн",
+        "en": "Faculty of Applied Arts and Design"
+      },
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "notes": {
+        "bg": "Магистърска програма към специалността Реставрация (ОКС Магистър, в списъка на магистърските програми)",
+        "en": "Master's programme; listed on the official master programmes page"
+      },
+      "url": "https://nha.bg/bg/podkategoriq/magisturski-programi/6"
     }
   ],
   "completeness": "partial",
@@ -1770,6 +1790,13 @@
     "https://nha.bg/bg/kategoriq/kontakti",
     "https://www.nha.bg/bg/stranica/dokumenti-za-kandidatstvane-za-202021",
     "https://www.nha.bg/bg/novina/uduljava-se-srokut-za-podavane-na-dokumenti-za-kandidatstvane",
-    "https://www.nha.bg/bg/kategoriq/filial-burgas"
+    "https://www.nha.bg/bg/kategoriq/filial-burgas",
+    "https://www.nha.bg/bg/podkategoriq/bakalavarski-specialnosti",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/1",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/2",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/3",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/4",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/5",
+    "https://nha.bg/bg/podkategoriq/magisturski-programi/6"
   ]
 }

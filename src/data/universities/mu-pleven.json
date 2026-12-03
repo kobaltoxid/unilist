@@ -1182,6 +1182,30 @@
         "en": "Professional field 7.4 Public Health. Accredited doctoral programme."
       },
       "url": "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    },
+    {
+      "name": {
+        "bg": "Медицинска рехабилитация и ерготерапия",
+        "en": "Medical Rehabilitation and Occupational Therapy"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/medical-rehabilitation-and-occupational-therapy-bachelor"
+    },
+    {
+      "name": {
+        "bg": "Социални дейности в здравеопазването",
+        "en": "Social Activities in Healthcare"
+      },
+      "degree": "bachelor",
+      "language": "bg",
+      "forms": [
+        "full-time"
+      ],
+      "url": "https://www.mu-pleven.bg/index.php/bg/specialities/social-activities-in-healthcare-bachelor"
     }
   ],
   "completeness": "partial",
@@ -1194,6 +1218,7 @@
     "https://www.mu-pleven.bg/index.php/bg/about-mu-pleven/contacts/addresses-phone-numbers-and-e-mail",
     "https://www.mu-pleven.bg/index.php/bg/scientific-activity-mobile/doctoral-programs/6462-2020-06-17-14-20-24",
     "https://www.mu-pleven.bg/forms/doktoranturi_2026_27.pdf",
-    "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf"
+    "https://www.mu-pleven.bg/forms/2026_Otsenki_Akreditatsia_doctorski_programi.pdf",
+    "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students"
   ]
 }

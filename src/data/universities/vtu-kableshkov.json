@@ -1386,6 +1386,26 @@
         "full-time"
       ],
       "url": "https://www.vtu.bg/doktor/"
+    },
+    {
+      "name": {
+        "bg": "Транспортно строителство",
+        "en": "Transport Construction"
+      },
+      "degree": "master",
+      "faculty": {
+        "bg": "Техника и строителни технологии в транспорта",
+        "en": "Engineering and Construction Technologies in Transport"
+      },
+      "language": "bg",
+      "forms": [
+        "part-time"
+      ],
+      "notes": {
+        "bg": "За завършили ОКС „професионален бакалавър“; само задочна форма (ВТУ, условия за кандидатстване)",
+        "en": "For professional bachelor graduates; part-time only (VTU admission terms)"
+      },
+      "url": "https://www.vtu.bg/masters-programmes/"
     }
   ],
   "completeness": "partial",
