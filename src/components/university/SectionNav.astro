@@ -1,0 +1,11 @@
+---
+import { translateMessage, type Language, type MessageKey } from '../../i18n';
+
+interface Props { lang: Language; sections: { id: string; label: MessageKey; count?: number }[] }
+const { lang, sections } = Astro.props;
+---
+<nav class="section-nav" aria-label={translateMessage(lang, 'pageSections')} data-pagefind-ignore>
+  {sections.map((section) => (
+    <a href={`#${section.id}`}>{translateMessage(lang, section.label)}{section.count !== undefined && <span class="count">{section.count}</span>}</a>
+  ))}
+</nav>

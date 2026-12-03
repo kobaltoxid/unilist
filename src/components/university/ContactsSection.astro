@@ -8,7 +8,7 @@ interface Props { contacts: CollectionEntry<'universities'>['data']['contacts'];
 const { contacts, lang } = Astro.props;
 ---
 {contacts.length > 0 && (
-  <section class="section">
+  <section class="section" id="contacts">
     <h2>{translateMessage(lang, 'contactsTitle')}</h2>
     <div class="contacts">
       {contacts.map((contact) => (

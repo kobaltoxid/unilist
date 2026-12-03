@@ -25,40 +25,61 @@ function groupProgramsByFaculty(degreePrograms: University['programs']) {
   }
   return [...programsByFaculty];
 }
+
+function programDetails(program: University['programs'][number]): string {
+  const forms = program.forms.map((form) => localizeText(formLabel[form], lang)).join(', ');
+  const years = program.years ? translateMessage(lang, 'yearsShort', { years: program.years }) : '';
+  const exams = program.exams.length > 0
+    ? `${translateMessage(lang, 'colExams')}: ${program.exams.map((exam) => localizeText(exam, lang)).join('; ')}`
+    : '';
+  return [forms, years, exams].filter(Boolean).join(' · ');
+}
+
+function searchText(program: University['programs'][number], faculty: string): string {
+  return `${program.name.bg} ${program.name.en} ${faculty} ${localizeText(program.notes, lang)}`.toLowerCase();
+}
 ---
-<section class="section">
+<section class="section" id="programs">
   <h2>{translateMessage(lang, 'programsHeading', { count: programs.length })}</h2>
-  {groups.length > 1 && (
-    <p class="jump" data-pagefind-ignore>
-      {groups.map((group) => <a href={`#${group.degree}`}>{localizeText(degreeLabel[group.degree], lang)} ({group.count})</a>)}
-    </p>
-  )}
   {programs.length === 0 && <p class="empty">{translateMessage(lang, 'noProgramsYet')}</p>}
-  {groups.map((group) => (
-    <div class="degree-block" id={group.degree}>
-      <h3>{localizeText(degreeLabel[group.degree], lang)} ({group.count})</h3>
-      {group.faculties.map(([faculty, facultyPrograms]) => (
-        <details class="faculty-block" open={group.count <= 40}>
-          <summary>{faculty} <span class="meta">({facultyPrograms.length})</span></summary>
-          <table>
-            <thead><tr><th>{translateMessage(lang, 'colProgram')}</th><th>{translateMessage(lang, 'colForm')}</th><th>{translateMessage(lang, 'colYears')}</th><th>{translateMessage(lang, 'colExams')}</th></tr></thead>
-            <tbody>
-              {facultyPrograms.map((program) => (
-                <tr>
-                  <td>
-                    {program.url ? <a href={program.url} rel="noopener">{localizeText(program.name, lang)}</a> : localizeText(program.name, lang)}
+  {programs.length > 10 && (
+    <input class="program-filter" id="program-filter" type="search" placeholder={translateMessage(lang, 'filterUniversityPrograms')}
+      aria-label={translateMessage(lang, 'filterUniversityPrograms')} data-pagefind-ignore />
+  )}
+  {groups.map((group, groupIndex) => (
+    <details class="degree-block" id={group.degree} open={groupIndex === 0} data-initially-open={groupIndex === 0 ? '' : undefined}>
+      <summary><span>{localizeText(degreeLabel[group.degree], lang)}</span> <span class="count">{group.count}</span></summary>
+      {group.faculties.map(([faculty, facultyPrograms]) => {
+        const openFaculty = group.faculties.length === 1;
+        return (
+          <details class="faculty-block" open={openFaculty} data-initially-open={openFaculty ? '' : undefined}>
+            <summary>{faculty} <span class="count">{facultyPrograms.length}</span></summary>
+            <ul class="program-list">
+              {facultyPrograms.map((program) => {
+                const details = programDetails(program);
+                return (
+                  <li data-text={searchText(program, faculty)}>
+                    {program.url ? <a href={program.url} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
                     {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
-                    {program.notes && <div class="meta">{localizeText(program.notes, lang)}</div>}
-                  </td>
-                  <td>{program.forms.length > 0 ? program.forms.map((form) => localizeText(formLabel[form], lang)).join(', ') : '—'}</td>
-                  <td>{program.years ?? '—'}</td>
-                  <td>{program.exams.length > 0 ? program.exams.map((exam) => localizeText(exam, lang)).join('; ') : '—'}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </details>
-      ))}
-    </div>
+                    {details && <span class="program-details">{details}</span>}
+                    {program.notes && <span class="program-details">{localizeText(program.notes, lang)}</span>}
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        );
+      })}
+    </details>
   ))}
+  <p class="empty" id="program-filter-empty" hidden>{translateMessage(lang, 'noPrograms')}</p>
+  <script>
+    import { initializeUniversityPrograms } from '../../browser/university-programs';
+
+    initializeUniversityPrograms(
+      document.getElementById('programs')!,
+      document.getElementById('program-filter') as HTMLInputElement | null,
+      document.getElementById('program-filter-empty')!,
+    );
+  </script>
 </section>

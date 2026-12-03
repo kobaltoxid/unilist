@@ -102,6 +102,13 @@ const interfaceMessages = {
   hoursOfficial: { bg: 'официално работно време', en: 'official office hours' },
   hoursObserved: { bg: 'проверено от нас', en: 'checked by us' },
   taughtIn: { bg: 'на {language}', en: 'in {language}' },
+  pageSections: { bg: 'Раздели на страницата', en: 'Page sections' },
+  sectionDeadlines: { bg: 'Срокове', en: 'Deadlines' },
+  sectionContacts: { bg: 'Контакти', en: 'Contacts' },
+  sectionAdmission: { bg: 'Прием', en: 'Admission' },
+  admissionHeading: { bg: 'Кандидатстване', en: 'Admission' },
+  filterUniversityPrograms: { bg: 'Търси специалност в този университет…', en: 'Search programs at this university…' },
+  yearsShort: { bg: '{years} г.', en: '{years} yrs' },
 } as const satisfies Record<string, Text>;
 
 export type MessageKey = keyof typeof interfaceMessages;

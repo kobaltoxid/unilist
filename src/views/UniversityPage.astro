@@ -5,6 +5,7 @@ import AdmissionSection from '../components/university/AdmissionSection.astro';
 import ContactsSection from '../components/university/ContactsSection.astro';
 import DeadlineSection from '../components/university/DeadlineSection.astro';
 import ProgramsSection from '../components/university/ProgramsSection.astro';
+import SectionNav from '../components/university/SectionNav.astro';
 import SourcesSection from '../components/university/SourcesSection.astro';
 import UniversityHeader from '../components/university/UniversityHeader.astro';
 import { translateMessage, localizeText, degreeLevelLabel, formatDate, type Language } from '../i18n';
@@ -26,10 +27,19 @@ const tracks = admissionLevels.flatMap((level) => {
   return track ? [{ level, label, track, deadlines: getAdmissionTrackDeadlines(track) }] : [];
 });
 
+const sections = [
+  ...(tracks.length > 0 ? [{ id: 'application-deadlines', label: 'sectionDeadlines' as const }] : []),
+  ...(university.contacts.length > 0 ? [{ id: 'contacts', label: 'sectionContacts' as const }] : []),
+  ...(university.admission && tracks.length > 0 ? [{ id: 'admission', label: 'sectionAdmission' as const }] : []),
+  { id: 'programs', label: 'navPrograms' as const, count: university.programs.length },
+  { id: 'sources', label: 'sources' as const },
+];
+
 ---
 <Base title={shortName} description={`${name}: ${translateMessage(lang, 'siteDescription')}`} lang={lang}>
   <article data-pagefind-body>
     <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
+    <SectionNav lang={lang} sections={sections} />
     <DeadlineSection university={university} lang={lang} tracks={tracks} />
     <ContactsSection contacts={university.contacts} lang={lang} />
     {university.admission && <AdmissionSection admission={university.admission} lang={lang} tracks={tracks} />}

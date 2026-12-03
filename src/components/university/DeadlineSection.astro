@@ -18,23 +18,25 @@ const { university, lang, tracks } = Astro.props;
       {tracks.map(({ level, label, track, deadlines }) => (
         <li>
           <span class="deadline-level" id={`deadline-${level}`}>{label}</span>
-          {deadlines.length === 0 && (
-            <span class="meta">
-              {translateMessage(lang, 'deadlineUnknown')}
-              {track.url && <> · <a href={track.url}>{translateMessage(lang, 'admissionPage')}</a></>}
-            </span>
-          )}
-          {deadlines.map((deadline) => {
-            const source = deadline.sourceUrl ?? track.url ?? university.admissionsUrl;
-            return (
-              <div class="deadline-entry">
-                {deadline.label && <>{localizeText(deadline.label, lang)} · </>}
-                <Deadline date={deadline.date} lang={lang} project={deadline.project} />
-                {source && <span class="meta"> · <a href={source}>{translateMessage(lang, 'deadlineSource')}</a></span>}
-                {deadline.note && <div class="meta">{localizeText(deadline.note, lang)}</div>}
-              </div>
-            );
-          })}
+          <div class="deadline-entries">
+            {deadlines.length === 0 && (
+              <span class="meta">
+                {translateMessage(lang, 'deadlineUnknown')}
+                {track.url && <> · <a href={track.url}>{translateMessage(lang, 'admissionPage')}</a></>}
+              </span>
+            )}
+            {deadlines.map((deadline) => {
+              const source = deadline.sourceUrl ?? track.url ?? university.admissionsUrl;
+              return (
+                <div class="deadline-entry">
+                  {deadline.label && <>{localizeText(deadline.label, lang)} · </>}
+                  <Deadline date={deadline.date} lang={lang} project={deadline.project} />
+                  {source && <span class="meta"> · <a href={source}>{translateMessage(lang, 'deadlineSource')}</a></span>}
+                  {deadline.note && <div class="meta">{localizeText(deadline.note, lang)}</div>}
+                </div>
+              );
+            })}
+          </div>
         </li>
       ))}
     </ul>
