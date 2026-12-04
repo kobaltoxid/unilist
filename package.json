@@ -15,5 +15,8 @@
   "devDependencies": {
     "pagefind": "^1.6.0",
     "wrangler": "^4.170.0"
+  },
+  "overrides": {
+    "ws": "8.23.0"
   }
 }

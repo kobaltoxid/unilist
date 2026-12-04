@@ -17,7 +17,13 @@ const cityKeys = [...new Set(universityCities)].sort((first, second) =>
 
 const today = currentDateInSofia();
 ---
-<Base title="unilist.bg" lang={lang}>
+<Base title={translateMessage(lang, 'homePageTitle')} lang={lang} structuredData={[{
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'unilist.bg',
+  url: new URL(lang === 'en' ? '/en/' : '/', Astro.site).href,
+  inLanguage: lang,
+}]}>
   <h1>{translateMessage(lang, 'homeTitle')}</h1>
   <p class="lead">{translateMessage(lang, 'homeLead')}</p>
 

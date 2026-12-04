@@ -8,14 +8,13 @@ import ProgramsSection from '../components/university/ProgramsSection.astro';
 import SectionNav from '../components/university/SectionNav.astro';
 import SourcesSection from '../components/university/SourcesSection.astro';
 import UniversityHeader from '../components/university/UniversityHeader.astro';
-import { translateMessage, localizeText, degreeLevelLabel, formatDate, type Language } from '../i18n';
+import { translateMessage, localizeText, degreeLevelLabel, formatDate, cityName, localePath, type Language } from '../i18n';
 import { admissionLevels, getAdmissionTrackDeadlines } from '../lib/deadline';
 
 interface Props { u: CollectionEntry<'universities'>; lang: Language }
 const { u, lang } = Astro.props;
 const university = u.data;
 const name = lang === 'en' ? university.nameEn : university.name;
-const shortName = lang === 'en' ? (university.shortNameEn ?? university.nameEn) : (university.shortName ?? university.name);
 const verified = formatDate(university.lastVerified, lang);
 const hasIntegratedMaster = university.programs.some((program) => program.degree === 'master-after-secondary');
 
@@ -35,8 +34,38 @@ const sections = [
   { id: 'sources', label: 'sources' as const },
 ];
 
+const pageDescription = translateMessage(lang, 'universityPageDescription', {
+  name, city: cityName(university.city, lang), count: university.programs.length,
+});
+const pageUrl = new URL(localePath(lang, `/universities/${u.id}/`), Astro.site).href;
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollegeOrUniversity',
+    name,
+    alternateName: [lang === 'en' ? university.name : university.nameEn, university.shortName, university.shortNameEn].filter(Boolean),
+    url: university.website,
+    sameAs: [university.website],
+    mainEntityOfPage: pageUrl,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: cityName(university.city, lang),
+      addressCountry: 'BG',
+      ...(university.address ? { streetAddress: localizeText(university.address, lang) } : {}),
+    },
+    ...(university.contacts[0]?.phones[0] ? { telephone: university.contacts[0].phones[0] } : {}),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: translateMessage(lang, 'navUniversities'), item: new URL(localePath(lang, '/'), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name, item: pageUrl },
+    ],
+  },
+];
 ---
-<Base title={shortName} description={`${name}: ${translateMessage(lang, 'siteDescription')}`} lang={lang}>
+<Base title={translateMessage(lang, 'universityPageTitle', { name })} description={pageDescription} lang={lang} structuredData={structuredData}>
   <article data-pagefind-body>
     <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
     <SectionNav lang={lang} sections={sections} />

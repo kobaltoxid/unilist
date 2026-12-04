@@ -24,7 +24,7 @@ const rows = universities
 const cityKeys = [...new Set(rows.map((r) => r.city))].sort((a, b) => cityName(a, lang).localeCompare(cityName(b, lang), lang));
 const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree === d));
 ---
-<Base title={translateMessage(lang, 'programsTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
+<Base title={translateMessage(lang, 'programsPageTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
   <h1>{translateMessage(lang, 'programsTitle')}</h1>
   <p class="lead">{translateMessage(lang, 'programsLead', { programs: rows.length, universities: universities.length })}</p>
   <div class="filters">

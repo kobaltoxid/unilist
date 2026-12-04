@@ -2,13 +2,15 @@
 import '../styles/global.css';
 import '../styles/site-header.css';
 import { translateMessage, localePath, alternatePath, type Language } from '../i18n';
-interface Props { title: string; description?: string; lang: Language }
-const { title, lang, description = translateMessage(lang, 'siteDescription') } = Astro.props;
+interface Props { title: string; description?: string; lang: Language; noindex?: boolean; structuredData?: object[] }
+const { title, lang, description = translateMessage(lang, 'siteDescription'), noindex = false, structuredData = [] } = Astro.props;
 const path = Astro.url.pathname;
 const local = lang === 'en' ? path.replace(/^\/en/, '') || '/' : path;
 const other = path === '/en/404/'
   ? { lang: 'bg', href: '/404.html' }
   : alternatePath(path);
+const fullTitle = title === 'unilist.bg' ? title : `${title} · unilist.bg`;
+const absolute = (pathname: string) => new URL(pathname, Astro.site).href;
 const nav = [
   { href: '/', key: 'navUniversities', active: local === '/' || local.startsWith('/universities') },
   { href: '/programs/', key: 'navPrograms', active: local.startsWith('/programs') },
@@ -20,9 +22,22 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === 'unilist.bg' ? title : `${title} · unilist.bg`}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="alternate" hreflang={other.lang} href={other.href} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : (<>
+      <link rel="canonical" href={absolute(path)} />
+      <link rel="alternate" hreflang={lang} href={absolute(path)} />
+      <link rel="alternate" hreflang={other.lang} href={absolute(other.href)} />
+      <link rel="alternate" hreflang="x-default" href={absolute(lang === 'bg' ? path : other.href)} />
+    </>)}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="unilist.bg" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={absolute(path)} />
+    <meta property="og:locale" content={lang === 'bg' ? 'bg_BG' : 'en_GB'} />
+    <meta name="twitter:card" content="summary" />
+    {structuredData.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>

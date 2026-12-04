@@ -109,6 +109,13 @@ const interfaceMessages = {
   admissionHeading: { bg: 'Кандидатстване', en: 'Admission' },
   filterUniversityPrograms: { bg: 'Търси специалност в този университет…', en: 'Search programs at this university…' },
   yearsShort: { bg: '{years} г.', en: '{years} yrs' },
+  homePageTitle: { bg: 'Университети в България: специалности, прием и срокове', en: 'Universities in Bulgaria: programs, admission and deadlines' },
+  programsPageTitle: { bg: 'Специалности във всички университети в България', en: 'Programs at every university in Bulgaria' },
+  universityPageTitle: { bg: '{name}: специалности, прием и срокове', en: '{name}: programs, admission and deadlines' },
+  universityPageDescription: {
+    bg: '{name}, {city}: {count} специалности (бакалавър, магистър, докторантура), срокове за кандидатстване, документи и телефони за прием.',
+    en: '{name}, {city}: {count} programs (bachelor, master, PhD), application deadlines, documents and admissions phone numbers.',
+  },
 } as const satisfies Record<string, Text>;
 
 export type MessageKey = keyof typeof interfaceMessages;

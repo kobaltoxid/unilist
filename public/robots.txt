@@ -1,0 +1,12 @@
+# The site shows public data. Search engines and AI answers may index and quote it, but not train on it.
+# Content-Signal follows the Cloudflare Content Signals Policy.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /search/
+Disallow: /en/search/
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://unilist.bg/sitemap.xml
