@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { translateMessage, localizeText, cityName, localePath, degreeLabel, languageName, type Language } from '../i18n';
+import { translateMessage, localizeText, cityName, localePath, degreeLabel, formLabel, languageName, type Language } from '../i18n';
 import { degrees } from '../data/schema';
 import { findSharedProgramUrls, programHref } from '../lib/program-link';
 
@@ -30,7 +30,8 @@ for (const university of universities) {
     groups.set(key, group);
   }
 }
-const programGroups = [...groups.values()].sort((first, second) => localizeText(first.name, lang).localeCompare(localizeText(second.name, lang), lang));
+const programGroups = [...groups.values()].sort((first, second) =>
+  localizeText(first.name, lang).localeCompare(localizeText(second.name, lang), lang));
 const cityKeys = [...new Set(programGroups.flatMap((group) => group.offers.flatMap((offer) => offer.cities)))].sort((first, second) => cityName(first, lang).localeCompare(cityName(second, lang), lang));
 const presentDegrees = degrees.filter((degree) => programGroups.some((group) => group.offers.some((offer) => offer.program.degree === degree)));
 const programCount = universities.reduce((total, university) => total + university.data.programs.length, 0);
@@ -38,47 +39,42 @@ const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in Engl
 ---
 
 <Base title={translateMessage(lang, 'programsPageTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
-  <h1>{translateMessage(lang, 'programsTitle')}</h1>
-  <p class="lead">{translateMessage(lang, 'programsLead', { programs: programCount, universities: universities.length })}</p>
+  <h1>{translateMessage(lang, 'findPrograms')}</h1>
+  <p class="lead">{translateMessage(lang, 'groupedProgramsLead')}</p>
   <div class="filters program-filters">
     <label class="field field-grow">
-      <span>{translateMessage(lang, 'colProgram')}</span>
-      <input id="q" type="search" autocomplete="off" placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchProgram')} />
+      <span>{translateMessage(lang, 'searchProgramOrUniversity')}</span>
+      <input id="q" type="search" autocomplete="off" placeholder={translateMessage(lang, 'searchProgram')} />
     </label>
-    <label class="field">
-      <span>{translateMessage(lang, 'colDegree')}</span>
-      <select id="degree" aria-label={translateMessage(lang, 'colDegree')}>
-        <option value="">{translateMessage(lang, 'allDegrees')}</option>
-        {presentDegrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}
-      </select>
-    </label>
-    <label class="check program-language-filter"><input id="language-en" type="checkbox" />{englishLabel}</label>
-    <label class="field">
-      <span>{translateMessage(lang, 'colCity')}</span>
-      <select id="city" aria-label={translateMessage(lang, 'colCity')}>
-        <option value="">{translateMessage(lang, 'allCities')}</option>
-        {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
-      </select>
-    </label>
+    <details class="filter-more" data-fold-on-phone open>
+      <summary>{translateMessage(lang, 'filters')} <span class="count" id="program-active" hidden></span></summary>
+      <div class="filter-more-body">
+        <label class="field"><span>{translateMessage(lang, 'colDegree')}</span><select id="degree" aria-label={translateMessage(lang, 'colDegree')}><option value="">{translateMessage(lang, 'allDegrees')}</option>{presentDegrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}</select></label>
+        <label class="field"><span>{translateMessage(lang, 'colCity')}</span><select id="city" aria-label={translateMessage(lang, 'colCity')}><option value="">{translateMessage(lang, 'allCities')}</option>{cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}</select></label>
+        <label class="check program-language-filter"><input id="language-en" type="checkbox" />{englishLabel}</label>
+      </div>
+    </details>
   </div>
   <div class="filter-meta">
     <p class="meta" id="program-summary" data-template={translateMessage(lang, 'searchProgramResults')} aria-live="polite">{translateMessage(lang, 'searchProgramResults', { programs: programGroups.length, offers: programCount })}</p>
     <button type="button" class="button" id="program-clear" hidden>{translateMessage(lang, 'clearFilters')}</button>
+    <a class="full-search-link" href={localePath(lang, '/search/?scope=all')}>{translateMessage(lang, 'searchAllContent')}</a>
   </div>
   <div class="program-directory">
     <ol class="search-results" id="rows">
       {programGroups.map(({ name, offers }) => (
-        <li class="result-group">
+        <li class="result-group" data-name-bg={name.bg} data-name-en={name.en}>
           <div class="result-title"><h2>{localizeText(name, lang)}</h2><span class="count">{offers.length}</span></div>
           <ul class="result-offers">
             {offers.map(({ program, href, university, city, cities, text }) => {
-              const universityName = lang === 'en' ? (university.data.shortNameEn ?? university.data.nameEn) : (university.data.shortName ?? university.data.name);
+              const universityName = lang === 'en' ? university.data.nameEn : university.data.name;
+              const shortName = lang === 'en' ? university.data.shortNameEn : university.data.shortName;
+              const mode = program.forms.map((form) => localizeText(formLabel[form], lang)).join(', ');
               return <li data-cities={cities.join(',')} data-degree={program.degree} data-language={program.language} data-text={text}>
-                <div>
-                  {href ? <a href={href} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
-                  {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
+                <div class="who"><a href={localePath(lang, `/universities/${university.id}/#${program.degree}`)}>{shortName && shortName !== universityName ? `${shortName} · ${universityName}` : universityName}</a>
+                  <span class="meta">{cityName(city, lang)} · {localizeText(degreeLabel[program.degree], lang)}{mode && ` · ${mode}`}{program.language !== 'bg' && <> · <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span></>}</span>
                 </div>
-                <span class="meta"><a href={localePath(lang, `/universities/${university.id}/#${program.degree}`)}>{universityName}</a> · {cityName(city, lang)} · {localizeText(degreeLabel[program.degree], lang)}</span>
+                {href && <a class="official-link" href={href} rel="noopener" target="_blank">{lang === 'bg' ? 'Официална програма ↗' : 'Official program ↗'}</a>}
               </li>;
             })}
           </ul>
@@ -97,30 +93,53 @@ const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in Engl
       citySelect: document.getElementById('city') as HTMLSelectElement,
       languageCheckbox: document.getElementById('language-en') as HTMLInputElement,
       groups: [...document.querySelectorAll<HTMLElement>('#rows > .result-group')],
+      results: document.getElementById('rows')!,
       summary: document.getElementById('program-summary')!,
       clearButton: document.getElementById('program-clear')!,
       emptyState: document.getElementById('empty')!,
       moreButton: document.getElementById('program-more')!,
+      filterMore: document.querySelector<HTMLDetailsElement>('[data-fold-on-phone]')!,
+      activeCount: document.getElementById('program-active')!,
     });
   </script>
 </Base>
 
 <style>
-  .program-filters { align-items: end; }
-  .program-filters .field { display: grid; gap: 0.3rem; }
-  .program-filters .field > span { color: var(--muted); font-size: 0.85rem; }
-  .field-grow { flex: 1 1 18rem; }
-  .filter-meta { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2rem; }
+  .program-filters { align-items: end; margin: var(--space-5) 0 0; }
+  .program-filters .filter-more > summary { display: none; }
+  .program-filters .filter-more-body { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-3); }
+  .program-filters .field { display: grid; gap: var(--space-1); }
+  .program-filters .field > span { color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
+  .program-filters :is(input[type='search'], select) { min-height: 44px; border-color: #b9c3cb; }
+  .field-grow { flex: 1 1 260px; }
+  .filter-meta {
+    display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-4);
+    min-height: 44px; margin-block: var(--space-4);
+  }
   .filter-meta p { margin: 0; }
-  .program-directory { margin-top: var(--space-3); }
-  .program-directory .result-group { padding: 0.9rem 1rem; }
-  .program-directory .result-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-  .program-directory .result-title h2 { margin: 0; font-size: 1.08rem; }
-  .program-directory .result-offers li { display: flex; justify-content: space-between; gap: 1rem; }
-  .program-directory .result-offers .meta { text-align: right; }
-  .program-language-filter { align-items: center; display: flex; gap: 0.4rem; padding: 0.55rem 0; white-space: nowrap; }
+  .full-search-link { margin-left: auto; font-size: var(--text-sm); }
+  .program-directory .search-results { gap: var(--space-3); }
+  .program-directory .result-group { padding: var(--space-4) var(--space-5); }
+  .program-directory .result-title { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; margin: 0; }
+  .program-directory .result-title h2 { margin: 0; font-size: var(--text-md); }
+  .program-directory .result-offers { margin-top: var(--space-3); }
+  .program-directory .result-offers li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-1) var(--space-4); align-items: center; padding: var(--space-3) 0; line-height: inherit; }
+  .program-directory .result-offers li:first-child { border-top: 1px solid var(--line); }
+  .program-directory .result-offers .who { display: grid; gap: 2px; }
+  .program-directory .result-offers .who > a { justify-self: start; font-weight: 700; }
+  .program-directory .official-link { white-space: nowrap; font-size: var(--text-sm); }
+  .program-language-filter { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; font-weight: 600; }
+  .program-language-filter input { flex: none; width: 20px; height: 20px; accent-color: var(--brand); }
   @media (max-width: 640px) {
-    .program-directory .result-offers li { display: grid; gap: 0.15rem; }
-    .program-directory .result-offers .meta { text-align: left; }
+    h1 { margin-top: var(--space-3); }
+    .program-filters { margin-top: var(--space-3); gap: var(--space-2); }
+    .program-filters .filter-more { flex: 1 1 100%; }
+    .program-filters .filter-more > summary { display: flex; color: var(--brand); font-weight: 700; }
+    .program-filters .filter-more-body { display: grid; padding-top: var(--space-2); }
+    .field-grow > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+    .filter-meta { margin-block: var(--space-2); }
+    .full-search-link { margin-left: 0; }
+    .program-directory .result-group { padding: var(--space-3) var(--space-4); }
+    .program-directory .result-offers li { grid-template-columns: minmax(0, 1fr); padding: var(--space-2) 0; }
   }
 </style>

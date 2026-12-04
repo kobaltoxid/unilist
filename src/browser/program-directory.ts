@@ -4,10 +4,13 @@ type ProgramDirectoryElements = {
   citySelect: HTMLSelectElement;
   languageCheckbox: HTMLInputElement;
   groups: HTMLElement[];
+  results: HTMLElement;
   summary: HTMLElement;
   clearButton: HTMLButtonElement;
   emptyState: HTMLElement;
   moreButton: HTMLButtonElement;
+  filterMore: HTMLDetailsElement;
+  activeCount: HTMLElement;
 };
 
 type ProgramFilters = {
@@ -26,6 +29,10 @@ export function initializeProgramDirectory(elements: ProgramDirectoryElements): 
   degreeSelect.value = params.get('degree') ?? '';
   citySelect.value = params.get('city') ?? '';
   languageCheckbox.checked = params.get('language') === 'en';
+  const phoneMedia = matchMedia('(max-width: 640px)');
+  const syncFilterDisclosure = () => { elements.filterMore.open = !phoneMedia.matches; };
+  syncFilterDisclosure();
+  phoneMedia.addEventListener('change', syncFilterDisclosure);
   let pageLimit = PAGE_SIZE;
 
   const filterPrograms = () => applyProgramFilters(elements, pageLimit);
@@ -71,6 +78,32 @@ function countMatchingOffers(group: HTMLElement, filters: ProgramFilters): numbe
   return matching;
 }
 
+function scoreProgramName(group: HTMLElement, query: string): number {
+  if (!query) return 0;
+  const names = [group.dataset.nameBg ?? '', group.dataset.nameEn ?? ''].map((name) => name.toLowerCase());
+  if (names.includes(query)) return 3;
+  if (names.some((name) => name.startsWith(query))) return 2;
+  return Number(names.some((name) => name.includes(query)));
+}
+
+function showMatchingGroups(elements: ProgramDirectoryElements, filters: ProgramFilters, limit: number) {
+  let offers = 0;
+  const matched = elements.groups.flatMap((group) => {
+    const count = countMatchingOffers(group, filters);
+    group.hidden = true;
+    if (!count) return [];
+    offers += count;
+    return [{ group, score: scoreProgramName(group, filters.searchTerm) }];
+  });
+  matched.sort((first, second) => second.score - first.score);
+  const displayed = matched.slice(0, limit).map(({ group }) => group);
+  if (displayed.some((group, index) => elements.results.children[index] !== group)) {
+    elements.results.prepend(...displayed);
+  }
+  displayed.forEach((group) => { group.hidden = false; });
+  return { groups: matched.length, offers };
+}
+
 function applyProgramFilters(elements: ProgramDirectoryElements, pageLimit: number): void {
   const filters = {
     searchTerm: elements.queryInput.value.trim().toLowerCase(),
@@ -79,20 +112,16 @@ function applyProgramFilters(elements: ProgramDirectoryElements, pageLimit: numb
     english: elements.languageCheckbox.checked,
   };
   saveProgramFilters(elements);
-  let matchingGroups = 0;
-  let matchingOffers = 0;
-  for (const group of elements.groups) {
-    const offers = countMatchingOffers(group, filters);
-    group.hidden = offers === 0 || matchingGroups >= pageLimit;
-    if (offers > 0) matchingGroups += 1;
-    matchingOffers += offers;
-  }
-  elements.emptyState.hidden = matchingGroups > 0;
+  const matching = showMatchingGroups(elements, filters, pageLimit);
+  elements.emptyState.hidden = matching.groups > 0;
   elements.clearButton.hidden = !(filters.searchTerm || filters.degree || filters.city || filters.english);
-  elements.moreButton.hidden = matchingGroups <= pageLimit;
+  const activeFilters = [filters.degree, filters.city, filters.english ? 'english' : ''].filter(Boolean).length;
+  elements.activeCount.hidden = activeFilters === 0;
+  elements.activeCount.textContent = String(activeFilters);
+  elements.moreButton.hidden = matching.groups <= pageLimit;
   elements.summary.textContent = (elements.summary.dataset.template ?? '{programs} · {offers}')
-    .replace('{programs}', String(matchingGroups))
-    .replace('{offers}', String(matchingOffers));
+    .replace('{programs}', String(matching.groups))
+    .replace('{offers}', String(matching.offers));
 }
 
 function matchesProgramOffer(offer: HTMLElement, filters: ProgramFilters): boolean {

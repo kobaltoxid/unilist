@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { cityName, degreeLevelLabel, localePath, localizeText, translateMessage, type Language } from '../../i18n';
 import { getMainAdmissionDeadlines } from '../../lib/deadline';
+import { deadlineStatus } from '../../lib/deadline-presentation';
 
 interface Props {
   universities: CollectionEntry<'universities'>[];
@@ -17,12 +18,24 @@ const upcoming = universities.flatMap((university) =>
 ).sort((first, second) => first.deadline.date.localeCompare(second.deadline.date)).slice(0, 5);
 const monthFormat = new Intl.DateTimeFormat(lang === 'bg' ? 'bg-BG' : 'en-GB', { month: 'short', timeZone: 'UTC' });
 const heading = translateMessage(lang, 'upcomingDeadlines');
+const labels = {
+  official: translateMessage(lang, 'deadlineOfficial'),
+  estimate: '',
+  past: translateMessage(lang, 'deadlinePast'),
+  closesToday: translateMessage(lang, 'deadlineClosesToday'),
+  closesTomorrow: translateMessage(lang, 'deadlineClosesTomorrow'),
+  closesIn: translateMessage(lang, 'deadlineClosesIn', { count: '{count}' }),
+};
 ---
 {upcoming.length > 0 && (
-  <section class="home-upcoming" aria-labelledby="home-upcoming-title">
+  <section class="home-upcoming" aria-labelledby="home-upcoming-title" data-upcoming-labels={JSON.stringify(labels)}>
     <h2 id="home-upcoming-title">{heading}</h2>
     <ol>
-      {upcoming.map(({ university, deadline }) => (
+      {upcoming.map(({ university, deadline }) => {
+        const { name, nameEn, shortName, shortNameEn, city } = university.data;
+        const abbreviation = (lang === 'bg' ? shortName : shortNameEn) || cityName(city, lang);
+        const status = deadlineStatus({ date: deadline.date, estimated: false, past: false }, today, labels);
+        return (
         <li data-upcoming-date={deadline.date}>
           <a href={localePath(lang, `/universities/${university.id}/#deadline-${deadline.level}`)}>
             <time class="upcoming-date" datetime={deadline.date}>
@@ -30,25 +43,36 @@ const heading = translateMessage(lang, 'upcomingDeadlines');
               <span>{monthFormat.format(new Date(deadline.date + 'T00:00:00Z')).replace('.', '')}</span>
             </time>
             <div class="upcoming-title">
-              <strong>{lang === 'bg' ? university.data.name : university.data.nameEn}</strong>
-              <span class="meta">{cityName(university.data.city, lang)} · {localizeText(degreeLevelLabel[deadline.level], lang)}</span>
+              <strong>{lang === 'bg' ? name : nameEn}</strong>
+              <span class="meta">{abbreviation} · {localizeText(degreeLevelLabel[deadline.level], lang)}</span>
             </div>
-            <span class="tag">{translateMessage(lang, 'deadlineOfficial')}</span>
+            <span class="deadline-badge" data-tone={status.tone}>{status.label}</span>
           </a>
         </li>
-      ))}
+        );
+      })}
     </ol>
   </section>
 )}
 <script>
   import { currentDateInSofia } from '../../lib/deadline';
+  import { deadlineStatus } from '../../lib/deadline-presentation';
 
   function hidePassedDeadlines(): void {
     const section = document.querySelector<HTMLElement>('.home-upcoming');
-    if (!section) return;
+    if (!section?.dataset.upcomingLabels) return;
+    const labels = JSON.parse(section.dataset.upcomingLabels);
     const today = currentDateInSofia();
     const rows = [...section.querySelectorAll<HTMLElement>('[data-upcoming-date]')];
-    for (const row of rows) row.hidden = (row.dataset.upcomingDate ?? '') < today;
+    for (const row of rows) {
+      const date = row.dataset.upcomingDate ?? '';
+      row.hidden = date < today;
+      const badge = row.querySelector<HTMLElement>('.deadline-badge');
+      if (row.hidden || !badge) continue;
+      const status = deadlineStatus({ date, estimated: false, past: false }, today, labels);
+      badge.textContent = status.label;
+      badge.dataset.tone = status.tone;
+    }
     section.hidden = rows.every((row) => row.hidden);
   }
 

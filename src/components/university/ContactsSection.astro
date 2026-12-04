@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import CallHours from '../CallHours.astro';
+import Icon from '../site/Icon.astro';
 import type { Language } from '../../i18n';
 import { translateMessage, localizeText, formatPhoneLink } from '../../i18n';
 
@@ -16,7 +17,7 @@ const { contacts, lang } = Astro.props;
           <strong>{localizeText(contact.label, lang)}</strong>
           {contact.room && <div class="meta">{localizeText(contact.room, lang)}</div>}
           <ul class="phones">
-            {contact.phones.map((phone) => <li><a href={formatPhoneLink(phone)}>{phone}</a></li>)}
+            {contact.phones.map((phone) => <li><a class="contact-phone" href={formatPhoneLink(phone)}><Icon name="phone" />{phone}</a></li>)}
           </ul>
           {contact.email && <div><a href={`mailto:${contact.email}`}>{contact.email}</a></div>}
           {contact.phones.length > 0 && <CallHours hours={contact.callHours} lang={lang} />}
@@ -25,3 +26,19 @@ const { contacts, lang } = Astro.props;
     </div>
   </section>
 )}
+
+<style>
+  .contacts { grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: var(--space-3); }
+  .contact { display: grid; align-content: start; gap: var(--space-2); padding: var(--space-4); }
+  .contact strong { margin: 0; }
+  .phones { display: grid; gap: var(--space-2); margin: 0; }
+  .phones .contact-phone {
+    display: flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: var(--space-2) var(--space-3);
+    background: var(--brand-soft); color: var(--brand); border-radius: var(--radius-sm); font-weight: 700;
+  }
+  .contact a[href^='mailto:'] { overflow-wrap: anywhere; font-size: var(--text-sm); }
+  @media (max-width: 640px) {
+    .contacts { gap: var(--space-2); }
+    .contact { padding: var(--space-3); }
+  }
+</style>

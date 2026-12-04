@@ -44,7 +44,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
 h1 { font-size: var(--text-xl); font-weight: 800; margin: var(--space-5) 0 var(--space-2); }
 h2 { font-size: var(--text-lg); font-weight: 750; margin: var(--space-5) 0 var(--space-3); }
 h3 { font-size: var(--text-md); font-weight: 700; margin: var(--space-4) 0 var(--space-2); }
-:focus-visible { outline: 2px solid var(--flag-green); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--flag-green); outline-offset: 2px; border-radius: 4px; }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 .wrap { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: var(--space-5); }
@@ -53,7 +53,7 @@ main.wrap { flex: 1; min-width: 0; padding-bottom: var(--space-8); }
 
 .button {
   display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: var(--space-2);
-  padding: var(--space-2) var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-5); border: 1px solid var(--line); border-radius: var(--radius-sm);
   background: var(--card); color: var(--brand); font-weight: 700; text-decoration: none;
 }
 .button:hover { border-color: var(--brand); }
@@ -65,7 +65,7 @@ main.wrap { flex: 1; min-width: 0; padding-bottom: var(--space-8); }
 .filters input { flex: 1 1 260px; }
 .filters select { min-width: 0; max-width: 100%; }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: var(--space-4); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--space-4); }
 .card {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem;
   text-decoration: none; color: inherit; display: block;
@@ -108,10 +108,16 @@ th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
 .deadline-list > li { display: grid; grid-template-columns: minmax(9rem, 14rem) 1fr; gap: 0.2rem 1rem; }
 .deadline-level { font-weight: 600; scroll-margin-top: calc(var(--site-header-height) + 3.5rem); }
 .deadline-entry + .deadline-entry { margin-top: 0.35rem; }
-.deadline .deadline-date { color: var(--ok); font-weight: 700; }
-.deadline.estimated .deadline-date { color: var(--off); }
+.deadline { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-2); }
+.deadline-date { font-weight: 700; font-variant-numeric: tabular-nums; }
 .deadline.past .deadline-date { color: var(--muted); }
-.deadline-note { color: var(--muted); font-size: 0.88rem; margin-left: 0.3em; }
+.deadline-badge {
+  display: inline-block; max-width: 100%; padding: 2px var(--space-3); border-radius: var(--pill);
+  font-size: 0.8125rem; font-weight: 700; color: var(--muted); background: var(--bg);
+}
+.deadline-badge[data-tone='official'] { color: var(--brand); background: var(--brand-soft); }
+.deadline-badge[data-tone='urgent'] { color: var(--red-700); background: var(--red-soft); }
+.deadline-badge[data-tone='estimated'] { color: var(--off); background: var(--off-soft); }
 
 /* University page: section bar, folding blocks and compact program rows. */
 .section-nav {
@@ -129,10 +135,13 @@ th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
   display: inline-block; margin-left: 0.35rem; padding: 0 0.45rem; border-radius: 999px; background: var(--brand-soft);
   color: var(--brand); font-size: 0.78rem; font-weight: 600; vertical-align: 0.08em;
 }
-details > summary { cursor: pointer; list-style: none; }
+details > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--space-2); min-height: 44px; }
 details > summary::-webkit-details-marker { display: none; }
-details > summary::before { content: '▸'; display: inline-block; width: 1.1em; color: var(--muted); transition: transform 0.15s; }
-details[open] > summary::before { transform: rotate(90deg); }
+details > summary::before {
+  content: ''; width: 8px; height: 8px; flex: none; margin-right: var(--space-1);
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg);
+}
+details[open] > summary::before { transform: rotate(45deg); }
 .fold { border-top: 1px solid var(--line); }
 .fold > summary { padding: 0.6rem 0; font-weight: 600; }
 .fold[open] > summary { padding-bottom: 0.3rem; }

@@ -22,7 +22,7 @@ const today = currentDateInSofia();
 const programNames = new Map(universities.flatMap(({ data }) =>
   data.programs.map(({ name }) => [name.en.toLowerCase(), name] as const),
 ));
-const suggestedPrograms = ['software engineering', 'computer science', 'psychology'].flatMap((name) => {
+const suggestedPrograms = ['software engineering', 'computer science', 'informatics'].flatMap((name) => {
   const match = programNames.get(name);
   return match ? [localizeText(match, lang)] : [];
 });
@@ -51,34 +51,34 @@ const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
   <section class="home-directory" aria-labelledby="directory-title">
     <h2 id="directory-title">{translateMessage(lang, 'directoryTitle')}</h2>
     <div class="filters directory-filters">
-      <label class="directory-query">
-        <span>{translateMessage(lang, 'navSearch')}</span>
-        <input id="q" type="search" placeholder={translateMessage(lang, 'searchUniversity')} />
-      </label>
-      <details class="directory-options" open>
-        <summary>{translateMessage(lang, 'filters')}</summary>
-        <div class="directory-selects">
+      <details class="directory-options filter-more" open data-fold-on-phone>
+        <summary>{translateMessage(lang, 'filters')} <span class="count" id="directory-active" hidden></span></summary>
+        <div class="directory-selects filter-more-body">
           <label>
             <span>{translateMessage(lang, 'colCity')}</span>
-            <select id="city">
+            <select id="dir-city">
               <option value="">{translateMessage(lang, 'allCities')}</option>
               {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
             </select>
           </label>
-          <label>
+          <div class="directory-type">
             <span>{translateMessage(lang, 'institutionType')}</span>
-            <select id="type">
-              <option value="">{translateMessage(lang, 'allTypes')}</option>
-              <option value="public">{translateMessage(lang, 'publicPlural')}</option>
-              <option value="private">{translateMessage(lang, 'privatePlural')}</option>
-            </select>
-          </label>
+            <div class="segmented" role="group" aria-label={translateMessage(lang, 'institutionType')}>
+              <button type="button" data-directory-type="" aria-pressed="true">{translateMessage(lang, 'allInstitutionsTypes')}</button>
+              <button type="button" data-directory-type="public" aria-pressed="false">{translateMessage(lang, 'publicPlural')}</button>
+              <button type="button" data-directory-type="private" aria-pressed="false">{translateMessage(lang, 'privatePlural')}</button>
+            </div>
+          </div>
           <label>
             <span>{translateMessage(lang, 'sortUniversities')}</span>
-            <select id="sort">
+            <select id="dir-sort">
               <option value="name">{translateMessage(lang, 'sortByName')}</option>
               <option value="deadline">{translateMessage(lang, 'sortByDeadline')}</option>
             </select>
+          </label>
+          <label class="directory-query">
+            <span>{translateMessage(lang, 'navSearch')}</span>
+            <input id="q" type="search" placeholder={translateMessage(lang, 'searchUniversity')} />
           </label>
         </div>
       </details>
@@ -104,12 +104,13 @@ const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
 
     initializeUniversityDirectory({
       queryInput: document.getElementById('q') as HTMLInputElement,
-      citySelect: document.getElementById('city') as HTMLSelectElement,
-      typeSelect: document.getElementById('type') as HTMLSelectElement,
-      sortSelect: document.getElementById('sort') as HTMLSelectElement,
+      citySelect: document.getElementById('dir-city') as HTMLSelectElement,
+      sortSelect: document.getElementById('dir-sort') as HTMLSelectElement,
+      typeButtons: [...document.querySelectorAll<HTMLButtonElement>('[data-directory-type]')],
       list: document.getElementById('list')!,
       emptyState: document.getElementById('empty')!,
       count: document.getElementById('directory-count')!,
+      activeCount: document.getElementById('directory-active')!,
       options: document.querySelector<HTMLDetailsElement>('.directory-options')!,
       clearButton: document.querySelector<HTMLButtonElement>('#directory-clear')!,
       moreButton: document.getElementById('directory-more') as HTMLButtonElement,

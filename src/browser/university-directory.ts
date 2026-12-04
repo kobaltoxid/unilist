@@ -1,11 +1,12 @@
 type UniversityDirectoryElements = {
   queryInput: HTMLInputElement;
   citySelect: HTMLSelectElement;
-  typeSelect: HTMLSelectElement;
+  typeButtons: HTMLButtonElement[];
   sortSelect: HTMLSelectElement;
   list: HTMLElement;
   emptyState: HTMLElement;
   count: HTMLElement;
+  activeCount: HTMLElement;
   options: HTMLDetailsElement;
   clearButton: HTMLButtonElement;
   moreButton: HTMLButtonElement;
@@ -18,7 +19,7 @@ type UniversityFilters = {
 };
 
 export function initializeUniversityDirectory(elements: UniversityDirectoryElements): void {
-  const { queryInput, citySelect, typeSelect, sortSelect, options, clearButton, moreButton } = elements;
+  const { queryInput, citySelect, sortSelect, typeButtons, options, clearButton, moreButton } = elements;
   const cards = [...elements.list.querySelectorAll<HTMLElement>('.card')];
   const phone = window.matchMedia('(max-width: 640px)');
   const pageSize = () => phone.matches ? 10 : 24;
@@ -38,12 +39,18 @@ export function initializeUniversityDirectory(elements: UniversityDirectoryEleme
     resetPagination();
   };
 
-  [queryInput, citySelect, typeSelect, sortSelect].forEach((input) => input.addEventListener('input', resetPagination));
-  clearButton.addEventListener('click', () => {
-    queryInput.value = citySelect.value = typeSelect.value = '';
-    sortSelect.value = 'name';
+  [queryInput, citySelect, sortSelect].forEach((input) => input.addEventListener('input', resetPagination));
+  typeButtons.forEach((button) => button.addEventListener('click', () => {
+    typeButtons.forEach((candidate) => candidate.setAttribute('aria-pressed', String(candidate === button)));
     resetPagination();
-    queryInput.focus();
+  }));
+  clearButton.addEventListener('click', () => {
+    queryInput.value = citySelect.value = '';
+    sortSelect.value = 'name';
+    typeButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.directoryType === '')));
+    resetPagination();
+    if (options.open) queryInput.focus();
+    else options.querySelector('summary')?.focus();
   });
   moreButton.addEventListener('click', () => {
     visibleCount += pageSize();
@@ -59,7 +66,7 @@ function applyUniversityFilters(elements: UniversityDirectoryElements, cards: HT
   const filters = {
     searchTerm: elements.queryInput.value.trim().toLowerCase(),
     city: elements.citySelect.value,
-    universityType: elements.typeSelect.value,
+    universityType: elements.typeButtons.find((button) => button.getAttribute('aria-pressed') === 'true')?.dataset.directoryType ?? '',
   };
   const sortByDeadline = elements.sortSelect.value === 'deadline';
   const ordered = [...cards].sort((first, second) => compareUniversityCards(first, second, sortByDeadline));
@@ -70,9 +77,12 @@ function applyUniversityFilters(elements: UniversityDirectoryElements, cards: HT
     elements.list.append(...ordered);
   }
 
+  const active = [filters.searchTerm, filters.city, filters.universityType, sortByDeadline].filter(Boolean).length;
+  elements.activeCount.hidden = active === 0;
+  elements.activeCount.textContent = String(active);
   elements.emptyState.hidden = matching.length > 0;
   elements.moreButton.hidden = matching.length <= visibleCount;
-  elements.clearButton.hidden = !(filters.searchTerm || filters.city || filters.universityType || sortByDeadline);
+  elements.clearButton.hidden = active === 0;
   const template = elements.count.dataset.template ?? '{count} / {total}';
   elements.count.textContent = template.replace('{count}', String(matching.length)).replace('{total}', String(cards.length));
 }

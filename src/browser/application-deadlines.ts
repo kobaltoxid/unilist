@@ -1,5 +1,6 @@
 import { formatDate } from '../i18n/formatting';
 import { currentDateInSofia, resolveApplicationDeadline } from '../lib/deadline';
+import { deadlineStatus } from '../lib/deadline-presentation';
 
 export function initializeApplicationDeadlines(): void {
   updateApplicationDeadlines();
@@ -15,13 +16,13 @@ function updateApplicationDeadlines(): void {
 }
 
 function updateDeadlineElement(element: HTMLElement, currentDate: string): void {
-  const { deadline: publishedDate, project, template, lang } = element.dataset;
+  const { deadline: publishedDate, project, template, lang, compact, statusLabels } = element.dataset;
   const dateElement = element.querySelector('time');
-  const noteElement = element.querySelector('.deadline-note');
-  if (!publishedDate || !template || !dateElement || !noteElement) return;
+  const noteElement = element.querySelector<HTMLElement>('.deadline-note');
+  if (!publishedDate || !template || !dateElement || !noteElement || !statusLabels) return;
 
   const deadline = resolveApplicationDeadline(publishedDate, currentDate, project === 'true');
-  const formattedDate = formatDate(new Date(`${deadline.date}T00:00:00Z`), lang === 'en' ? 'en' : 'bg');
+  const formattedDate = formatDate(new Date(`${deadline.date}T00:00:00Z`), lang === 'en' ? 'en' : 'bg', compact !== undefined);
   dateElement.dateTime = deadline.date;
   dateElement.textContent = template.replace('{date}', formattedDate);
   element.classList.toggle('estimated', deadline.estimated);
@@ -29,6 +30,7 @@ function updateDeadlineElement(element: HTMLElement, currentDate: string): void 
   if (deadline.past) delete element.dataset.next;
   else element.dataset.next = deadline.date;
 
-  const statusKey = deadline.estimated ? 'estimate' : deadline.past ? 'past' : 'official';
-  noteElement.textContent = `(${element.dataset[statusKey] ?? ''})`;
+  const status = deadlineStatus(deadline, currentDate, JSON.parse(statusLabels));
+  noteElement.textContent = status.label;
+  noteElement.dataset.tone = status.tone;
 }

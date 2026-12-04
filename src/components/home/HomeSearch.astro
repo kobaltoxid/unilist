@@ -8,12 +8,15 @@ interface Props {
 }
 
 const { lang, suggestions } = Astro.props;
-const searchPath = localePath(lang, '/search/');
+const searchPath = localePath(lang, '/programs/');
 const searchLabel = translateMessage(lang, 'homeSearchLabel');
 ---
 <div class="home-search">
   <form action={searchPath} method="get" data-home-search
     data-universities={translateMessage(lang, 'navUniversities')} data-programs={translateMessage(lang, 'navPrograms')}
+    data-one-university={translateMessage(lang, 'searchUniversityResultOne')}
+    data-many-universities={translateMessage(lang, 'searchUniversityResults', { count: '{count}' })}
+    data-no-match={translateMessage(lang, 'homeNoDirectMatch')}
     data-all={translateMessage(lang, 'homeAllResults', { query: '{query}' })}
     data-profiles={localePath(lang, '/universities/')}>
     <label for="home-query">{searchLabel}</label>
@@ -33,10 +36,10 @@ const searchLabel = translateMessage(lang, 'homeSearchLabel');
     <p class="home-suggestions">
       <span>{translateMessage(lang, 'trySearching')}</span>
       {suggestions.map((program, index) => (
-        <span class="home-suggestion">
+        <>
           {index > 0 && <span aria-hidden="true">·</span>}
           <a href={`${searchPath}?q=${encodeURIComponent(program)}`}>{program}</a>
-        </span>
+        </>
       ))}
     </p>
   )}

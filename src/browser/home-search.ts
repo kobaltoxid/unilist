@@ -1,35 +1,73 @@
+import { cityName } from '../i18n/labels';
+
 type SuggestionIndex = {
-  universities: [slug: string, nameBg: string, nameEn: string, shortBg: string, shortEn: string][];
-  programs: [nameBg: string, nameEn: string][];
+  universities: [slug: string, nameBg: string, nameEn: string, shortBg: string, shortEn: string, city: string][];
+  programs: [nameBg: string, nameEn: string, degree: number, university: number][];
 };
 
-type SearchOption = { title: string; href: string; group?: string };
+type SearchOption = { title: string; href: string; group?: string; detail?: string };
 
 const matchName = (names: string[], query: string) => names.some((name) => name.toLowerCase().includes(query));
 
+function findProgramGroups(programs: SuggestionIndex['programs'], query: string, english: boolean) {
+  const groups = new Map<string, { title: string; universities: Set<number> }>();
+  for (const [bg, en, , university] of programs) {
+    if (!matchName([bg, en], query)) continue;
+    const key = bg.toLowerCase();
+    const group = groups.get(key);
+    if (group) group.universities.add(university);
+    else if (groups.size < 4) groups.set(key, { title: english ? en : bg, universities: new Set([university]) });
+  }
+  return groups.values();
+}
+
 function makeOptions(index: SuggestionIndex, form: HTMLFormElement, query: string): SearchOption[] {
-  const { programs, universities, profiles, all } = form.dataset;
-  const english = document.documentElement.lang === 'en';
+  const { programs, universities, profiles, all, oneUniversity, manyUniversities } = form.dataset;
+  const language = document.documentElement.lang === 'en' ? 'en' : 'bg';
+  const english = language === 'en';
   const normalized = query.toLowerCase();
   const programHref = (title: string) => `${form.action}?q=${encodeURIComponent(title)}`;
-  const matchingPrograms = new Set<string>();
-  for (const [bg, en] of index.programs) {
-    if (matchName([bg, en], normalized)) matchingPrograms.add(english ? en : bg);
-    if (matchingPrograms.size === 4) break;
-  }
+  const matchingPrograms = findProgramGroups(index.programs, normalized, english);
   const matchingUniversities = index.universities
-    .filter(([, ...names]) => matchName(names.slice(0, 4), normalized)).slice(0, 4);
+    .filter(([, bg, en, shortBg, shortEn]) => matchName([bg, en, shortBg, shortEn], normalized)).slice(0, 4);
   return [
-    ...[...matchingPrograms].map((title) => ({ title, href: programHref(title), group: programs })),
-    ...matchingUniversities.map(([slug, bg, en]) => ({
-      title: english ? en : bg, href: `${profiles}${slug}/`, group: universities,
+    ...[...matchingPrograms].map(({ title, universities: matches }) => ({
+      title,
+      href: programHref(title),
+      group: programs,
+      detail: matches.size === 1 ? oneUniversity : manyUniversities?.replace('{count}', String(matches.size)),
+    })),
+    ...matchingUniversities.map(([slug, bg, en, shortBg, shortEn, city]) => ({
+      title: english ? en : bg,
+      href: `${profiles}${slug}/`,
+      group: universities,
+      detail: [english ? shortEn : shortBg, cityName(city, language)].filter(Boolean).join(' · '),
     })),
     { title: all?.replace('{query}', query) ?? query, href: programHref(query) },
   ];
 }
 
-function renderOptions(list: HTMLUListElement, options: SearchOption[]): HTMLLIElement[] {
+function markMatchingText(element: HTMLElement, title: string, query: string): void {
+  const start = title.toLowerCase().indexOf(query.toLowerCase());
+  if (start < 0) {
+    element.textContent = title;
+    return;
+  }
+  const end = start + query.length;
+  const mark = document.createElement('mark');
+  mark.textContent = title.slice(start, end);
+  element.append(title.slice(0, start), mark, title.slice(end));
+}
+
+function renderOptions(list: HTMLUListElement, options: SearchOption[], query: string, noMatch: string): HTMLLIElement[] {
   list.replaceChildren();
+  if (options.length === 1) {
+    const message = document.createElement('li');
+    message.className = 'home-option-empty';
+    message.setAttribute('role', 'presentation');
+    message.textContent = noMatch;
+    list.append(message);
+  }
   return options.map((option, position) => {
     if (option.group && option.group !== options[position - 1]?.group) {
       const heading = document.createElement('li');
@@ -43,7 +81,17 @@ function renderOptions(list: HTMLUListElement, options: SearchOption[]): HTMLLIE
     item.id = `home-option-${position}`;
     item.setAttribute('role', 'option');
     item.setAttribute('aria-selected', 'false');
-    item.textContent = option.title;
+    if (!option.group) item.className = 'home-option-all';
+    const title = document.createElement('span');
+    if (option.group) markMatchingText(title, option.title, query);
+    else title.textContent = option.title;
+    item.append(title);
+    if (option.detail) {
+      const detail = document.createElement('span');
+      detail.className = 'home-option-detail';
+      detail.textContent = option.detail;
+      item.append(detail);
+    }
     item.addEventListener('pointerdown', (event) => {
       if (event.pointerType === 'mouse') event.preventDefault();
     });
@@ -91,7 +139,7 @@ export function initializeHomeSearch(form: HTMLFormElement): void {
       const index = await request;
       if (currentRevision !== revision || document.activeElement !== combobox) return;
       options = makeOptions(index, form, query);
-      optionElements = renderOptions(optionsList, options);
+      optionElements = renderOptions(optionsList, options, query, form.dataset.noMatch ?? '');
       optionsList.hidden = false;
       combobox.setAttribute('aria-expanded', 'true');
     } catch {

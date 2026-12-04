@@ -15,12 +15,12 @@ export function formatWeekdays(days: number[], language: Language): string {
   return sortedDays.map((day) => names[day]).join(', ');
 }
 
-export function formatDate(date: Date, language: Language): string {
+export function formatDate(date: Date, language: Language, compact = false): string {
   const locale = language === 'bg' ? 'bg-BG' : 'en-GB';
   return date.toLocaleDateString(locale, {
     day: 'numeric',
-    month: 'long',
-    year: 'numeric',
+    month: compact ? 'short' : 'long',
+    year: compact ? undefined : 'numeric',
     timeZone: 'UTC',
   });
 }

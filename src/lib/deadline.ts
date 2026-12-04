@@ -17,6 +17,10 @@ export function currentDateInSofia(at = new Date()): string {
   }).format(at);
 }
 
+export function daysUntilDeadline(date: string, currentDate: string): number {
+  return Math.round((Date.parse(date) - Date.parse(currentDate)) / 86_400_000);
+}
+
 export function resolveApplicationDeadline(
   publishedDate: string,
   currentDate: string,

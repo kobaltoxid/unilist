@@ -4,20 +4,45 @@ import { translateMessage, type Language } from '../../i18n';
 
 interface Props { lang: Language }
 const { lang } = Astro.props;
+const advice = [
+  { icon: 'refresh', heading: 'footerSourcesTitle', body: 'footerSourcesAdvice' },
+  { icon: 'share', heading: 'footerFreeTitle', body: 'footerFreeAdvice' },
+  { icon: 'calendar', heading: 'footerReminderTitle', body: 'footerDeadlineAdvice' },
+] as const;
 ---
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-intro">
       <h2>{translateMessage(lang, 'beforeYouApply')}</h2>
-      <p>{translateMessage(lang, 'footer')}</p>
+      <p>{translateMessage(lang, 'footerIntro')}</p>
     </div>
-    <div class="footer-advice">
-      <Icon name="calendar" />
-      <p>{translateMessage(lang, 'footerDeadlineAdvice')}</p>
-    </div>
-    <div class="footer-advice">
-      <Icon name="check" />
-      <p>{translateMessage(lang, 'footerSourcesAdvice')}</p>
+    <details class="footer-more" open>
+      <summary>{translateMessage(lang, 'footerMore')}</summary>
+      <ul class="footer-points">
+        {advice.map(({ icon, heading, body }) => (
+          <li>
+            <Icon name={icon} />
+            <div class="footer-point-text">
+              <strong>{translateMessage(lang, heading)}</strong>
+              <span>{translateMessage(lang, body)}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </details>
+    <div class="footer-bottom">
+      <span>{translateMessage(lang, 'footer')}</span>
+      <span>{translateMessage(lang, 'footerLuck')}</span>
     </div>
   </div>
 </footer>
+
+<script>
+  const more = document.querySelector<HTMLDetailsElement>('.footer-more');
+  if (more) {
+    const phone = matchMedia('(max-width: 640px)');
+    const updateFooter = () => { more.open = !phone.matches; };
+    updateFooter();
+    phone.addEventListener('change', updateFooter);
+  }
+</script>

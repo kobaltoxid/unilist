@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Deadline from '../Deadline.astro';
-import { translateMessage, localizeText, cityName, localePath, typeLabel, completenessLabel, degreeLevelLabel, type Language } from '../../i18n';
+import { translateMessage, localizeText, cityName, localePath, typeLabel, degreeLevelLabel, type Language } from '../../i18n';
 import { getMainAdmissionDeadlines, resolveApplicationDeadline } from '../../lib/deadline';
 
 interface Props {
@@ -14,6 +14,8 @@ interface Props {
 const { university, language, order, currentDate } = Astro.props;
 const { data } = university;
 const { name, nameEn, city, shortName, shortNameEn, type, branches, branchCities, programs, completeness } = data;
+const fullName = language === 'en' ? nameEn : name;
+const abbreviation = language === 'en' ? shortNameEn : shortName;
 const searchableNames = [name, shortName, nameEn, shortNameEn].filter(Boolean).join(' ').toLowerCase();
 const branchNames = branches.map((branch) => localizeText(branch, language)).join(', ');
 const hasIntegratedMaster = programs.some((program) => program.degree === 'master-after-secondary');
@@ -30,20 +32,23 @@ const nearestDeadline = deadlines
 
 <a class="card" href={localePath(language, `/universities/${university.id}/`)} data-index={order} style={`--card-order: ${order}`}
   data-name={searchableNames} data-city={[city, ...(branchCities ?? [])].join(' ')} data-type={type}>
-  <h3>{language === 'en' ? nameEn : name}</h3>
-  <div class="meta">{cityName(city, language)}{branchNames && ` · ${translateMessage(language, 'branches')}: ${branchNames}`}</div>
+  <h3>{fullName}</h3>
+  <div class="card-location">
+    {abbreviation && <><strong>{abbreviation}</strong> · </>}
+    {cityName(city, language)} · {localizeText(typeLabel[type], language)}
+    {branchNames && <small class="meta">{translateMessage(language, 'branches')}: {branchNames}</small>}
+  </div>
   {deadlines.map((deadline) => (
     <div class="card-deadline" hidden={deadline !== nearestDeadline}>
       {localizeText(deadline.label, language) || (deadline.level === 'bachelor' && hasIntegratedMaster
         ? translateMessage(language, 'deadlineAfterSecondary')
         : localizeText(degreeLevelLabel[deadline.level], language))}
-      {' · '}<Deadline date={deadline.date} lang={language} project={deadline.project} />
+      {' · '}<Deadline compact date={deadline.date} lang={language} project={deadline.project} />
     </div>
   ))}
   <span class="meta" data-no-deadline hidden={Boolean(nearestDeadline)}>{translateMessage(language, 'deadlineUnknown')}</span>
   <div class="tags">
-    <span class="tag">{localizeText(typeLabel[type], language)}</span>
     <span class="tag">{programs.length} {translateMessage(language, 'programsCount')}</span>
-    <span class="tag">{localizeText(completenessLabel[completeness], language)}</span>
+    {completeness !== 'complete' && <span class="meta">{translateMessage(language, 'partialData')}</span>}
   </div>
 </a>

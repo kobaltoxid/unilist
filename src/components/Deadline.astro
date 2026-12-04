@@ -1,19 +1,31 @@
 ---
 import { translateMessage, formatDate, type Language } from '../i18n';
 import { resolveApplicationDeadline, currentDateInSofia } from '../lib/deadline';
+import { deadlineStatus } from '../lib/deadline-presentation';
 
-interface Props { date: string; lang: Language; project: boolean }
-const { date, lang, project } = Astro.props;
+interface Props { date: string; lang: Language; project: boolean; compact?: boolean }
+const { date, lang, project, compact = false } = Astro.props;
 
-const next = resolveApplicationDeadline(date, currentDateInSofia(), project);
-const estimate = translateMessage(lang, 'deadlineEstimate', { date: formatDate(new Date(`${date}T00:00:00Z`), lang) });
-const status = next.estimated ? estimate : next.past ? translateMessage(lang, 'deadlinePast') : translateMessage(lang, 'deadlineOfficial');
+const today = currentDateInSofia();
+const next = resolveApplicationDeadline(date, today, project);
+const publishedDate = formatDate(new Date(`${date}T00:00:00Z`), lang);
+const estimate = translateMessage(lang, 'deadlineEstimate', { date: publishedDate });
+const labels = {
+  official: translateMessage(lang, 'deadlineOfficial'),
+  estimate: translateMessage(lang, 'deadlineEstimateShort', { date: publishedDate }),
+  past: translateMessage(lang, 'deadlinePast'),
+  closesToday: translateMessage(lang, 'deadlineClosesToday'),
+  closesTomorrow: translateMessage(lang, 'deadlineClosesTomorrow'),
+  closesIn: translateMessage(lang, 'deadlineClosesIn', { count: '{count}' }),
+};
+const status = deadlineStatus(next, today, labels);
+const template = compact ? '{date}' : translateMessage(lang, 'applyBy', { date: '{date}' });
+const formattedDate = formatDate(new Date(`${next.date}T00:00:00Z`), lang, compact);
 ---
-<span class:list={['deadline', { estimated: next.estimated, past: next.past }]}
+<span class:list={['deadline', { estimated: next.estimated, past: next.past, 'deadline-compact': compact }]}
   data-deadline={date} data-next={next.past ? undefined : next.date} data-lang={lang} data-project={String(project)}
-  data-template={translateMessage(lang, 'applyBy', { date: '{date}' })}
-  data-official={translateMessage(lang, 'deadlineOfficial')}
-  data-estimate={estimate} data-past={translateMessage(lang, 'deadlinePast')}>
-  <time class="deadline-date" datetime={next.date}>{translateMessage(lang, 'applyBy', { date: formatDate(new Date(`${next.date}T00:00:00Z`), lang) })}</time>
-  <span class="deadline-note">({status})</span>
+  data-compact={compact ? '' : undefined} data-template={template}
+  data-estimate={estimate} data-status-labels={JSON.stringify(labels)}>
+  <time class="deadline-date" datetime={next.date}>{template.replace('{date}', formattedDate)}</time>
+  <span class="deadline-note deadline-badge" data-tone={status.tone}>{status.label}</span>
 </span>

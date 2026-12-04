@@ -16,6 +16,7 @@ import { admissionLevels, currentDateInSofia, getAdmissionTrackDeadlines, getMai
 interface Props { u: CollectionEntry<'universities'>; lang: Language }
 const { u, lang } = Astro.props;
 const university = u.data;
+const abbreviation = lang === 'bg' ? university.shortName : university.shortNameEn;
 const name = lang === 'en' ? university.nameEn : university.name;
 const verified = formatDate(new Date(university.lastVerified + 'T00:00:00Z'), lang);
 const hasIntegratedMaster = university.programs.some((program) => program.degree === 'master-after-secondary');
@@ -76,11 +77,11 @@ const structuredData = [
 ];
 ---
 <Base title={translateMessage(lang, 'universityPageTitle', { name })} description={pageDescription} lang={lang} structuredData={structuredData}>
-  <article data-pagefind-body>
+  <article class="university-profile" data-pagefind-body>
     <nav class="uni-crumbs" aria-label={lang === 'bg' ? 'Път до страницата' : 'Breadcrumb'} data-pagefind-ignore>
       <a href={localePath(lang, '/')}>{translateMessage(lang, 'navUniversities')}</a>
       <span aria-hidden="true">›</span>
-      <span aria-current="page">{name}</span>
+      <span aria-current="page">{abbreviation || name}</span>
     </nav>
     <header class="university-head">
       <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
@@ -90,7 +91,7 @@ const structuredData = [
         <span class="fact-label">{translateMessage(lang, 'nextDeadline')}</span>
         {mainDeadlines.map((deadline) => (
           <div class="fact-deadline" hidden={deadline.level !== nextDeadline?.level}>
-            <Deadline date={deadline.date} lang={lang} project={deadline.project} />
+            <Deadline compact date={deadline.date} lang={lang} project={deadline.project} />
           </div>
         ))}
         <span class="meta" data-no-main-deadline hidden={Boolean(nextDeadline)}>{translateMessage(lang, 'deadlineUnknown')}</span>
@@ -98,6 +99,7 @@ const structuredData = [
       <div class="uni-fact">
         <span class="fact-label">{translateMessage(lang, 'programsTitle')}</span>
         <strong>{university.programs.length}</strong>
+        <span class="meta">{university.programs.length} {translateMessage(lang, 'programsCount')}</span>
       </div>
       <div class="uni-fact">
         <span class="fact-label">{translateMessage(lang, 'university')}</span>
@@ -108,8 +110,10 @@ const structuredData = [
         {university.applyOnlineUrl && <a class="button uni-button" href={university.applyOnlineUrl} rel="noopener">
           {translateMessage(lang, 'applyOnline')} <Icon name="arrow" />
         </a>}
-        <a href={university.website} rel="noopener">{translateMessage(lang, 'officialSite')}</a>
-        {university.admissionsUrl && <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a>}
+        <div class="uni-links">
+          <a href={university.website} rel="noopener">{translateMessage(lang, 'officialSite')}</a>
+          {university.admissionsUrl && <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a>}
+        </div>
       </div>
     </section>
     <SectionNav lang={lang} sections={sections} />
@@ -122,25 +126,52 @@ const structuredData = [
 </Base>
 
 <style>
-  article[data-pagefind-body] { padding-top: var(--space-5); min-width: 0; }
+  .university-profile { padding-top: var(--space-5); min-width: 0; }
   .uni-crumbs { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; color: var(--muted); font-size: var(--text-sm); }
-  .university-head { margin: var(--space-3) 0 var(--space-5); }
-  .uni-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(15rem, 1.35fr); gap: 1px; margin: 1rem 0; overflow: hidden; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); }
-  .uni-fact, .uni-actions { background: var(--card); padding: 1rem; }
-  .uni-fact { display: grid; gap: .2rem; align-content: center; }
-  .uni-fact strong { font-size: 1.25rem; }
-  .fact-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; }
-  .uni-actions { display: flex; flex-wrap: wrap; align-content: center; gap: .6rem .8rem; }
-  .uni-actions a { font-size: .88rem; }
-  .uni-button { width: 100%; background: var(--red-700); color: var(--card); border: 0; }
-  .uni-button:hover { background: var(--flag-red); }
-  .fact-deadline :global(.deadline-note) { display: block; margin: 0; font-size: var(--text-sm); }
-  @media (max-width: 760px) {
-    .uni-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .uni-actions { grid-column: 1 / -1; }
+  .uni-crumbs a { padding-block: var(--space-2); font-weight: 600; }
+  .university-head { margin: var(--space-2) 0 0; }
+  .uni-facts {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; align-items: center; gap: var(--space-4);
+    margin-top: var(--space-5); padding: var(--space-4) var(--space-5);
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   }
-  @media (max-width: 420px) {
-    .uni-fact:first-child { grid-column: 1 / -1; }
+  .uni-fact, .uni-actions { display: grid; min-width: 0; }
+  .uni-fact { gap: 2px; }
+  .uni-fact strong, .fact-deadline :global(.deadline-date) { font-size: var(--text-md); font-weight: 800; font-variant-numeric: tabular-nums; }
+  .fact-label { color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
+  .fact-deadline :global(.deadline) { display: grid; justify-items: start; gap: 2px; }
+  .uni-actions { gap: var(--space-2); justify-items: end; }
+  .uni-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: var(--text-sm); }
+  .uni-button { background: var(--flag-red); color: var(--card); border-color: transparent; }
+  .uni-button:hover { background: var(--red-700); border-color: transparent; }
+  .university-profile :global(.section-nav) { margin: var(--space-4) 0 0; padding: var(--space-3) 0; gap: var(--space-2); }
+  .university-profile :global(.section-nav a) {
+    display: inline-flex; min-height: 44px; align-items: center; padding: var(--space-2) var(--space-4);
+    font-size: inherit; font-weight: 600;
+  }
+  .university-profile :global(.section-nav a[aria-current='location']) {
+    background: var(--green-900); border-color: var(--green-900); color: var(--card);
+  }
+  .university-profile :global(.section-nav a[aria-current='location'] .count) { background: rgb(255 255 255 / 18%); color: var(--card); }
+  .university-profile :global(.deadline-list) { margin-top: var(--space-3); gap: 0; }
+  .university-profile :global(.deadline-list > li) {
+    grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); gap: var(--space-2) var(--space-5);
+    padding-block: var(--space-3); border-top: 1px solid var(--line);
+  }
+  .university-profile :global(.deadline-list > li:first-child) { border-top: 0; }
+  .university-profile :global(.deadline-entry) { display: grid; justify-items: start; gap: var(--space-1); }
+  .university-profile :global(.deadline-entry .deadline) { display: grid; justify-items: start; }
+  @media (max-width: 1024px) {
+    .uni-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .uni-actions { grid-column: 1 / -1; justify-items: start; }
+  }
+  @media (max-width: 640px) {
+    .university-profile { padding-top: var(--space-3); }
+    .uni-facts { margin-top: var(--space-3); gap: var(--space-3); padding: var(--space-4); }
+    .uni-fact strong, .fact-deadline :global(.deadline-date) { font-size: 1rem; }
+    .uni-actions { justify-items: stretch; }
+    .university-profile :global(.section-nav) { margin-top: var(--space-2); padding: var(--space-2) 0; }
+    .university-profile :global(.deadline-list > li) { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-2); }
   }
 </style>
 

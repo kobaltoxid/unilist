@@ -11,8 +11,7 @@ const { lang, alternate } = Astro.props;
 const pathname = lang === 'en' ? Astro.url.pathname.replace(/^\/en/, '') || '/' : Astro.url.pathname;
 const navigation = [
   { href: '/', label: 'navUniversities', icon: 'universities', active: pathname === '/' || pathname.startsWith('/universities/') },
-  { href: '/programs/', label: 'navPrograms', icon: 'programs', active: pathname.startsWith('/programs') },
-  { href: '/search/', label: 'navSearch', icon: 'search', active: pathname.startsWith('/search') },
+  { href: '/programs/', label: 'navPrograms', icon: 'programs', active: pathname.startsWith('/programs') || pathname.startsWith('/search') },
 ] as const;
 const navigationLabel = translateMessage(lang, 'mainNavigation');
 ---
