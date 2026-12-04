@@ -16,10 +16,16 @@ const { university, slug, lang, tracks } = Astro.props;
     data-admissions-calendar data-calendar-slug={slug} data-calendar-university={lang === 'bg' ? university.name : university.nameEn}>
     <div class="deadline-heading">
       <h2>{translateMessage(lang, 'deadlinesTitle')}</h2>
-      <button class="button" type="button" data-calendar-download hidden>
-        <Icon name="calendar" />
-        {translateMessage(lang, 'addToCalendar')}
-      </button>
+      <div class="calendar-actions">
+        <label class="calendar-estimates" data-calendar-estimates-option hidden>
+          <input type="checkbox" />
+          {translateMessage(lang, 'calendarIncludeEstimates')}
+        </label>
+        <button class="button" type="button" data-calendar-download hidden>
+          <Icon name="calendar" />
+          {translateMessage(lang, 'addToCalendar')}
+        </button>
+      </div>
     </div>
     <p class="meta">{translateMessage(lang, 'deadlinesLead')}</p>
     <ul class="deadline-list">
@@ -41,7 +47,7 @@ const { university, slug, lang, tracks } = Astro.props;
                 <div class="deadline-entry" data-calendar-label={[label, round].filter(Boolean).join(' · ')}
                   data-calendar-note={note} data-calendar-source={source}>
                   {round && <>{round} · </>}
-                  <Deadline date={deadline.date} lang={lang} project={deadline.project} />
+                  <Deadline date={deadline.date} time={deadline.time} lang={lang} project={deadline.project} />
                   {source && <span class="meta"> · <a href={source}>{translateMessage(lang, 'deadlineSource')}</a></span>}
                   {note && <div class="meta">{note}</div>}
                 </div>
@@ -57,6 +63,10 @@ const { university, slug, lang, tracks } = Astro.props;
 <style>
   .deadline-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
   .deadline-heading h2 { margin: 0; }
+  .calendar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+  .calendar-estimates { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; font-size: var(--text-sm); }
+  .calendar-estimates input { width: 20px; height: 20px; accent-color: var(--brand); }
+  .calendar-actions .button:disabled { opacity: 0.55; cursor: not-allowed; }
 </style>
 
 <script>

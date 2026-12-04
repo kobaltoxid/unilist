@@ -64,6 +64,14 @@ main.wrap { flex: 1; min-width: 0; padding-bottom: var(--space-8); }
 }
 .filters input { flex: 1 1 260px; }
 .filters select { min-width: 0; max-width: 100%; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.filter-chip {
+  display: inline-flex; align-items: center; gap: var(--space-2); min-height: 36px; padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--brand); border-radius: var(--pill); background: var(--brand-soft); color: var(--brand);
+  font: inherit; font-size: var(--text-sm); font-weight: 700; cursor: pointer;
+}
+.filter-chip:hover { background: var(--card); }
+.filter-chip > span { font-size: 1.1em; line-height: 1; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--space-4); }
 .card {
@@ -112,7 +120,7 @@ th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
 .deadline-date { font-weight: 700; font-variant-numeric: tabular-nums; }
 .deadline.past .deadline-date { color: var(--muted); }
 .deadline-badge {
-  display: inline-block; max-width: 100%; padding: 2px var(--space-3); border-radius: var(--pill);
+  display: inline-block; max-width: 100%; overflow-wrap: anywhere; padding: 2px var(--space-3); border-radius: var(--pill);
   font-size: 0.8125rem; font-weight: 700; color: var(--muted); background: var(--bg);
 }
 .deadline-badge[data-tone='official'] { color: var(--brand); background: var(--brand-soft); }

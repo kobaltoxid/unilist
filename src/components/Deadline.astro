@@ -3,8 +3,8 @@ import { translateMessage, formatDate, type Language } from '../i18n';
 import { resolveApplicationDeadline, currentDateInSofia } from '../lib/deadline';
 import { deadlineStatus } from '../lib/deadline-presentation';
 
-interface Props { date: string; lang: Language; project: boolean; compact?: boolean }
-const { date, lang, project, compact = false } = Astro.props;
+interface Props { date: string; time?: string; lang: Language; project: boolean; compact?: boolean }
+const { date, time, lang, project, compact = false } = Astro.props;
 
 const today = currentDateInSofia();
 const next = resolveApplicationDeadline(date, today, project);
@@ -20,10 +20,12 @@ const labels = {
 };
 const status = deadlineStatus(next, today, labels);
 const template = compact ? '{date}' : translateMessage(lang, 'applyBy', { date: '{date}' });
-const formattedDate = formatDate(new Date(`${next.date}T00:00:00Z`), lang, compact);
+const timeTemplate = time ? translateMessage(lang, 'deadlineAtTime', { date: '{date}', time }) : undefined;
+const formattedDay = formatDate(new Date(`${next.date}T00:00:00Z`), lang, compact);
+const formattedDate = timeTemplate && !next.estimated ? timeTemplate.replace('{date}', formattedDay) : formattedDay;
 ---
 <span class:list={['deadline', { estimated: next.estimated, past: next.past, 'deadline-compact': compact }]}
-  data-deadline={date} data-next={next.past ? undefined : next.date} data-lang={lang} data-project={String(project)}
+  data-deadline={date} data-time={time} data-time-template={timeTemplate} data-next={next.past ? undefined : next.date} data-lang={lang} data-project={String(project)}
   data-compact={compact ? '' : undefined} data-template={template}
   data-estimate={estimate} data-status-labels={JSON.stringify(labels)}>
   <time class="deadline-date" datetime={next.date}>{template.replace('{date}', formattedDate)}</time>

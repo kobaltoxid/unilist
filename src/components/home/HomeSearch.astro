@@ -43,9 +43,12 @@ const searchLabel = translateMessage(lang, 'homeSearchLabel');
       ))}
     </p>
   )}
-  <a class="home-english" href={localePath(lang, '/programs/?language=en')}>
-    {translateMessage(lang, 'englishPrograms')} <Icon name="arrow" />
-  </a>
+  <div class="home-shortcuts">
+    <a class="home-english" href="#directory">{translateMessage(lang, 'browseUniversities')} <Icon name="arrow" /></a>
+    <a class="home-english" href={localePath(lang, '/programs/?language=en')}>
+      {translateMessage(lang, 'englishPrograms')} <Icon name="arrow" />
+    </a>
+  </div>
 </div>
 
 <script>

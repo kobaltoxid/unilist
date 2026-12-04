@@ -36,11 +36,17 @@ const cityKeys = [...new Set(programGroups.flatMap((group) => group.offers.flatM
 const presentDegrees = degrees.filter((degree) => programGroups.some((group) => group.offers.some((offer) => offer.program.degree === degree)));
 const programCount = universities.reduce((total, university) => total + university.data.programs.length, 0);
 const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in English';
+const nameField = lang === 'en' ? 'nameEn' : 'name';
+const sortedUniversities = [...universities].sort((first, second) =>
+  first.data[nameField].localeCompare(second.data[nameField], lang));
+const completeCount = universities.filter((university) => university.data.completeness === 'complete').length;
+const UNIVERSITY_MATCH_LIMIT = 6;
 ---
 
 <Base title={translateMessage(lang, 'programsPageTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
   <h1>{translateMessage(lang, 'findPrograms')}</h1>
   <p class="lead">{translateMessage(lang, 'groupedProgramsLead')}</p>
+  <p class="meta catalog-coverage">{translateMessage(lang, 'catalogCoverage', { complete: completeCount, total: universities.length })}</p>
   <div class="filters program-filters">
     <label class="field field-grow">
       <span>{translateMessage(lang, 'searchProgramOrUniversity')}</span>
@@ -57,9 +63,38 @@ const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in Engl
   </div>
   <div class="filter-meta">
     <p class="meta" id="program-summary" data-template={translateMessage(lang, 'searchProgramResults')} aria-live="polite">{translateMessage(lang, 'searchProgramResults', { programs: programGroups.length, offers: programCount })}</p>
+    <div class="filter-chips" id="program-chips" role="group" aria-label={translateMessage(lang, 'activeFilters')}
+      data-remove-label={translateMessage(lang, 'removeFilter', { filter: '{filter}' })} hidden></div>
     <button type="button" class="button" id="program-clear" hidden>{translateMessage(lang, 'clearFilters')}</button>
     <a class="full-search-link" href={localePath(lang, '/search/?scope=all')}>{translateMessage(lang, 'searchAllContent')}</a>
   </div>
+  <section class="university-matches" id="university-matches" aria-labelledby="university-matches-title" hidden
+    data-limit={UNIVERSITY_MATCH_LIMIT} data-directory={localePath(lang, '/')}
+    data-all-template={translateMessage(lang, 'showAllUniversities', { count: '{count}' })}>
+    <h2 class="results-heading" id="university-matches-title">
+      {translateMessage(lang, 'navUniversities')} <span class="count" id="university-match-count"></span>
+    </h2>
+    <ul class="university-match-list">
+      {sortedUniversities.map((university) => {
+        const { data } = university;
+        const universityName = lang === 'en' ? data.nameEn : data.name;
+        const shortName = lang === 'en' ? data.shortNameEn : data.shortName;
+        return (
+          <li hidden data-names={[data.name, data.nameEn, data.shortName, data.shortNameEn].filter(Boolean).join('|').toLocaleLowerCase()}
+            data-cities={[data.city, ...(data.branchCities ?? [])].join(',')}
+            data-degrees={[...new Set(data.programs.map((program) => program.degree))].join(',')}
+            data-languages={[...new Set(data.programs.map((program) => program.language))].join(',')}>
+            <a href={localePath(lang, `/universities/${university.id}/`)}>{universityName}</a>
+            <span class="meta">
+              {[shortName, cityName(data.city, lang), `${data.programs.length} ${translateMessage(lang, 'programsCount')}`].filter(Boolean).join(' · ')}
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+    <a class="university-match-all" id="university-match-all" hidden></a>
+  </section>
+  <h2 class="results-heading" id="program-results-title" hidden>{translateMessage(lang, 'searchScopePrograms')}</h2>
   <div class="program-directory">
     <ol class="search-results" id="rows">
       {programGroups.map(({ name, offers }) => (
@@ -100,6 +135,9 @@ const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in Engl
       moreButton: document.getElementById('program-more')!,
       filterMore: document.querySelector<HTMLDetailsElement>('[data-fold-on-phone]')!,
       activeCount: document.getElementById('program-active')!,
+      chips: document.getElementById('program-chips')!,
+      universityMatches: document.getElementById('university-matches')!,
+      programHeading: document.getElementById('program-results-title')!,
     });
   </script>
 </Base>
@@ -118,6 +156,19 @@ const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in Engl
   }
   .filter-meta p { margin: 0; }
   .full-search-link { margin-left: auto; font-size: var(--text-sm); }
+  .catalog-coverage { max-width: 70ch; margin: var(--space-2) 0 0; }
+  .results-heading { display: flex; align-items: baseline; gap: var(--space-2); margin: var(--space-4) 0 var(--space-3); font-size: var(--text-md); }
+  .university-matches { margin-bottom: var(--space-5); }
+  .university-match-list {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: var(--space-2);
+    margin: 0; padding: 0; list-style: none;
+  }
+  .university-match-list li {
+    display: grid; gap: 2px; padding: var(--space-3) var(--space-4);
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .university-match-list a { font-weight: 700; }
+  .university-match-all { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--space-2); font-weight: 700; }
   .program-directory .search-results { gap: var(--space-3); }
   .program-directory .result-group { padding: var(--space-4) var(--space-5); }
   .program-directory .result-title { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; margin: 0; }

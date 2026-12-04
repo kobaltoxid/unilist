@@ -7,14 +7,16 @@ function collectUpcomingEvents(section: HTMLElement) {
     const deadline = entry.querySelector<HTMLElement>('[data-next]');
     const date = deadline?.dataset.next;
     if (!deadline || !date) return [];
+    const estimated = deadline.classList.contains('estimated');
     const scope = entry.dataset.calendarLabel;
-    const estimate = deadline.classList.contains('estimated') ? deadline.dataset.estimate : undefined;
     const note = entry.dataset.calendarNote;
     const source = entry.dataset.calendarSource;
     return [{
       id: `${slug}-${date}-${index + 1}`,
       date,
-      summary: [university, scope, estimate].filter(Boolean).join(' · '),
+      time: estimated ? undefined : deadline.dataset.time,
+      estimated,
+      summary: [university, scope, estimated ? deadline.dataset.estimate : undefined].filter(Boolean).join(' · '),
       description: [note, source].filter(Boolean).join('\n'),
     }];
   });
@@ -33,12 +35,22 @@ function downloadCalendar(content: string, slug: string): void {
 
 export function initializeAdmissionsCalendar(section: HTMLElement): void {
   const button = section.querySelector<HTMLButtonElement>('[data-calendar-download]');
+  const estimatesOption = section.querySelector<HTMLElement>('[data-calendar-estimates-option]');
+  const estimatesCheckbox = estimatesOption?.querySelector<HTMLInputElement>('input');
   if (!button) return;
-  const refresh = () => { button.hidden = collectUpcomingEvents(section).length === 0; };
+  const selectedEvents = () => collectUpcomingEvents(section)
+    .filter((event) => !event.estimated || estimatesCheckbox?.checked);
+  const refresh = () => {
+    const events = collectUpcomingEvents(section);
+    button.hidden = events.length === 0;
+    if (estimatesOption) estimatesOption.hidden = !events.some((event) => event.estimated);
+    button.disabled = selectedEvents().length === 0;
+  };
   refresh();
   document.addEventListener('deadlines-updated', refresh);
+  estimatesCheckbox?.addEventListener('change', refresh);
   button.addEventListener('click', () => {
-    const events = collectUpcomingEvents(section);
+    const events = selectedEvents();
     if (events.length) downloadCalendar(createAdmissionsCalendar(events), section.dataset.calendarSlug ?? 'unilist');
   });
 }

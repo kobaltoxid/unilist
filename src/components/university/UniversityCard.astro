@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import Deadline from '../Deadline.astro';
 import { translateMessage, localizeText, cityName, localePath, typeLabel, degreeLevelLabel, type Language } from '../../i18n';
-import { getMainAdmissionDeadlines, resolveApplicationDeadline } from '../../lib/deadline';
+import { getMainAdmissionDeadlines, resolveApplicationDeadline, selectLeadDeadline } from '../../lib/deadline';
 
 interface Props {
   university: CollectionEntry<'universities'>;
@@ -24,10 +24,7 @@ const deadlines = getMainAdmissionDeadlines(data.admission).map((deadline) => ({
   ...deadline,
   next: resolveApplicationDeadline(deadline.date, currentDate, deadline.project),
 }));
-const nearestDeadline = deadlines
-  .filter(({ next }) => !next.past)
-  .sort((first, second) => first.next.date.localeCompare(second.next.date) ||
-    Number(first.next.estimated) - Number(second.next.estimated))[0];
+const leadDeadline = selectLeadDeadline(deadlines);
 ---
 
 <a class="card" href={localePath(language, `/universities/${university.id}/`)} data-index={order} style={`--card-order: ${order}`}
@@ -38,15 +35,16 @@ const nearestDeadline = deadlines
     {cityName(city, language)} · {localizeText(typeLabel[type], language)}
     {branchNames && <small class="meta">{translateMessage(language, 'branches')}: {branchNames}</small>}
   </div>
+  <span class="card-unconfirmed" data-unconfirmed hidden={!leadDeadline?.next.estimated}>{translateMessage(language, 'deadlineNotConfirmed')}</span>
   {deadlines.map((deadline) => (
-    <div class="card-deadline" hidden={deadline !== nearestDeadline}>
+    <div class="card-deadline" hidden={deadline !== leadDeadline}>
       {localizeText(deadline.label, language) || (deadline.level === 'bachelor' && hasIntegratedMaster
         ? translateMessage(language, 'deadlineAfterSecondary')
         : localizeText(degreeLevelLabel[deadline.level], language))}
-      {' · '}<Deadline compact date={deadline.date} lang={language} project={deadline.project} />
+      {' · '}<Deadline compact date={deadline.date} time={deadline.time} lang={language} project={deadline.project} />
     </div>
   ))}
-  <span class="meta" data-no-deadline hidden={Boolean(nearestDeadline)}>{translateMessage(language, 'deadlineUnknown')}</span>
+  <span class="meta" data-no-deadline hidden={Boolean(leadDeadline)}>{translateMessage(language, 'deadlineUnknown')}</span>
   <div class="tags">
     <span class="tag">{programs.length} {translateMessage(language, 'programsCount')}</span>
     {completeness !== 'complete' && <span class="meta">{translateMessage(language, 'partialData')}</span>}

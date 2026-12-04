@@ -44,6 +44,8 @@ const program = z.object({
 
 const deadline = z.object({
   date: isoDate,
+  // Official cutoff time in Europe/Sofia, when the university publishes one.
+  time: time.optional(),
   label: text.optional(),
   note: text.optional(),
   sourceUrl: z.url().optional(),

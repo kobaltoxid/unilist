@@ -11,14 +11,14 @@ import SectionNav from '../components/university/SectionNav.astro';
 import SourcesSection from '../components/university/SourcesSection.astro';
 import UniversityHeader from '../components/university/UniversityHeader.astro';
 import { translateMessage, localizeText, degreeLevelLabel, formatDate, cityName, localePath, typeLabel, type Language } from '../i18n';
-import { admissionLevels, currentDateInSofia, getAdmissionTrackDeadlines, getMainAdmissionDeadlines, resolveApplicationDeadline } from '../lib/deadline';
+import { admissionLevels, currentDateInSofia, getAdmissionTrackDeadlines, getMainAdmissionDeadlines, resolveApplicationDeadline, selectLeadDeadline } from '../lib/deadline';
 
 interface Props { u: CollectionEntry<'universities'>; lang: Language }
 const { u, lang } = Astro.props;
 const university = u.data;
 const abbreviation = lang === 'bg' ? university.shortName : university.shortNameEn;
 const name = lang === 'en' ? university.nameEn : university.name;
-const verified = formatDate(new Date(university.lastVerified + 'T00:00:00Z'), lang);
+const verified = formatDate(university.lastVerified, lang);
 const hasIntegratedMaster = university.programs.some((program) => program.degree === 'master-after-secondary');
 
 const tracks = admissionLevels.flatMap((level) => {
@@ -30,12 +30,14 @@ const tracks = admissionLevels.flatMap((level) => {
 });
 const today = currentDateInSofia();
 const mainDeadlines = getMainAdmissionDeadlines(university.admission);
-const nextDeadline = mainDeadlines.map((deadline) => ({
+const leadDeadline = selectLeadDeadline(mainDeadlines.map((deadline) => ({
   ...deadline,
   next: resolveApplicationDeadline(deadline.date, today, deadline.project),
-})).filter(({ next }) => !next.past).sort((first, second) =>
-  first.next.date.localeCompare(second.next.date) || Number(first.next.estimated) - Number(second.next.estimated),
-)[0];
+})));
+const leadIsEstimate = Boolean(leadDeadline?.next.estimated);
+const admissionAction = university.applyOnlineUrl
+  ? { href: university.applyOnlineUrl, label: translateMessage(lang, 'applyOnline') }
+  : university.admissionsUrl ? { href: university.admissionsUrl, label: translateMessage(lang, 'admissionsSite') } : undefined;
 
 const sections = [
   ...(tracks.length > 0 ? [{ id: 'application-deadlines', label: 'sectionDeadlines' as const }] : []),
@@ -88,13 +90,18 @@ const structuredData = [
     </header>
     <section class="uni-facts" aria-label={name} data-pagefind-ignore>
       <div class="uni-fact" data-main-deadlines>
-        <span class="fact-label">{translateMessage(lang, 'nextDeadline')}</span>
-        {mainDeadlines.map((deadline) => (
-          <div class="fact-deadline" hidden={deadline.level !== nextDeadline?.level}>
-            <Deadline compact date={deadline.date} lang={lang} project={deadline.project} />
-          </div>
-        ))}
-        <span class="meta" data-no-main-deadline hidden={Boolean(nextDeadline)}>{translateMessage(lang, 'deadlineUnknown')}</span>
+        <span class="fact-label" data-confirmed-label hidden={leadIsEstimate}>{translateMessage(lang, 'nextConfirmedDeadline')}</span>
+        <strong class="fact-unconfirmed" data-unconfirmed-label hidden={!leadIsEstimate}>{translateMessage(lang, 'deadlineNotConfirmed')}</strong>
+        {mainDeadlines.map((deadline) => {
+          const source = deadline.sourceUrl ?? university.admission?.[deadline.level]?.url ?? university.admissionsUrl;
+          return (
+            <div class="fact-deadline" hidden={deadline.level !== leadDeadline?.level}>
+              <Deadline compact date={deadline.date} time={deadline.time} lang={lang} project={deadline.project} />
+              {source && <a class="fact-source" href={source} rel="noopener">{translateMessage(lang, 'deadlineSource')}</a>}
+            </div>
+          );
+        })}
+        <span class="meta" data-no-main-deadline hidden={Boolean(leadDeadline)}>{translateMessage(lang, 'deadlineUnknown')}</span>
       </div>
       <div class="uni-fact">
         <span class="fact-label">{translateMessage(lang, 'programsTitle')}</span>
@@ -107,12 +114,13 @@ const structuredData = [
         <span class="meta">{cityName(university.city, lang)}</span>
       </div>
       <div class="uni-actions">
-        {university.applyOnlineUrl && <a class="button uni-button" href={university.applyOnlineUrl} rel="noopener">
-          {translateMessage(lang, 'applyOnline')} <Icon name="arrow" />
+        {admissionAction && <a class="button uni-button" href={admissionAction.href} rel="noopener">
+          {admissionAction.label} <Icon name="arrow" />
         </a>}
         <div class="uni-links">
           <a href={university.website} rel="noopener">{translateMessage(lang, 'officialSite')}</a>
-          {university.admissionsUrl && <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a>}
+          {university.applyOnlineUrl && university.admissionsUrl &&
+            <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a>}
         </div>
       </div>
     </section>
@@ -139,7 +147,11 @@ const structuredData = [
   .uni-fact { gap: 2px; }
   .uni-fact strong, .fact-deadline :global(.deadline-date) { font-size: var(--text-md); font-weight: 800; font-variant-numeric: tabular-nums; }
   .fact-label { color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
-  .fact-deadline :global(.deadline) { display: grid; justify-items: start; gap: 2px; }
+  .fact-deadline { display: grid; justify-items: start; gap: 2px; min-width: 0; }
+  .fact-deadline :global(.deadline) { display: grid; justify-items: start; gap: 2px; max-width: 100%; }
+  .fact-deadline:has(:global(.deadline.estimated)) :global(.deadline-date) { color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
+  .fact-unconfirmed { font-size: var(--text-md); font-weight: 800; }
+  .fact-source { font-size: var(--text-sm); }
   .uni-actions { gap: var(--space-2); justify-items: end; }
   .uni-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: var(--text-sm); }
   .uni-button { background: var(--flag-red); color: var(--card); border-color: transparent; }
@@ -176,17 +188,18 @@ const structuredData = [
 </style>
 
 <script>
+  import { findLeadDeadlineElement } from '../browser/application-deadlines';
+
   function updateMainDeadline(): void {
     const facts = document.querySelector<HTMLElement>('[data-main-deadlines]');
     if (!facts) return;
-    const entries = [...facts.querySelectorAll<HTMLElement>('.fact-deadline')];
-    const nearest = entries.flatMap((entry) => {
-      const deadline = entry.querySelector<HTMLElement>('[data-next]');
-      return deadline?.dataset.next ? [{ entry, date: deadline.dataset.next, estimated: deadline.classList.contains('estimated') }] : [];
-    }).sort((first, second) => first.date.localeCompare(second.date) || Number(first.estimated) - Number(second.estimated))[0];
-    entries.forEach((entry) => { entry.hidden = entry !== nearest?.entry; });
+    const lead = findLeadDeadlineElement([...facts.querySelectorAll<HTMLElement>('[data-deadline]')]);
+    facts.querySelectorAll<HTMLElement>('.fact-deadline').forEach((entry) => { entry.hidden = !lead || !entry.contains(lead); });
+    const estimated = Boolean(lead?.classList.contains('estimated'));
+    facts.querySelector<HTMLElement>('[data-confirmed-label]')!.hidden = estimated;
+    facts.querySelector<HTMLElement>('[data-unconfirmed-label]')!.hidden = !estimated;
     const empty = facts.querySelector<HTMLElement>('[data-no-main-deadline]');
-    if (empty) empty.hidden = Boolean(nearest);
+    if (empty) empty.hidden = Boolean(lead);
   }
 
   updateMainDeadline();

@@ -48,19 +48,19 @@ const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
     </div>
   </section>
   <UpcomingDeadlines universities={universities} lang={lang} today={today} />
-  <section class="home-directory" aria-labelledby="directory-title">
+  <section class="home-directory" id="directory" aria-labelledby="directory-title">
     <h2 id="directory-title">{translateMessage(lang, 'directoryTitle')}</h2>
     <div class="filters directory-filters">
+      <label class="directory-city">
+        <span>{translateMessage(lang, 'colCity')}</span>
+        <select id="dir-city">
+          <option value="">{translateMessage(lang, 'allCities')}</option>
+          {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
+        </select>
+      </label>
       <details class="directory-options filter-more" open data-fold-on-phone>
         <summary>{translateMessage(lang, 'filters')} <span class="count" id="directory-active" hidden></span></summary>
         <div class="directory-selects filter-more-body">
-          <label>
-            <span>{translateMessage(lang, 'colCity')}</span>
-            <select id="dir-city">
-              <option value="">{translateMessage(lang, 'allCities')}</option>
-              {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
-            </select>
-          </label>
           <div class="directory-type">
             <span>{translateMessage(lang, 'institutionType')}</span>
             <div class="segmented" role="group" aria-label={translateMessage(lang, 'institutionType')}>
@@ -88,6 +88,8 @@ const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
         data-template={translateMessage(lang, 'directoryCount', { count: '{count}', total: '{total}' })}>
         {translateMessage(lang, 'directoryCount', { count: universities.length, total: universities.length })}
       </p>
+      <div class="filter-chips" id="directory-chips" role="group" aria-label={translateMessage(lang, 'activeFilters')}
+        data-remove-label={translateMessage(lang, 'removeFilter', { filter: '{filter}' })} hidden></div>
       <button type="button" class="button" id="directory-clear" hidden>{translateMessage(lang, 'clearFilters')}</button>
     </div>
     <div class="grid" id="list">
@@ -111,6 +113,7 @@ const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
       emptyState: document.getElementById('empty')!,
       count: document.getElementById('directory-count')!,
       activeCount: document.getElementById('directory-active')!,
+      chips: document.getElementById('directory-chips')!,
       options: document.querySelector<HTMLDetailsElement>('.directory-options')!,
       clearButton: document.querySelector<HTMLButtonElement>('#directory-clear')!,
       moreButton: document.getElementById('directory-more') as HTMLButtonElement,

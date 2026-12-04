@@ -1,3 +1,5 @@
+import { renderFilterChips, type FilterChip } from './filter-chips';
+
 type ProgramDirectoryElements = {
   queryInput: HTMLInputElement;
   degreeSelect: HTMLSelectElement;
@@ -11,6 +13,9 @@ type ProgramDirectoryElements = {
   moreButton: HTMLButtonElement;
   filterMore: HTMLDetailsElement;
   activeCount: HTMLElement;
+  chips: HTMLElement;
+  universityMatches: HTMLElement;
+  programHeading: HTMLElement;
 };
 
 type ProgramFilters = {
@@ -33,9 +38,12 @@ export function initializeProgramDirectory(elements: ProgramDirectoryElements): 
   const syncFilterDisclosure = () => { elements.filterMore.open = !phoneMedia.matches; };
   syncFilterDisclosure();
   phoneMedia.addEventListener('change', syncFilterDisclosure);
-  let pageLimit = PAGE_SIZE;
+  let pageLimit = Math.max(PAGE_SIZE, Number(history.state?.programLimit) || 0);
 
-  const filterPrograms = () => applyProgramFilters(elements, pageLimit);
+  const filterPrograms = () => {
+    applyProgramFilters(elements, pageLimit);
+    renderFilterChips(elements.chips, describeActiveFilters(elements, resetPagination), queryInput);
+  };
   const resetPagination = () => {
     pageLimit = PAGE_SIZE;
     filterPrograms();
@@ -55,14 +63,30 @@ export function initializeProgramDirectory(elements: ProgramDirectoryElements): 
   filterPrograms();
 }
 
-function saveProgramFilters(elements: ProgramDirectoryElements): void {
+function describeActiveFilters(elements: ProgramDirectoryElements, refresh: () => void): FilterChip[] {
+  const { degreeSelect, citySelect, languageCheckbox } = elements;
+  const chips: FilterChip[] = [];
+  if (degreeSelect.value) {
+    chips.push({ label: degreeSelect.selectedOptions[0].text, remove: () => { degreeSelect.value = ''; refresh(); } });
+  }
+  if (citySelect.value) {
+    chips.push({ label: citySelect.selectedOptions[0].text, remove: () => { citySelect.value = ''; refresh(); } });
+  }
+  if (languageCheckbox.checked) {
+    const label = languageCheckbox.closest('label')?.textContent?.trim() ?? '';
+    chips.push({ label, remove: () => { languageCheckbox.checked = false; refresh(); } });
+  }
+  return chips;
+}
+
+function saveProgramFilters(elements: ProgramDirectoryElements, pageLimit: number): void {
   const params = new URLSearchParams();
   if (elements.queryInput.value.trim()) params.set('q', elements.queryInput.value.trim());
   if (elements.degreeSelect.value) params.set('degree', elements.degreeSelect.value);
   if (elements.citySelect.value) params.set('city', elements.citySelect.value);
   if (elements.languageCheckbox.checked) params.set('language', 'en');
   const search = params.size ? `?${params}` : '';
-  if (location.search !== search) history.replaceState(null, '', location.pathname + search + location.hash);
+  history.replaceState({ ...history.state, programLimit: pageLimit }, '', location.pathname + search + location.hash);
 }
 
 function countMatchingOffers(group: HTMLElement, filters: ProgramFilters): number {
@@ -78,12 +102,15 @@ function countMatchingOffers(group: HTMLElement, filters: ProgramFilters): numbe
   return matching;
 }
 
-function scoreProgramName(group: HTMLElement, query: string): number {
+function scoreNames(names: string[], query: string): number {
   if (!query) return 0;
-  const names = [group.dataset.nameBg ?? '', group.dataset.nameEn ?? ''].map((name) => name.toLowerCase());
   if (names.includes(query)) return 3;
   if (names.some((name) => name.startsWith(query))) return 2;
   return Number(names.some((name) => name.includes(query)));
+}
+
+function scoreProgramName(group: HTMLElement, query: string): number {
+  return scoreNames([group.dataset.nameBg ?? '', group.dataset.nameEn ?? ''].map((name) => name.toLowerCase()), query);
 }
 
 function showMatchingGroups(elements: ProgramDirectoryElements, filters: ProgramFilters, limit: number) {
@@ -104,6 +131,34 @@ function showMatchingGroups(elements: ProgramDirectoryElements, filters: Program
   return { groups: matched.length, offers };
 }
 
+function showMatchingUniversities({ universityMatches }: ProgramDirectoryElements, filters: ProgramFilters): number {
+  const list = universityMatches.querySelector<HTMLElement>('.university-match-list')!;
+  const items = [...list.querySelectorAll<HTMLElement>(':scope > li')];
+  const matched = filters.searchTerm
+    ? items.flatMap((item) => {
+      const score = scoreNames((item.dataset.names ?? '').split('|'), filters.searchTerm);
+      return score > 0 && matchesUniversityOffer(item, filters) ? [{ item, score }] : [];
+    }).sort((first, second) => second.score - first.score)
+    : [];
+  const limit = Number(universityMatches.dataset.limit) || matched.length;
+  const displayed = matched.slice(0, limit).map(({ item }) => item);
+  items.forEach((item) => { item.hidden = true; });
+  list.prepend(...displayed);
+  displayed.forEach((item) => { item.hidden = false; });
+
+  universityMatches.hidden = matched.length === 0;
+  universityMatches.querySelector('#university-match-count')!.textContent = String(matched.length);
+  const allLink = universityMatches.querySelector<HTMLAnchorElement>('#university-match-all')!;
+  allLink.hidden = matched.length <= limit;
+  if (!allLink.hidden) {
+    const params = new URLSearchParams({ name: filters.searchTerm });
+    if (filters.city) params.set('city', filters.city);
+    allLink.href = `${universityMatches.dataset.directory}?${params}#directory`;
+    allLink.textContent = (universityMatches.dataset.allTemplate ?? '{count}').replace('{count}', String(matched.length));
+  }
+  return matched.length;
+}
+
 function applyProgramFilters(elements: ProgramDirectoryElements, pageLimit: number): void {
   const filters = {
     searchTerm: elements.queryInput.value.trim().toLowerCase(),
@@ -111,8 +166,10 @@ function applyProgramFilters(elements: ProgramDirectoryElements, pageLimit: numb
     city: elements.citySelect.value,
     english: elements.languageCheckbox.checked,
   };
-  saveProgramFilters(elements);
+  saveProgramFilters(elements, pageLimit);
+  const universities = showMatchingUniversities(elements, filters);
   const matching = showMatchingGroups(elements, filters, pageLimit);
+  elements.programHeading.hidden = universities === 0;
   elements.emptyState.hidden = matching.groups > 0;
   elements.clearButton.hidden = !(filters.searchTerm || filters.degree || filters.city || filters.english);
   const activeFilters = [filters.degree, filters.city, filters.english ? 'english' : ''].filter(Boolean).length;
@@ -122,6 +179,12 @@ function applyProgramFilters(elements: ProgramDirectoryElements, pageLimit: numb
   elements.summary.textContent = (elements.summary.dataset.template ?? '{programs} · {offers}')
     .replace('{programs}', String(matching.groups))
     .replace('{offers}', String(matching.offers));
+}
+
+function matchesUniversityOffer(item: HTMLElement, filters: ProgramFilters): boolean {
+  return (!filters.degree || (item.dataset.degrees ?? '').split(',').includes(filters.degree))
+    && (!filters.city || (item.dataset.cities ?? '').split(',').includes(filters.city))
+    && (!filters.english || (item.dataset.languages ?? '').split(',').includes('en'));
 }
 
 function matchesProgramOffer(offer: HTMLElement, filters: ProgramFilters): boolean {

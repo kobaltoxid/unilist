@@ -33,6 +33,13 @@ export function resolveApplicationDeadline(
   return { date: projectDeadlineDate(publishedDate, currentDate), estimated: true, past: false };
 }
 
+// Prefers the nearest confirmed date and falls back to the nearest projection only when no confirmed date is open.
+export function selectLeadDeadline<T extends { next: ApplicationDeadline }>(deadlines: T[]): T | undefined {
+  const upcoming = deadlines.filter(({ next }) => !next.past)
+    .sort((first, second) => first.next.date.localeCompare(second.next.date));
+  return upcoming.find(({ next }) => !next.estimated) ?? upcoming[0];
+}
+
 function projectDeadlineDate(publishedDate: string, currentDate: string): string {
   const [, month, day] = publishedDate.split('-').map(Number);
   const currentYear = Number(currentDate.slice(0, 4));

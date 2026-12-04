@@ -47,7 +47,9 @@ Key fields:
   extensions and other cutoffs shown on the university page. Add a bilingual note to identify the relevant
   intake or applicant group and set `sourceUrl` when the cutoff is published on a separate page. The main cutoff projects annually
   by default. Use `project: false` for one-off calls, or `project: true` to extrapolate an additional round. The site labels estimates
-  and displays the original deadline used to calculate them.
+  and displays the original deadline used to calculate them. Confirmed dates lead in the university list and summary, and the
+  calendar export leaves estimates out unless the visitor includes them. Set `time` (`HH:MM`, Europe/Sofia) only when the
+  official notice gives a cutoff time. It appears next to confirmed dates and in the calendar entry.
 - `contacts[].callHours`: when a phone line answers. If omitted, it defaults to **Mon–Fri 09:00–13:00** with `source: "default"`.
   Set `source` to `"official"` when the university publishes its hours, or `"observed"` once you've called and checked.
 - `completeness`: `stub` | `partial` | `complete`. Anything below complete shows a notice on the page.

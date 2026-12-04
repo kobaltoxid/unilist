@@ -38,6 +38,7 @@
 .home-suggestions > span:first-child { font-weight: 600; }
 .home-english { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding-block: var(--space-2); font-weight: 700; text-decoration: none; }
 .home-english:hover { text-decoration: underline; }
+.home-shortcuts { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
 .home-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
 .home-stats > div { padding: var(--space-4) var(--space-5); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); display: grid; gap: 2px; }
 .home-stats strong { color: var(--brand); font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.05; font-variant-numeric: tabular-nums; }
@@ -64,7 +65,8 @@
 .upcoming-title strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .upcoming-title .meta { font-size: 1rem; }
 .home-upcoming .deadline-badge { justify-self: start; }
-.home-directory { margin-top: var(--space-6); }
+.home-directory { margin-top: var(--space-6); scroll-margin-top: calc(var(--site-header-height) + var(--space-3)); }
+.directory-city select { min-width: 12rem; }
 .home-upcoming { margin-top: var(--space-6); }
 .home-upcoming h2, .home-directory h2 { margin: 0 0 var(--space-3); }
 .directory-filters { align-items: end; margin: 0; }
@@ -79,7 +81,7 @@
 .segmented { display: inline-flex; gap: 2px; padding: var(--space-1); border: 1px solid #b9c3cb; border-radius: var(--radius-sm); background: var(--card); }
 .segmented button { min-height: 36px; padding: var(--space-2) var(--space-4); border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-weight: 700; }
 .segmented button[aria-pressed='true'] { background: var(--brand); color: var(--card); }
-.directory-status { display: flex; gap: var(--space-4); align-items: center; min-height: 44px; margin-block: var(--space-4); }
+.directory-status { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: center; min-height: 44px; margin-block: var(--space-4); }
 .directory-status p { margin: 0; }
 .home-more { display: flex; margin: var(--space-4) auto 0; }
 .home-directory .card { display: grid; align-content: start; gap: var(--space-2); padding: var(--space-4) var(--space-5); }
@@ -89,7 +91,11 @@
 .card-location small { display: block; }
 .home-directory .card .tags { margin-top: 0; }
 .home-directory .card-deadline { margin: 0; }
+.card-unconfirmed { font-size: 0.9rem; font-weight: 700; }
+.card-unconfirmed:not([hidden]) ~ .card-deadline { color: var(--muted); }
 .home-directory .card-deadline time { font-variant-numeric: tabular-nums; }
+.home-directory .card-deadline .deadline { display: inline; }
+.home-directory .card-deadline .deadline-badge { margin-left: var(--space-2); }
 
 @media (max-width: 860px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); padding-top: var(--space-5); }
@@ -117,7 +123,8 @@
   .upcoming-date { grid-area: date; }
   .upcoming-title { grid-area: title; }
   .home-upcoming .deadline-badge { grid-area: status; justify-self: start; }
-  .directory-options { flex: 1 1 100%; }
+  .directory-city, .directory-options { flex: 1 1 100%; }
+  .directory-city select { min-width: 0; }
   .directory-options > summary { display: flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--brand); }
   .directory-selects { display: grid; padding-top: var(--space-2); padding-bottom: var(--space-2); }
   .segmented { display: flex; }

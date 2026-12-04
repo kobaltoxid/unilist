@@ -555,6 +555,7 @@
       "programsUrl": "https://artacademyplovdiv.com/specialnosti/all.html",
       "deadline": {
         "date": "2026-06-26",
+        "time": "16:00",
         "note": {
           "bg": "Музика, хореография, балет и маркетинг в изкуствата. До 16:00 часа.",
           "en": "Music, choreography, ballet and arts marketing. Submit by 16:00."
@@ -563,6 +564,7 @@
       "additionalDeadlines": [
         {
           "date": "2026-07-02",
+          "time": "16:00",
           "note": {
             "bg": "Графичен дизайн и фотография и Дизайн на облеклото. До 16:00 часа.",
             "en": "Graphic Design and Photography and Apparel Design. Submit by 16:00."
@@ -571,6 +573,7 @@
         },
         {
           "date": "2026-07-03",
+          "time": "16:00",
           "note": {
             "bg": "Изобразително изкуство, Фотография, Сценография и Стенна живопис. До 16:00 часа.",
             "en": "Visual arts education, Photography, Scenography and Mural Painting. Submit by 16:00."
@@ -584,6 +587,7 @@
       "programsUrl": "https://artacademyplovdiv.com/specialnosti/all.html",
       "deadline": {
         "date": "2026-06-26",
+        "time": "16:00",
         "note": {
           "bg": "Юнски прием до 16:00 часа. За септември сроковете зависят от специалността.",
           "en": "June round until 16:00. September deadlines depend on the program."
