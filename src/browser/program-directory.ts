@@ -1,4 +1,5 @@
 import { renderFilterChips, type FilterChip } from './filter-chips';
+import { matchesSearchQuery } from '../lib/text-match';
 
 type ProgramDirectoryElements = {
   queryInput: HTMLInputElement;
@@ -104,9 +105,10 @@ function countMatchingOffers(group: HTMLElement, filters: ProgramFilters): numbe
 
 function scoreNames(names: string[], query: string): number {
   if (!query) return 0;
-  if (names.includes(query)) return 3;
-  if (names.some((name) => name.startsWith(query))) return 2;
-  return Number(names.some((name) => name.includes(query)));
+  if (names.includes(query)) return 4;
+  if (names.some((name) => name.startsWith(query))) return 3;
+  if (names.some((name) => name.includes(query))) return 2;
+  return Number(names.some((name) => matchesSearchQuery(name, query)));
 }
 
 function scoreProgramName(group: HTMLElement, query: string): number {
@@ -188,7 +190,7 @@ function matchesUniversityOffer(item: HTMLElement, filters: ProgramFilters): boo
 }
 
 function matchesProgramOffer(offer: HTMLElement, filters: ProgramFilters): boolean {
-  return (!filters.searchTerm || (offer.dataset.text ?? '').includes(filters.searchTerm))
+  return (!filters.searchTerm || matchesSearchQuery(offer.dataset.text ?? '', filters.searchTerm))
     && (!filters.degree || offer.dataset.degree === filters.degree)
     && (!filters.city || (offer.dataset.cities ?? '').split(',').includes(filters.city))
     && (!filters.english || offer.dataset.language === 'en');

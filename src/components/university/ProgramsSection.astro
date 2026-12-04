@@ -60,7 +60,8 @@ function searchText(program: University['programs'][number], faculty: string): s
               {facultyPrograms.map((program) => {
                 const details = programDetails(program);
                 return (
-                  <li data-text={searchText(program, faculty)}>
+                  <li data-text={searchText(program, faculty)} data-degree={program.degree}
+                    data-names={`${program.name.bg}|${program.name.en}`.toLowerCase()}>
                     {program.url ? <a href={programHref(program, sharedUrls)} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
                     {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
                     {details && <span class="program-details">{details}</span>}

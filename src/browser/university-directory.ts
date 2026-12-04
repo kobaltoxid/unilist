@@ -1,4 +1,5 @@
 import { findLeadDeadlineElement } from './application-deadlines';
+import { matchesSearchQuery } from '../lib/text-match';
 import { quoteSearchTerm, renderFilterChips, type FilterChip } from './filter-chips';
 
 type UniversityDirectoryElements = {
@@ -151,7 +152,7 @@ function applyUniversityFilters(elements: UniversityDirectoryElements, cards: HT
 
 function matchesUniversityFilters(card: HTMLElement, filters: UniversityFilters): boolean {
   const cities = (card.dataset.city ?? '').split(' ');
-  return (!filters.searchTerm || (card.dataset.name ?? '').includes(filters.searchTerm))
+  return (!filters.searchTerm || matchesSearchQuery(card.dataset.name ?? '', filters.searchTerm))
     && (!filters.city || cities.includes(filters.city))
     && (!filters.universityType || card.dataset.type === filters.universityType);
 }

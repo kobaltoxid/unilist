@@ -2,6 +2,11 @@ import type { University } from '../data/schema';
 
 type Program = University['programs'][number];
 
+/** A link to one program on its university page. The page opens the program's blocks, scrolls to it and highlights it. */
+export function universityProgramPath(universityPath: string, programName: string, degree: string): string {
+  return `${universityPath}?${new URLSearchParams({ program: programName, degree })}#programs`;
+}
+
 /** URLs that more than one program of the same university links to, such as a faculty's program list. */
 export function findSharedProgramUrls(programs: Program[]): Set<string> {
   const counts = new Map<string, number>();

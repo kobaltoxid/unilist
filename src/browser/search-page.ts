@@ -1,5 +1,6 @@
 import { initializeSiteSearch } from './site-search';
-import { textFragment } from '../lib/program-link';
+import { textFragment, universityProgramPath } from '../lib/program-link';
+import { matchesSearchWord, normalizeSearchText as normalize, splitSearchWords as searchWords } from '../lib/text-match';
 
 type Scope = 'programs' | 'universities' | 'all';
 type UniversityRow = [string, string, string, string, string, string, string[], string];
@@ -130,7 +131,7 @@ export function initializeSearchPage(quickSearch: HTMLElement, fullSearch: HTMLE
     const row = element('li');
     const degree = degrees[program[2]];
     const link = element('a');
-    link.href = `${labels.universityPath}${university[0]}/#${degree}`;
+    link.href = universityProgramPath(`${labels.universityPath}${university[0]}/`, program[labels.language === 'en' ? 1 : 0], degree);
     link.textContent = university[3 + (labels.language === 'en' ? 1 : 0)] || universityName(university);
     link.title = universityName(university);
     const meta = element('span', 'meta');
@@ -217,25 +218,18 @@ export function initializeSearchPage(quickSearch: HTMLElement, fullSearch: HTMLE
   selectScope(scope);
 }
 
-function normalize(text: string): string {
-  return text.toLowerCase().replace(/ё/g, 'е').replace(/[„“"«»()\[\].,:;!?/–—-]+/g, ' ').replace(/\s+/g, ' ').trim();
-}
-
-function searchWords(query: string): string[] {
-  return normalize(query).split(' ').filter(Boolean);
-}
-
-// 0 means no match. Exact names rank first, then names that start with the query, then names whose words start with each query word.
+// 0 means no match. Exact names rank first, then names that start with the query, then names whose words start with each
+// query word, then names that contain the words, and last names that match only through a shared word root.
 function matchScore(text: string, words: string[]): number {
   if (!text) return 0;
   const name = normalize(text);
-  if (!words.every((word) => name.includes(word))) return 0;
+  const nameWords = name.split(' ');
+  if (!words.every((word) => matchesSearchWord(name, nameWords, word))) return 0;
   const query = words.join(' ');
   if (name === query) return 100;
   if (name.startsWith(query)) return 80;
-  const nameWords = name.split(' ');
   if (words.every((word) => nameWords.some((nameWord) => nameWord.startsWith(word)))) return 60;
-  return 40;
+  return words.every((word) => name.includes(word)) ? 40 : 20;
 }
 
 function highlight(text: string, words: string[]): DocumentFragment {

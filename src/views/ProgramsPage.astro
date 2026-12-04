@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { translateMessage, localizeText, cityName, localePath, degreeLabel, formLabel, languageName, type Language } from '../i18n';
 import { degrees } from '../data/schema';
-import { findSharedProgramUrls, programHref } from '../lib/program-link';
+import { findSharedProgramUrls, programHref, universityProgramPath } from '../lib/program-link';
 
 interface Props { lang: Language }
 const { lang } = Astro.props;
@@ -105,7 +105,7 @@ const UNIVERSITY_MATCH_LIMIT = 6;
               const shortName = lang === 'en' ? university.data.shortNameEn : university.data.shortName;
               const mode = program.forms.map((form) => localizeText(formLabel[form], lang)).join(', ');
               return <li data-cities={cities.join(',')} data-degree={program.degree} data-language={program.language} data-text={text}>
-                <div class="who"><a href={localePath(lang, `/universities/${university.id}/#${program.degree}`)}>{shortName && shortName !== universityName ? `${shortName} · ${universityName}` : universityName}</a>
+                <div class="who"><a href={universityProgramPath(localePath(lang, `/universities/${university.id}/`), localizeText(program.name, lang), program.degree)}>{shortName && shortName !== universityName ? `${shortName} · ${universityName}` : universityName}</a>
                   <span class="meta">{cityName(city, lang)} · {localizeText(degreeLabel[program.degree], lang)}{mode && ` · ${mode}`}{program.language !== 'bg' && <> · <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span></>}</span>
                 </div>
                 {href && <a class="official-link" href={href} rel="noopener" target="_blank">{lang === 'bg' ? 'Официална програма ↗' : 'Official program ↗'}</a>}

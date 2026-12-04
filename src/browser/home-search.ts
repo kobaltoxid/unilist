@@ -1,4 +1,5 @@
 import { cityName } from '../i18n/labels';
+import { matchesSearchQuery } from '../lib/text-match';
 
 type SuggestionIndex = {
   universities: [slug: string, nameBg: string, nameEn: string, shortBg: string, shortEn: string, city: string][];
@@ -7,7 +8,7 @@ type SuggestionIndex = {
 
 type SearchOption = { title: string; href: string; group?: string; detail?: string };
 
-const matchName = (names: string[], query: string) => names.some((name) => name.toLowerCase().includes(query));
+const matchName = (names: string[], query: string) => names.some((name) => matchesSearchQuery(name, query));
 
 function findProgramGroups(programs: SuggestionIndex['programs'], query: string, english: boolean) {
   const groups = new Map<string, { title: string; universities: Set<number> }>();
