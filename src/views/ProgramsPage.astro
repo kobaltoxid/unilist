@@ -9,53 +9,84 @@ interface Props { lang: Language }
 const { lang } = Astro.props;
 
 const universities = await getCollection('universities');
-const rows = universities
-  .flatMap((u) => {
-    const sharedUrls = findSharedProgramUrls(u.data.programs);
-    return u.data.programs.map((p) => ({
-      program: p,
-      href: programHref(p, sharedUrls),
-      uni: lang === 'en' ? (u.data.shortNameEn ?? u.data.nameEn) : (u.data.shortName ?? u.data.name),
-      uniId: u.id,
-      city: u.data.city,
-    }));
-  })
-  .sort((a, b) => localizeText(a.program.name, lang).localeCompare(localizeText(b.program.name, lang), lang));
-const cityKeys = [...new Set(rows.map((r) => r.city))].sort((a, b) => cityName(a, lang).localeCompare(cityName(b, lang), lang));
-const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree === d));
+type UniversityEntry = (typeof universities)[number];
+type ProgramEntry = UniversityEntry['data']['programs'][number];
+type ProgramOffer = { program: ProgramEntry; href: string | undefined; university: UniversityEntry; city: string; cities: string[]; text: string };
+type ProgramGroup = { name: ProgramEntry['name']; offers: ProgramOffer[] };
+const groups = new Map<string, ProgramGroup>();
+for (const university of universities) {
+  const sharedUrls = findSharedProgramUrls(university.data.programs);
+  for (const program of university.data.programs) {
+    const key = program.name.bg.toLocaleLowerCase();
+    const group = groups.get(key) ?? { name: program.name, offers: [] };
+    group.offers.push({
+      program,
+      href: programHref(program, sharedUrls),
+      university,
+      city: university.data.city,
+      cities: [university.data.city, ...(university.data.branchCities ?? [])],
+      text: [program.name.bg, program.name.en, program.faculty?.bg, program.faculty?.en, university.data.name, university.data.nameEn, university.data.shortName, university.data.shortNameEn].filter(Boolean).join(' ').toLocaleLowerCase(),
+    });
+    groups.set(key, group);
+  }
+}
+const programGroups = [...groups.values()].sort((first, second) => localizeText(first.name, lang).localeCompare(localizeText(second.name, lang), lang));
+const cityKeys = [...new Set(programGroups.flatMap((group) => group.offers.flatMap((offer) => offer.cities)))].sort((first, second) => cityName(first, lang).localeCompare(cityName(second, lang), lang));
+const presentDegrees = degrees.filter((degree) => programGroups.some((group) => group.offers.some((offer) => offer.program.degree === degree)));
+const programCount = universities.reduce((total, university) => total + university.data.programs.length, 0);
+const englishLabel = lang === 'bg' ? 'На английски' : 'Taught in English';
 ---
+
 <Base title={translateMessage(lang, 'programsPageTitle')} description={translateMessage(lang, 'programsDescription')} lang={lang}>
   <h1>{translateMessage(lang, 'programsTitle')}</h1>
-  <p class="lead">{translateMessage(lang, 'programsLead', { programs: rows.length, universities: universities.length })}</p>
-  <div class="filters">
-    <input id="q" type="search" placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchProgram')} />
-    <select id="degree" aria-label={translateMessage(lang, 'colDegree')}>
-      <option value="">{translateMessage(lang, 'allDegrees')}</option>
-      {presentDegrees.map((d) => <option value={d}>{localizeText(degreeLabel[d], lang)}</option>)}
-    </select>
-    <select id="city" aria-label={translateMessage(lang, 'colCity')}>
-      <option value="">{translateMessage(lang, 'allCities')}</option>
-      {cityKeys.map((c) => <option value={c}>{cityName(c, lang)}</option>)}
-    </select>
+  <p class="lead">{translateMessage(lang, 'programsLead', { programs: programCount, universities: universities.length })}</p>
+  <div class="filters program-filters">
+    <label class="field field-grow">
+      <span>{translateMessage(lang, 'colProgram')}</span>
+      <input id="q" type="search" autocomplete="off" placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchProgram')} />
+    </label>
+    <label class="field">
+      <span>{translateMessage(lang, 'colDegree')}</span>
+      <select id="degree" aria-label={translateMessage(lang, 'colDegree')}>
+        <option value="">{translateMessage(lang, 'allDegrees')}</option>
+        {presentDegrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}
+      </select>
+    </label>
+    <label class="check program-language-filter"><input id="language-en" type="checkbox" />{englishLabel}</label>
+    <label class="field">
+      <span>{translateMessage(lang, 'colCity')}</span>
+      <select id="city" aria-label={translateMessage(lang, 'colCity')}>
+        <option value="">{translateMessage(lang, 'allCities')}</option>
+        {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
+      </select>
+    </label>
   </div>
-  <div class="section">
-    <table>
-      <thead><tr><th>{translateMessage(lang, 'colProgram')}</th><th>{translateMessage(lang, 'colUniversity')}</th><th>{translateMessage(lang, 'colCity')}</th><th>{translateMessage(lang, 'colDegree')}</th></tr></thead>
-      <tbody id="rows">
-        {rows.map(({ program: p, href, uni, uniId, city }) => (
-          <tr data-text={`${p.name.bg} ${p.name.en} ${p.faculty?.bg ?? ''} ${p.faculty?.en ?? ''} ${uni}`.toLowerCase()} data-city={city} data-degree={p.degree}>
-            <td>
-              {href ? <a href={href} rel="noopener">{localizeText(p.name, lang)}</a> : localizeText(p.name, lang)}
-              {p.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(p.language, lang) })}</span>}
-            </td>
-            <td><a href={localePath(lang, `/universities/${uniId}/#${p.degree}`)}>{uni}</a></td>
-            <td>{cityName(city, lang)}</td>
-            <td>{localizeText(degreeLabel[p.degree], lang)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+  <div class="filter-meta">
+    <p class="meta" id="program-summary" data-template={translateMessage(lang, 'searchProgramResults')} aria-live="polite">{translateMessage(lang, 'searchProgramResults', { programs: programGroups.length, offers: programCount })}</p>
+    <button type="button" class="button" id="program-clear" hidden>{translateMessage(lang, 'clearFilters')}</button>
+  </div>
+  <div class="program-directory">
+    <ol class="search-results" id="rows">
+      {programGroups.map(({ name, offers }) => (
+        <li class="result-group">
+          <div class="result-title"><h2>{localizeText(name, lang)}</h2><span class="count">{offers.length}</span></div>
+          <ul class="result-offers">
+            {offers.map(({ program, href, university, city, cities, text }) => {
+              const universityName = lang === 'en' ? (university.data.shortNameEn ?? university.data.nameEn) : (university.data.shortName ?? university.data.name);
+              return <li data-cities={cities.join(',')} data-degree={program.degree} data-language={program.language} data-text={text}>
+                <div>
+                  {href ? <a href={href} rel="noopener">{localizeText(program.name, lang)}</a> : <span>{localizeText(program.name, lang)}</span>}
+                  {program.language !== 'bg' && <span class="tag inline-tag">{translateMessage(lang, 'taughtIn', { language: languageName(program.language, lang) })}</span>}
+                </div>
+                <span class="meta"><a href={localePath(lang, `/universities/${university.id}/#${program.degree}`)}>{universityName}</a> · {cityName(city, lang)} · {localizeText(degreeLabel[program.degree], lang)}</span>
+              </li>;
+            })}
+          </ul>
+        </li>
+      ))}
+    </ol>
     <p class="empty" id="empty" hidden>{translateMessage(lang, 'noPrograms')}</p>
+    <button type="button" class="show-more" id="program-more" hidden aria-controls="rows">{translateMessage(lang, 'searchShowMore')}</button>
   </div>
   <script>
     import { initializeProgramDirectory } from '../browser/program-directory';
@@ -64,8 +95,32 @@ const presentDegrees = degrees.filter((d) => rows.some((r) => r.program.degree =
       queryInput: document.getElementById('q') as HTMLInputElement,
       degreeSelect: document.getElementById('degree') as HTMLSelectElement,
       citySelect: document.getElementById('city') as HTMLSelectElement,
-      rows: [...document.querySelectorAll<HTMLElement>('#rows tr')],
+      languageCheckbox: document.getElementById('language-en') as HTMLInputElement,
+      groups: [...document.querySelectorAll<HTMLElement>('#rows > .result-group')],
+      summary: document.getElementById('program-summary')!,
+      clearButton: document.getElementById('program-clear')!,
       emptyState: document.getElementById('empty')!,
+      moreButton: document.getElementById('program-more')!,
     });
   </script>
 </Base>
+
+<style>
+  .program-filters { align-items: end; }
+  .program-filters .field { display: grid; gap: 0.3rem; }
+  .program-filters .field > span { color: var(--muted); font-size: 0.85rem; }
+  .field-grow { flex: 1 1 18rem; }
+  .filter-meta { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2rem; }
+  .filter-meta p { margin: 0; }
+  .program-directory { margin-top: var(--space-3); }
+  .program-directory .result-group { padding: 0.9rem 1rem; }
+  .program-directory .result-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .program-directory .result-title h2 { margin: 0; font-size: 1.08rem; }
+  .program-directory .result-offers li { display: flex; justify-content: space-between; gap: 1rem; }
+  .program-directory .result-offers .meta { text-align: right; }
+  .program-language-filter { align-items: center; display: flex; gap: 0.4rem; padding: 0.55rem 0; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .program-directory .result-offers li { display: grid; gap: 0.15rem; }
+    .program-directory .result-offers .meta { text-align: left; }
+  }
+</style>

@@ -40,19 +40,28 @@ const cityOptions = Object.entries(cities).sort(([, first], [, second]) => first
   </div>
 
   <div id="quick-search" data-labels={JSON.stringify(labels)}>
-    <div class="filters">
-      <input id="search-query" type="search" autocomplete="off" enterkeyhint="search"
-        data-placeholder-programs={translateMessage(lang, 'searchProgram')}
-        data-placeholder-universities={translateMessage(lang, 'searchUniversity')}
-        placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchTitle')} />
-      <select id="search-degree" aria-label={translateMessage(lang, 'colDegree')}>
-        <option value="">{translateMessage(lang, 'allDegrees')}</option>
-        {degrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}
-      </select>
-      <select id="search-city" aria-label={translateMessage(lang, 'colCity')}>
-        <option value="">{translateMessage(lang, 'allCities')}</option>
-        {cityOptions.map(([key, name]) => <option value={key}>{name[lang]}</option>)}
-      </select>
+    <div class="filters search-filters">
+      <label class="field field-grow">
+        <span>{translateMessage(lang, 'searchTitle')}</span>
+        <input id="search-query" type="search" autocomplete="off" enterkeyhint="search"
+          data-placeholder-programs={translateMessage(lang, 'searchProgram')}
+          data-placeholder-universities={translateMessage(lang, 'searchUniversity')}
+          placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchTitle')} />
+      </label>
+      <label class="field">
+        <span>{translateMessage(lang, 'colDegree')}</span>
+        <select id="search-degree" aria-label={translateMessage(lang, 'colDegree')}>
+          <option value="">{translateMessage(lang, 'allDegrees')}</option>
+          {degrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}
+        </select>
+      </label>
+      <label class="field">
+        <span>{translateMessage(lang, 'colCity')}</span>
+        <select id="search-city" aria-label={translateMessage(lang, 'colCity')}>
+          <option value="">{translateMessage(lang, 'allCities')}</option>
+          {cityOptions.map(([key, name]) => <option value={key}>{name[lang]}</option>)}
+        </select>
+      </label>
     </div>
     <p class="meta search-summary" id="search-summary" aria-live="polite"></p>
     <ol class="search-results" id="search-results"></ol>
@@ -72,3 +81,10 @@ const cityOptions = Object.entries(cities).sort(([, first], [, second]) => first
     initializeSearchPage(document.getElementById('quick-search')!, document.getElementById('full-search')!);
   </script>
 </Base>
+
+<style>
+  .search-filters { align-items: end; }
+  .search-filters .field { display: grid; gap: 0.3rem; }
+  .search-filters .field > span { color: var(--muted); font-size: 0.85rem; }
+  .field-grow { flex: 1 1 18rem; }
+</style>

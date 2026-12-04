@@ -2,21 +2,17 @@
 import '../styles/global.css';
 import '../styles/site-header.css';
 import '../styles/motion.css';
-import { translateMessage, localePath, alternatePath, type Language } from '../i18n';
+import SiteHeader from '../components/site/SiteHeader.astro';
+import SiteFooter from '../components/site/SiteFooter.astro';
+import { translateMessage, alternatePath, type Language } from '../i18n';
 interface Props { title: string; description?: string; lang: Language; noindex?: boolean; structuredData?: object[] }
 const { title, lang, description = translateMessage(lang, 'siteDescription'), noindex = false, structuredData = [] } = Astro.props;
 const path = Astro.url.pathname;
-const local = lang === 'en' ? path.replace(/^\/en/, '') || '/' : path;
 const other = path === '/en/404/'
-  ? { lang: 'bg', href: '/404.html' }
+  ? { lang: 'bg' as const, href: '/404.html' }
   : alternatePath(path);
 const fullTitle = title === 'unilist.bg' ? title : `${title} · unilist.bg`;
 const absolute = (pathname: string) => new URL(pathname, Astro.site).href;
-const nav = [
-  { href: '/', key: 'navUniversities', active: local === '/' || local.startsWith('/universities') },
-  { href: '/programs/', key: 'navPrograms', active: local.startsWith('/programs') },
-  { href: '/search/', key: 'navSearch', active: local.startsWith('/search') },
-] as const;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -42,23 +38,11 @@ const nav = [
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="logo" href={localePath(lang, '/')}>unilist<span class="brand-suffix">.bg</span></a>
-        <nav>
-          {nav.map((item) => (
-            <a href={localePath(lang, item.href)} aria-current={item.active ? 'page' : undefined}>{translateMessage(lang, item.key)}</a>
-          ))}
-        </nav>
-        <a class="lang-switch" href={other.href} hreflang={other.lang} lang={other.lang}>{translateMessage(lang, 'switchLabel')}</a>
-      </div>
-    </header>
-    <main class="wrap">
+    <SiteHeader lang={lang} alternate={other} />
+    <main class="wrap" id="main-content">
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="wrap"><p>{translateMessage(lang, 'footer')}</p></div>
-    </footer>
+    <SiteFooter lang={lang} />
     <script>
       import { initializeCallHours } from '../browser/call-hours';
       import { initializeApplicationDeadlines } from '../browser/application-deadlines';
@@ -66,7 +50,14 @@ const nav = [
       initializeCallHours();
       initializeApplicationDeadlines();
       const languageSwitch = document.querySelector<HTMLAnchorElement>('.lang-switch');
-      if (languageSwitch) languageSwitch.href += location.search + location.hash;
+      if (languageSwitch) {
+        const path = languageSwitch.pathname;
+        const preserveLocation = () => { languageSwitch.href = path + location.search + location.hash; };
+        preserveLocation();
+        languageSwitch.addEventListener('pointerdown', preserveLocation);
+        languageSwitch.addEventListener('focus', preserveLocation);
+        languageSwitch.addEventListener('click', preserveLocation);
+      }
     </script>
   </body>
 </html>

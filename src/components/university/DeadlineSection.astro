@@ -1,18 +1,26 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Deadline from '../Deadline.astro';
+import Icon from '../site/Icon.astro';
 import type { Language } from '../../i18n';
 import { translateMessage, localizeText } from '../../i18n';
 
 type University = CollectionEntry<'universities'>['data'];
 type AdmissionTrack = NonNullable<NonNullable<University['admission']>['bachelor']>;
 type Track = { level: string; label: string; track: AdmissionTrack; deadlines: ReturnType<typeof import('../../lib/deadline').getAdmissionTrackDeadlines> };
-interface Props { university: University; lang: Language; tracks: Track[] }
-const { university, lang, tracks } = Astro.props;
+interface Props { university: University; slug: string; lang: Language; tracks: Track[] }
+const { university, slug, lang, tracks } = Astro.props;
 ---
 {tracks.length > 0 && (
-  <section class="section deadlines" id="application-deadlines" data-pagefind-ignore>
-    <h2>{translateMessage(lang, 'deadlinesTitle')}</h2>
+  <section class="section deadlines" id="application-deadlines" data-pagefind-ignore
+    data-admissions-calendar data-calendar-slug={slug} data-calendar-university={lang === 'bg' ? university.name : university.nameEn}>
+    <div class="deadline-heading">
+      <h2>{translateMessage(lang, 'deadlinesTitle')}</h2>
+      <button class="button" type="button" data-calendar-download hidden>
+        <Icon name="calendar" />
+        {translateMessage(lang, 'addToCalendar')}
+      </button>
+    </div>
     <p class="meta">{translateMessage(lang, 'deadlinesLead')}</p>
     <ul class="deadline-list">
       {tracks.map(({ level, label, track, deadlines }) => (
@@ -27,12 +35,15 @@ const { university, lang, tracks } = Astro.props;
             )}
             {deadlines.map((deadline) => {
               const source = deadline.sourceUrl ?? track.url ?? university.admissionsUrl;
+              const round = deadline.label ? localizeText(deadline.label, lang) : '';
+              const note = deadline.note ? localizeText(deadline.note, lang) : '';
               return (
-                <div class="deadline-entry">
-                  {deadline.label && <>{localizeText(deadline.label, lang)} · </>}
+                <div class="deadline-entry" data-calendar-label={[label, round].filter(Boolean).join(' · ')}
+                  data-calendar-note={note} data-calendar-source={source}>
+                  {round && <>{round} · </>}
                   <Deadline date={deadline.date} lang={lang} project={deadline.project} />
                   {source && <span class="meta"> · <a href={source}>{translateMessage(lang, 'deadlineSource')}</a></span>}
-                  {deadline.note && <div class="meta">{localizeText(deadline.note, lang)}</div>}
+                  {note && <div class="meta">{note}</div>}
                 </div>
               );
             })}
@@ -42,3 +53,15 @@ const { university, lang, tracks } = Astro.props;
     </ul>
   </section>
 )}
+
+<style>
+  .deadline-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
+  .deadline-heading h2 { margin: 0; }
+</style>
+
+<script>
+  import { initializeAdmissionsCalendar } from '../../browser/admissions-calendar';
+
+  const section = document.querySelector<HTMLElement>('[data-admissions-calendar]');
+  if (section) initializeAdmissionsCalendar(section);
+</script>

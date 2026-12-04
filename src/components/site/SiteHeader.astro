@@ -1,0 +1,42 @@
+---
+import Icon from './Icon.astro';
+import { localePath, translateMessage, type Language } from '../../i18n';
+
+interface Props {
+  lang: Language;
+  alternate: { href: string; lang: Language };
+}
+
+const { lang, alternate } = Astro.props;
+const pathname = lang === 'en' ? Astro.url.pathname.replace(/^\/en/, '') || '/' : Astro.url.pathname;
+const navigation = [
+  { href: '/', label: 'navUniversities', icon: 'universities', active: pathname === '/' || pathname.startsWith('/universities/') },
+  { href: '/programs/', label: 'navPrograms', icon: 'programs', active: pathname.startsWith('/programs') },
+  { href: '/search/', label: 'navSearch', icon: 'search', active: pathname.startsWith('/search') },
+] as const;
+const navigationLabel = translateMessage(lang, 'mainNavigation');
+---
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href={localePath(lang, '/')}>unilist<span>.bg</span></a>
+    <nav class="top-nav" aria-label={navigationLabel}>
+      {navigation.map(({ href, label, active }) => (
+        <a class="nav-link" href={localePath(lang, href)} aria-current={active ? 'page' : undefined}>
+          {translateMessage(lang, label)}
+        </a>
+      ))}
+    </nav>
+    <a class="lang-switch" href={alternate.href} hreflang={alternate.lang} lang={alternate.lang}
+      aria-label={translateMessage(lang, 'switchLanguage')}>
+      {translateMessage(lang, 'switchLabel')}
+    </a>
+  </div>
+</header>
+<nav class="tabbar" aria-label={navigationLabel}>
+  {navigation.map(({ href, label, active, icon }) => (
+    <a class="tab" href={localePath(lang, href)} aria-current={active ? 'page' : undefined}>
+      <Icon name={icon} />
+      <span>{translateMessage(lang, label)}</span>
+    </a>
+  ))}
+</nav>

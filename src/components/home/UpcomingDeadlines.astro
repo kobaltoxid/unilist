@@ -1,0 +1,57 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { cityName, degreeLevelLabel, localePath, localizeText, translateMessage, type Language } from '../../i18n';
+import { getMainAdmissionDeadlines } from '../../lib/deadline';
+
+interface Props {
+  universities: CollectionEntry<'universities'>[];
+  lang: Language;
+  today: string;
+}
+
+const { universities, lang, today } = Astro.props;
+const upcoming = universities.flatMap((university) =>
+  getMainAdmissionDeadlines(university.data.admission)
+    .filter(({ date }) => date >= today)
+    .map((deadline) => ({ university, deadline })),
+).sort((first, second) => first.deadline.date.localeCompare(second.deadline.date)).slice(0, 5);
+const monthFormat = new Intl.DateTimeFormat(lang === 'bg' ? 'bg-BG' : 'en-GB', { month: 'short', timeZone: 'UTC' });
+const heading = translateMessage(lang, 'upcomingDeadlines');
+---
+{upcoming.length > 0 && (
+  <section class="home-upcoming" aria-labelledby="home-upcoming-title">
+    <h2 id="home-upcoming-title">{heading}</h2>
+    <ol>
+      {upcoming.map(({ university, deadline }) => (
+        <li data-upcoming-date={deadline.date}>
+          <a href={localePath(lang, `/universities/${university.id}/#deadline-${deadline.level}`)}>
+            <time class="upcoming-date" datetime={deadline.date}>
+              <strong>{Number(deadline.date.slice(-2))}</strong>
+              <span>{monthFormat.format(new Date(deadline.date + 'T00:00:00Z')).replace('.', '')}</span>
+            </time>
+            <div class="upcoming-title">
+              <strong>{lang === 'bg' ? university.data.name : university.data.nameEn}</strong>
+              <span class="meta">{cityName(university.data.city, lang)} · {localizeText(degreeLevelLabel[deadline.level], lang)}</span>
+            </div>
+            <span class="tag">{translateMessage(lang, 'deadlineOfficial')}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+<script>
+  import { currentDateInSofia } from '../../lib/deadline';
+
+  function hidePassedDeadlines(): void {
+    const section = document.querySelector<HTMLElement>('.home-upcoming');
+    if (!section) return;
+    const today = currentDateInSofia();
+    const rows = [...section.querySelectorAll<HTMLElement>('[data-upcoming-date]')];
+    for (const row of rows) row.hidden = (row.dataset.upcomingDate ?? '') < today;
+    section.hidden = rows.every((row) => row.hidden);
+  }
+
+  hidePassedDeadlines();
+  document.addEventListener('deadlines-updated', hidePassedDeadlines);
+</script>

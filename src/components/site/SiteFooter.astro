@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import { translateMessage, type Language } from '../../i18n';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+---
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-intro">
+      <h2>{translateMessage(lang, 'beforeYouApply')}</h2>
+      <p>{translateMessage(lang, 'footer')}</p>
+    </div>
+    <div class="footer-advice">
+      <Icon name="calendar" />
+      <p>{translateMessage(lang, 'footerDeadlineAdvice')}</p>
+    </div>
+    <div class="footer-advice">
+      <Icon name="check" />
+      <p>{translateMessage(lang, 'footerSourcesAdvice')}</p>
+    </div>
+  </div>
+</footer>

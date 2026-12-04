@@ -5,6 +5,10 @@ type UniversityDirectoryElements = {
   sortSelect: HTMLSelectElement;
   list: HTMLElement;
   emptyState: HTMLElement;
+  count: HTMLElement;
+  options: HTMLDetailsElement;
+  clearButton: HTMLButtonElement;
+  moreButton: HTMLButtonElement;
 };
 
 type UniversityFilters = {
@@ -14,30 +18,63 @@ type UniversityFilters = {
 };
 
 export function initializeUniversityDirectory(elements: UniversityDirectoryElements): void {
+  const { queryInput, citySelect, typeSelect, sortSelect, options, clearButton, moreButton } = elements;
   const cards = [...elements.list.querySelectorAll<HTMLElement>('.card')];
-  const applyFilters = () => applyUniversityFilters(elements, cards);
+  const phone = window.matchMedia('(max-width: 640px)');
+  const pageSize = () => phone.matches ? 10 : 24;
+  let visibleCount = pageSize();
+
+  const applyFilters = () => applyUniversityFilters(elements, cards, visibleCount);
   const refreshDeadlines = () => {
     cards.forEach(updateCardDeadline);
-    if (elements.sortSelect.value === 'deadline') applyFilters();
+    applyFilters();
+  };
+  const resetPagination = () => {
+    visibleCount = pageSize();
+    applyFilters();
+  };
+  const updateLayout = () => {
+    options.open = !phone.matches;
+    resetPagination();
   };
 
-  [elements.queryInput, elements.citySelect, elements.typeSelect, elements.sortSelect]
-    .forEach((input) => input.addEventListener('input', applyFilters));
+  [queryInput, citySelect, typeSelect, sortSelect].forEach((input) => input.addEventListener('input', resetPagination));
+  clearButton.addEventListener('click', () => {
+    queryInput.value = citySelect.value = typeSelect.value = '';
+    sortSelect.value = 'name';
+    resetPagination();
+    queryInput.focus();
+  });
+  moreButton.addEventListener('click', () => {
+    visibleCount += pageSize();
+    applyFilters();
+  });
   document.addEventListener('deadlines-updated', refreshDeadlines);
+  phone.addEventListener('change', updateLayout);
+  updateLayout();
   refreshDeadlines();
 }
 
-function applyUniversityFilters(elements: UniversityDirectoryElements, cards: HTMLElement[]): void {
+function applyUniversityFilters(elements: UniversityDirectoryElements, cards: HTMLElement[], visibleCount: number): void {
   const filters = {
     searchTerm: elements.queryInput.value.trim().toLowerCase(),
     city: elements.citySelect.value,
     universityType: elements.typeSelect.value,
   };
-  for (const card of cards) card.hidden = !matchesUniversityFilters(card, filters);
+  const sortByDeadline = elements.sortSelect.value === 'deadline';
+  const ordered = [...cards].sort((first, second) => compareUniversityCards(first, second, sortByDeadline));
+  const matching = ordered.filter((card) => matchesUniversityFilters(card, filters));
+  const displayed = new Set(matching.slice(0, visibleCount));
+  cards.forEach((card) => { card.hidden = !displayed.has(card); });
+  if (ordered.some((card, index) => elements.list.children[index] !== card)) {
+    elements.list.append(...ordered);
+  }
 
-  elements.list.append(...[...cards].sort((first, second) =>
-    compareUniversityCards(first, second, elements.sortSelect.value === 'deadline')));
-  elements.emptyState.hidden = cards.some((card) => !card.hidden);
+  elements.emptyState.hidden = matching.length > 0;
+  elements.moreButton.hidden = matching.length <= visibleCount;
+  elements.clearButton.hidden = !(filters.searchTerm || filters.city || filters.universityType || sortByDeadline);
+  const template = elements.count.dataset.template ?? '{count} / {total}';
+  elements.count.textContent = template.replace('{count}', String(matching.length)).replace('{total}', String(cards.length));
 }
 
 function matchesUniversityFilters(card: HTMLElement, filters: UniversityFilters): boolean {
@@ -62,6 +99,8 @@ function updateCardDeadline(card: HTMLElement): void {
   }
   if (nearest?.dataset.next) card.dataset.next = nearest.dataset.next;
   else delete card.dataset.next;
+  const empty = card.querySelector<HTMLElement>('[data-no-deadline]');
+  if (empty) empty.hidden = Boolean(nearest);
 }
 
 function compareDeadlineElements(first: HTMLElement, second: HTMLElement): number {

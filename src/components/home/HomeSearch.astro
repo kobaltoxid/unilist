@@ -1,0 +1,53 @@
+---
+import Icon from '../site/Icon.astro';
+import { localePath, translateMessage, type Language } from '../../i18n';
+
+interface Props {
+  lang: Language;
+  suggestions: string[];
+}
+
+const { lang, suggestions } = Astro.props;
+const searchPath = localePath(lang, '/search/');
+const searchLabel = translateMessage(lang, 'homeSearchLabel');
+---
+<div class="home-search">
+  <form action={searchPath} method="get" data-home-search
+    data-universities={translateMessage(lang, 'navUniversities')} data-programs={translateMessage(lang, 'navPrograms')}
+    data-all={translateMessage(lang, 'homeAllResults', { query: '{query}' })}
+    data-profiles={localePath(lang, '/universities/')}>
+    <label for="home-query">{searchLabel}</label>
+    <div class="home-search-row">
+      <div class="home-combobox">
+        <input id="home-query" name="q" type="search" autocomplete="off" enterkeyhint="search"
+          placeholder={translateMessage(lang, 'homeSearchPlaceholder')} />
+        <ul id="home-search-options" role="listbox" aria-label={searchLabel} hidden></ul>
+      </div>
+      <button class="button home-button" type="submit">
+        <Icon name="search" />
+        <span>{translateMessage(lang, 'navSearch')}</span>
+      </button>
+    </div>
+  </form>
+  {suggestions.length > 0 && (
+    <p class="home-suggestions">
+      <span>{translateMessage(lang, 'trySearching')}</span>
+      {suggestions.map((program, index) => (
+        <span class="home-suggestion">
+          {index > 0 && <span aria-hidden="true">·</span>}
+          <a href={`${searchPath}?q=${encodeURIComponent(program)}`}>{program}</a>
+        </span>
+      ))}
+    </p>
+  )}
+  <a class="home-english" href={localePath(lang, '/programs/?language=en')}>
+    {translateMessage(lang, 'englishPrograms')} <Icon name="arrow" />
+  </a>
+</div>
+
+<script>
+  import { initializeHomeSearch } from '../../browser/home-search';
+
+  const form = document.querySelector<HTMLFormElement>('[data-home-search]');
+  if (form) initializeHomeSearch(form);
+</script>

@@ -9,3 +9,26 @@ const { lang, sections } = Astro.props;
     <a href={`#${section.id}`}>{translateMessage(lang, section.label)}{section.count !== undefined && <span class="count">{section.count}</span>}</a>
   ))}
 </nav>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('.section-nav');
+  if (nav && 'IntersectionObserver' in window) {
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
+    const sections = links.flatMap((link) => {
+      const target = document.getElementById(link.hash.slice(1));
+      return target ? [{ target, link }] : [];
+    });
+    const updateCurrentSection = () => {
+      const navigationBottom = nav.getBoundingClientRect().bottom + 12;
+      const active = sections.findLast(({ target }) => target.getBoundingClientRect().top <= navigationBottom)
+        ?? sections[0];
+      for (const { link } of sections) {
+        if (link === active?.link) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    };
+    const observer = new IntersectionObserver(updateCurrentSection, { rootMargin: '-20% 0px -70% 0px' });
+    sections.forEach(({ target }) => observer.observe(target));
+    updateCurrentSection();
+  }
+</script>

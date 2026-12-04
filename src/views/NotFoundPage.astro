@@ -6,6 +6,8 @@ interface Props { lang: Language }
 const { lang } = Astro.props;
 ---
 <Base title={translateMessage(lang, 'notFoundTitle')} lang={lang} noindex>
-  <h1>{translateMessage(lang, 'notFoundTitle')}</h1>
-  <p><a href={localePath(lang, '/')}>{translateMessage(lang, 'notFoundBack')}</a></p>
+  <section class="section">
+    <h1>{translateMessage(lang, 'notFoundTitle')}</h1>
+    <a class="button" href={localePath(lang, '/')}>{translateMessage(lang, 'notFoundBack')}</a>
+  </section>
 </Base>

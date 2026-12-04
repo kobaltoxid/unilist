@@ -1,6 +1,8 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Deadline from '../components/Deadline.astro';
+import Icon from '../components/site/Icon.astro';
 import AdmissionSection from '../components/university/AdmissionSection.astro';
 import ContactsSection from '../components/university/ContactsSection.astro';
 import DeadlineSection from '../components/university/DeadlineSection.astro';
@@ -8,14 +10,14 @@ import ProgramsSection from '../components/university/ProgramsSection.astro';
 import SectionNav from '../components/university/SectionNav.astro';
 import SourcesSection from '../components/university/SourcesSection.astro';
 import UniversityHeader from '../components/university/UniversityHeader.astro';
-import { translateMessage, localizeText, degreeLevelLabel, formatDate, cityName, localePath, type Language } from '../i18n';
-import { admissionLevels, getAdmissionTrackDeadlines } from '../lib/deadline';
+import { translateMessage, localizeText, degreeLevelLabel, formatDate, cityName, localePath, typeLabel, type Language } from '../i18n';
+import { admissionLevels, currentDateInSofia, getAdmissionTrackDeadlines, getMainAdmissionDeadlines, resolveApplicationDeadline } from '../lib/deadline';
 
 interface Props { u: CollectionEntry<'universities'>; lang: Language }
 const { u, lang } = Astro.props;
 const university = u.data;
 const name = lang === 'en' ? university.nameEn : university.name;
-const verified = formatDate(university.lastVerified, lang);
+const verified = formatDate(new Date(university.lastVerified + 'T00:00:00Z'), lang);
 const hasIntegratedMaster = university.programs.some((program) => program.degree === 'master-after-secondary');
 
 const tracks = admissionLevels.flatMap((level) => {
@@ -25,6 +27,14 @@ const tracks = admissionLevels.flatMap((level) => {
     : localizeText(degreeLevelLabel[level], lang);
   return track ? [{ level, label, track, deadlines: getAdmissionTrackDeadlines(track) }] : [];
 });
+const today = currentDateInSofia();
+const mainDeadlines = getMainAdmissionDeadlines(university.admission);
+const nextDeadline = mainDeadlines.map((deadline) => ({
+  ...deadline,
+  next: resolveApplicationDeadline(deadline.date, today, deadline.project),
+})).filter(({ next }) => !next.past).sort((first, second) =>
+  first.next.date.localeCompare(second.next.date) || Number(first.next.estimated) - Number(second.next.estimated),
+)[0];
 
 const sections = [
   ...(tracks.length > 0 ? [{ id: 'application-deadlines', label: 'sectionDeadlines' as const }] : []),
@@ -67,12 +77,87 @@ const structuredData = [
 ---
 <Base title={translateMessage(lang, 'universityPageTitle', { name })} description={pageDescription} lang={lang} structuredData={structuredData}>
   <article data-pagefind-body>
-    <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
+    <nav class="uni-crumbs" aria-label={lang === 'bg' ? 'Път до страницата' : 'Breadcrumb'} data-pagefind-ignore>
+      <a href={localePath(lang, '/')}>{translateMessage(lang, 'navUniversities')}</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">{name}</span>
+    </nav>
+    <header class="university-head">
+      <UniversityHeader university={university} lang={lang} name={name} verified={verified} />
+    </header>
+    <section class="uni-facts" aria-label={name} data-pagefind-ignore>
+      <div class="uni-fact" data-main-deadlines>
+        <span class="fact-label">{translateMessage(lang, 'nextDeadline')}</span>
+        {mainDeadlines.map((deadline) => (
+          <div class="fact-deadline" hidden={deadline.level !== nextDeadline?.level}>
+            <Deadline date={deadline.date} lang={lang} project={deadline.project} />
+          </div>
+        ))}
+        <span class="meta" data-no-main-deadline hidden={Boolean(nextDeadline)}>{translateMessage(lang, 'deadlineUnknown')}</span>
+      </div>
+      <div class="uni-fact">
+        <span class="fact-label">{translateMessage(lang, 'programsTitle')}</span>
+        <strong>{university.programs.length}</strong>
+      </div>
+      <div class="uni-fact">
+        <span class="fact-label">{translateMessage(lang, 'university')}</span>
+        <strong>{localizeText(typeLabel[university.type], lang)}</strong>
+        <span class="meta">{cityName(university.city, lang)}</span>
+      </div>
+      <div class="uni-actions">
+        {university.applyOnlineUrl && <a class="button uni-button" href={university.applyOnlineUrl} rel="noopener">
+          {translateMessage(lang, 'applyOnline')} <Icon name="arrow" />
+        </a>}
+        <a href={university.website} rel="noopener">{translateMessage(lang, 'officialSite')}</a>
+        {university.admissionsUrl && <a href={university.admissionsUrl} rel="noopener">{translateMessage(lang, 'admissionsSite')}</a>}
+      </div>
+    </section>
     <SectionNav lang={lang} sections={sections} />
-    <DeadlineSection university={university} lang={lang} tracks={tracks} />
+    <DeadlineSection university={university} slug={u.id} lang={lang} tracks={tracks} />
     <ContactsSection contacts={university.contacts} lang={lang} />
     {university.admission && <AdmissionSection admission={university.admission} lang={lang} tracks={tracks} />}
     <ProgramsSection programs={university.programs} lang={lang} />
     <SourcesSection sources={university.sources} lang={lang} verified={verified} />
   </article>
 </Base>
+
+<style>
+  article[data-pagefind-body] { padding-top: var(--space-5); min-width: 0; }
+  .uni-crumbs { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; color: var(--muted); font-size: var(--text-sm); }
+  .university-head { margin: var(--space-3) 0 var(--space-5); }
+  .uni-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(15rem, 1.35fr); gap: 1px; margin: 1rem 0; overflow: hidden; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); }
+  .uni-fact, .uni-actions { background: var(--card); padding: 1rem; }
+  .uni-fact { display: grid; gap: .2rem; align-content: center; }
+  .uni-fact strong { font-size: 1.25rem; }
+  .fact-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; }
+  .uni-actions { display: flex; flex-wrap: wrap; align-content: center; gap: .6rem .8rem; }
+  .uni-actions a { font-size: .88rem; }
+  .uni-button { width: 100%; background: var(--red-700); color: var(--card); border: 0; }
+  .uni-button:hover { background: var(--flag-red); }
+  .fact-deadline :global(.deadline-note) { display: block; margin: 0; font-size: var(--text-sm); }
+  @media (max-width: 760px) {
+    .uni-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .uni-actions { grid-column: 1 / -1; }
+  }
+  @media (max-width: 420px) {
+    .uni-fact:first-child { grid-column: 1 / -1; }
+  }
+</style>
+
+<script>
+  function updateMainDeadline(): void {
+    const facts = document.querySelector<HTMLElement>('[data-main-deadlines]');
+    if (!facts) return;
+    const entries = [...facts.querySelectorAll<HTMLElement>('.fact-deadline')];
+    const nearest = entries.flatMap((entry) => {
+      const deadline = entry.querySelector<HTMLElement>('[data-next]');
+      return deadline?.dataset.next ? [{ entry, date: deadline.dataset.next, estimated: deadline.classList.contains('estimated') }] : [];
+    }).sort((first, second) => first.date.localeCompare(second.date) || Number(first.estimated) - Number(second.estimated))[0];
+    entries.forEach((entry) => { entry.hidden = entry !== nearest?.entry; });
+    const empty = facts.querySelector<HTMLElement>('[data-no-main-deadline]');
+    if (empty) empty.hidden = Boolean(nearest);
+  }
+
+  updateMainDeadline();
+  document.addEventListener('deadlines-updated', updateMainDeadline);
+</script>

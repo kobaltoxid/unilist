@@ -2,8 +2,11 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import UniversityCard from '../components/university/UniversityCard.astro';
-import { translateMessage, cityName, type Language } from '../i18n';
+import HomeSearch from '../components/home/HomeSearch.astro';
+import UpcomingDeadlines from '../components/home/UpcomingDeadlines.astro';
+import { translateMessage, cityName, localizeText, type Language } from '../i18n';
 import { currentDateInSofia } from '../lib/deadline';
+import '../styles/home.css';
 
 interface Props { lang: Language }
 const { lang } = Astro.props;
@@ -16,6 +19,15 @@ const cityKeys = [...new Set(universityCities)].sort((first, second) =>
   cityName(first, lang).localeCompare(cityName(second, lang), lang));
 
 const today = currentDateInSofia();
+const programNames = new Map(universities.flatMap(({ data }) =>
+  data.programs.map(({ name }) => [name.en.toLowerCase(), name] as const),
+));
+const suggestedPrograms = ['software engineering', 'computer science', 'psychology'].flatMap((name) => {
+  const match = programNames.get(name);
+  return match ? [localizeText(match, lang)] : [];
+});
+const programCount = universities.reduce((total, { data }) => total + data.programs.length, 0);
+const formatCount = new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-GB');
 ---
 <Base title={translateMessage(lang, 'homePageTitle')} lang={lang} structuredData={[{
   '@context': 'https://schema.org',
@@ -24,32 +36,68 @@ const today = currentDateInSofia();
   url: new URL(lang === 'en' ? '/en/' : '/', Astro.site).href,
   inLanguage: lang,
 }]}>
-  <h1>{translateMessage(lang, 'homeTitle')}</h1>
-  <p class="lead">{translateMessage(lang, 'homeLead')}</p>
-
-  <div class="filters">
-    <input id="q" type="search" placeholder={translateMessage(lang, 'searchUniversity')} aria-label={translateMessage(lang, 'searchUniversity')} />
-    <select id="city" aria-label={translateMessage(lang, 'colCity')}>
-      <option value="">{translateMessage(lang, 'allCities')}</option>
-      {cityKeys.map((c) => <option value={c}>{cityName(c, lang)}</option>)}
-    </select>
-    <select id="type" aria-label={translateMessage(lang, 'allTypes')}>
-      <option value="">{translateMessage(lang, 'allTypes')}</option>
-      <option value="public">{translateMessage(lang, 'publicPlural')}</option>
-      <option value="private">{translateMessage(lang, 'privatePlural')}</option>
-    </select>
-    <select id="sort" aria-label={translateMessage(lang, 'sortUniversities')}>
-      <option value="name">{translateMessage(lang, 'sortByName')}</option>
-      <option value="deadline">{translateMessage(lang, 'sortByDeadline')}</option>
-    </select>
-  </div>
-
-  <div class="grid" id="list">
-    {universities.map((university, index) => (
-      <UniversityCard university={university} language={lang} order={index} currentDate={today} />
-    ))}
-  </div>
-  <p class="empty" id="empty" hidden>{translateMessage(lang, 'noUniversities')}</p>
+  <section class="home-hero" aria-labelledby="home-title">
+    <div>
+      <h1 id="home-title">{translateMessage(lang, 'homeTitle')}</h1>
+      <p class="lead">{translateMessage(lang, 'homeLead')}</p>
+      <HomeSearch lang={lang} suggestions={suggestedPrograms} />
+    </div>
+    <div class="home-stats">
+      <div><strong>{formatCount.format(universities.length)}</strong><span>{translateMessage(lang, 'institutions')}</span></div>
+      <div><strong>{formatCount.format(programCount)}</strong><span>{translateMessage(lang, 'programsCount')}</span></div>
+    </div>
+  </section>
+  <UpcomingDeadlines universities={universities} lang={lang} today={today} />
+  <section class="home-directory" aria-labelledby="directory-title">
+    <h2 id="directory-title">{translateMessage(lang, 'directoryTitle')}</h2>
+    <div class="filters directory-filters">
+      <label class="directory-query">
+        <span>{translateMessage(lang, 'navSearch')}</span>
+        <input id="q" type="search" placeholder={translateMessage(lang, 'searchUniversity')} />
+      </label>
+      <details class="directory-options" open>
+        <summary>{translateMessage(lang, 'filters')}</summary>
+        <div class="directory-selects">
+          <label>
+            <span>{translateMessage(lang, 'colCity')}</span>
+            <select id="city">
+              <option value="">{translateMessage(lang, 'allCities')}</option>
+              {cityKeys.map((city) => <option value={city}>{cityName(city, lang)}</option>)}
+            </select>
+          </label>
+          <label>
+            <span>{translateMessage(lang, 'institutionType')}</span>
+            <select id="type">
+              <option value="">{translateMessage(lang, 'allTypes')}</option>
+              <option value="public">{translateMessage(lang, 'publicPlural')}</option>
+              <option value="private">{translateMessage(lang, 'privatePlural')}</option>
+            </select>
+          </label>
+          <label>
+            <span>{translateMessage(lang, 'sortUniversities')}</span>
+            <select id="sort">
+              <option value="name">{translateMessage(lang, 'sortByName')}</option>
+              <option value="deadline">{translateMessage(lang, 'sortByDeadline')}</option>
+            </select>
+          </label>
+        </div>
+      </details>
+    </div>
+    <div class="directory-status">
+      <p class="meta" id="directory-count" aria-live="polite"
+        data-template={translateMessage(lang, 'directoryCount', { count: '{count}', total: '{total}' })}>
+        {translateMessage(lang, 'directoryCount', { count: universities.length, total: universities.length })}
+      </p>
+      <button type="button" class="button" id="directory-clear" hidden>{translateMessage(lang, 'clearFilters')}</button>
+    </div>
+    <div class="grid" id="list">
+      {universities.map((university, index) => (
+        <UniversityCard university={university} language={lang} order={index} currentDate={today} />
+      ))}
+    </div>
+    <p class="empty" id="empty" hidden>{translateMessage(lang, 'noUniversities')}</p>
+    <button type="button" class="button home-more" id="directory-more" hidden>{translateMessage(lang, 'searchShowMore')}</button>
+  </section>
 
   <script>
     import { initializeUniversityDirectory } from '../browser/university-directory';
@@ -61,6 +109,10 @@ const today = currentDateInSofia();
       sortSelect: document.getElementById('sort') as HTMLSelectElement,
       list: document.getElementById('list')!,
       emptyState: document.getElementById('empty')!,
+      count: document.getElementById('directory-count')!,
+      options: document.querySelector<HTMLDetailsElement>('.directory-options')!,
+      clearButton: document.querySelector<HTMLButtonElement>('#directory-clear')!,
+      moreButton: document.getElementById('directory-more') as HTMLButtonElement,
     });
   </script>
 </Base>
