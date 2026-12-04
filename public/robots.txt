@@ -6,7 +6,8 @@ Allow: /
 Disallow: /search/
 Disallow: /en/search/
 
+# Google-Extended only controls Gemini training and grounding; Google AI Overviews use the normal Googlebot index.
 User-agent: Google-Extended
-Allow: /
+Disallow: /
 
 Sitemap: https://unilist.bg/sitemap.xml
