@@ -18,6 +18,8 @@ npm run preview    # serve dist/ via wrangler, like production
 npm run deploy     # build + wrangler deploy (needs `npx wrangler login` once)
 ```
 
+The [Open Design React preview](open-design/README.md) runs independently with its sample catalog.
+
 ## Languages
 
 Bulgarian is the default and lives at the site root (`/`, `/universities/<slug>/`). English mirrors every page under `/en/`.
