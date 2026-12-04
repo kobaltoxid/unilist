@@ -1,31 +1,29 @@
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
-import { university as universitySchema, type AdmissionTrack, type University } from '../../src/data/schema.ts';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import type { AdmissionTrack, University } from './schema.ts';
 
-export const root = resolve(import.meta.dirname, '../..');
-export const databaseName = 'unilist-catalog';
+// Build tools and the database scripts run from the repository root.
+const root = process.cwd();
+const databaseName = 'unilist-catalog';
 const configPath = join(root, 'database', 'wrangler.jsonc');
 const localStatePath = join(root, 'database', '.wrangler', 'catalog');
 const admissionLevels = ['bachelor', 'master', 'doctor'] as const;
 type Level = (typeof admissionLevels)[number];
 type Text = { bg: string; en: string };
-export type Row = Record<string, string | number | null>;
+type Row = Record<string, string | number | null>;
 export type CatalogEntry = { slug: string; record: University };
+export type CatalogDatabase = 'local' | 'remote';
 
-export function readCatalog(): CatalogEntry[] {
-  const directory = join(root, 'src', 'data', 'universities');
-  return readdirSync(directory).filter((file) => file.endsWith('.json')).sort().map((file) => {
-    const result = universitySchema.safeParse(JSON.parse(readFileSync(join(directory, file), 'utf8')));
-    if (!result.success) throw new Error(`Invalid university data in ${file}: ${result.error.issues[0]?.message ?? 'unknown error'}`);
-    return { slug: file.slice(0, -'.json'.length), record: result.data };
-  });
-}
+const tableNames = [
+  'universities', 'university_branch_cities', 'university_branches', 'university_sources', 'programs', 'program_forms',
+  'program_exams', 'admission_tracks', 'admission_track_items', 'admission_key_dates', 'admission_deadlines', 'contacts', 'contact_phones',
+] as const;
+type CatalogTables = Record<(typeof tableNames)[number], Row[]>;
 
-export function readTarget(): '--local' | '--remote' {
-  const target = process.argv.find((argument) => argument === '--local' || argument === '--remote');
-  if (!target) throw new Error('Pass --local or --remote.');
-  return target;
+// Production D1 is the source of truth; CATALOG_DATABASE=local reads the copy made by `npm run db:pull`.
+export function readCatalogDatabaseSetting(): CatalogDatabase {
+  return process.env.CATALOG_DATABASE === 'local' ? 'local' : 'remote';
 }
 
 // Local runs use Wrangler's simulated D1; remote runs use the Cloudflare CLI (`cf`), which addresses the database by id.
@@ -43,45 +41,32 @@ function readRemoteDatabaseId(): string {
   return id;
 }
 
-function parseResults(output: string): Row[] {
-  return (JSON.parse(output) as Array<{ results: Row[] }>).flatMap(({ results }) => results);
-}
-
-export function applyMigrations(target: '--local' | '--remote'): string {
-  if (target === '--local') return runLocalWrangler('migrations', 'apply');
+export function applyMigrations(database: CatalogDatabase): string {
+  if (database === 'local') return runLocalWrangler('migrations', 'apply');
   return run('cf', ['d1', 'migrations', 'apply', readRemoteDatabaseId(), '--dir', join(root, 'database', 'migrations')]);
 }
 
-export function queryRows(target: '--local' | '--remote', sql: string): Row[] {
-  if (target === '--local') return parseResults(runLocalWrangler('execute', '--json', '--command', sql));
-  return parseResults(run('cf', ['d1', 'query', readRemoteDatabaseId(), '--sql', sql]));
+// Reads every catalog table in one request, so a build makes a single call to D1.
+function readCatalogTables(database: CatalogDatabase): CatalogTables {
+  const sql = tableNames.map((name) => `SELECT * FROM ${name};`).join('\n');
+  const output = database === 'local'
+    ? runLocalWrangler('execute', '--json', '--command', sql)
+    : run('cf', ['d1', 'query', readRemoteDatabaseId(), '--sql', sql]);
+  const results = (JSON.parse(output) as Array<{ results: Row[] }>).map(({ results: rows }) => rows);
+  if (results.length !== tableNames.length) throw new Error(`Expected ${tableNames.length} result sets from D1, got ${results.length}.`);
+  return Object.fromEntries(tableNames.map((name, index) => [name, results[index]])) as CatalogTables;
 }
 
-// D1 rejects SQL text over 100 KB, so remote runs send the statements in smaller batches.
-export function executeStatements(target: '--local' | '--remote', statements: string[]): void {
-  if (target === '--local') {
-    const sqlPath = join(localStatePath, '..', 'catalog-sync.sql');
-    mkdirSync(dirname(sqlPath), { recursive: true });
-    writeFileSync(sqlPath, `${statements.join('\n')}\n`);
-    runLocalWrangler('execute', '--yes', '--file', sqlPath);
-    return;
-  }
-  const id = readRemoteDatabaseId();
-  const maximumBatchBytes = 90_000;
-  let batch: string[] = [];
-  let batchBytes = 0;
-  const send = () => {
-    if (batch.length) run('cf', ['d1', 'query', id, '--sql', batch.join('\n')]);
-    batch = [];
-    batchBytes = 0;
-  };
-  for (const statement of statements) {
-    const size = Buffer.byteLength(statement) + 1;
-    if (batchBytes + size > maximumBatchBytes) send();
-    batch.push(statement);
-    batchBytes += size;
-  }
-  send();
+export function readCatalog(database: CatalogDatabase): CatalogEntry[] {
+  return rebuildCatalog(readCatalogTables(database)).sort((first, second) => first.slug.localeCompare(second.slug));
+}
+
+// Replaces the whole local copy. Production is changed only through SQL and migrations, never by this function.
+export function replaceLocalCatalog(catalog: CatalogEntry[]): void {
+  const sqlPath = join(localStatePath, '..', 'catalog-pull.sql');
+  mkdirSync(dirname(sqlPath), { recursive: true });
+  writeFileSync(sqlPath, `${buildCatalogStatements(catalog).join('\n')}\n`);
+  runLocalWrangler('execute', '--yes', '--file', sqlPath);
 }
 
 function sqlValue(value: string | number | boolean | null | undefined): string {
@@ -119,7 +104,7 @@ function trackStatements(slug: string, level: Level, track: AdmissionTrack): str
 }
 
 // Deletes every university first; the foreign keys cascade the delete to all child tables.
-export function buildCatalogStatements(catalog: CatalogEntry[]): string[] {
+function buildCatalogStatements(catalog: CatalogEntry[]): string[] {
   let programId = 0;
   let contactId = 0;
   const statements = ['DELETE FROM universities;'];
@@ -170,13 +155,7 @@ function readText(row: Row, prefix: string): Text | undefined {
   return typeof bg === 'string' && typeof en === 'string' ? { bg, en } : undefined;
 }
 
-export type CatalogTables = Record<
-  'universities' | 'university_branch_cities' | 'university_branches' | 'university_sources' | 'programs' | 'program_forms' |
-  'program_exams' | 'admission_tracks' | 'admission_track_items' | 'admission_key_dates' | 'admission_deadlines' | 'contacts' | 'contact_phones',
-  Row[]
->;
-
-export function rebuildCatalog(tables: CatalogTables): CatalogEntry[] {
+function rebuildCatalog(tables: CatalogTables): CatalogEntry[] {
   const bySlug = (rows: Row[], slug: string) => rows.filter((row) => row.university_slug === slug).sort((a, b) => Number(a.position) - Number(b.position));
   const byParent = (rows: Row[], column: string, id: unknown) => rows.filter((row) => row[column] === id).sort((a, b) => Number(a.position) - Number(b.position));
   const texts = (rows: Row[], prefix: string) => rows.map((row) => readText(row, prefix)!);
