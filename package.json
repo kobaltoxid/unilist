@@ -7,7 +7,9 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "wrangler dev",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy && npm run db:sync:production",
+    "db:sync": "node scripts/database/sync.ts --local && node scripts/database/verify.ts --local",
+    "db:sync:production": "node scripts/database/sync.ts --remote && node scripts/database/verify.ts --remote"
   },
   "dependencies": {
     "astro": "^7.4.14"

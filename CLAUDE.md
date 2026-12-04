@@ -10,6 +10,8 @@ It covers every Bulgarian university: programs, admission documents, exams, key 
 - Bulgarian is the default at the site root. English pages live under `/en/` and share the same views.
 - Call hours: each contact has `callHours`, defaulting to Mon–Fri 09:00–13:00 Europe/Sofia, because offices
   rarely answer after ~13:00. `source` is "default" | "official" | "observed". The live badge updates in `src/browser/call-hours.ts`.
+- Catalog database: the production D1 database `unilist-catalog` is a relational copy of the JSON catalog, refreshed by
+  `npm run db:sync:production` (also part of `npm run deploy`). The JSON files stay the source of truth, and the site does not read D1.
 - Data: one JSON per university in src/data/universities/, validated by src/content.config.ts.
   Only enter facts from official university sources; record them in `sources` and set `lastVerified`.
   Never invent phone numbers or documents. Mark gaps with `completeness`.

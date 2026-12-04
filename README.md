@@ -58,17 +58,19 @@ Key fields:
 The [NEAA institutional register](https://www.neaa.government.bg/akreditirani-institucii/visshi-uchilischa)
 is the roster reference. Records with a refused renewal and no newer verified grant are kept outside the public directory.
 
-## Local catalog database
+## Catalog database (D1)
 
-The local Cloudflare D1 database stores the bilingual university records and exposes SQL views for programs and teaching locations.
-Wrangler applies the numbered SQL files in `database/migrations/` in order and records the migrations it has applied.
-The Astro build continues to read the university JSON files.
+The university JSON files stay the source of truth, and the Astro build reads them directly. The `unilist-catalog` D1 database
+holds the same catalog in relational tables (universities, programs, admission tracks, deadlines, contacts and sources), so it can be
+queried with SQL. The views `university_program_catalog` and `university_campus_catalog` give a flat list of programs and teaching locations.
+The site Worker does not bind the database and stays static.
 
 ```sh
-npx wrangler d1 migrations apply unilist-local --local --config database/wrangler.local.jsonc --persist-to database/.wrangler/catalog
-node scripts/database/seed-local.ts
-node scripts/database/verify-local.ts
+npm run db:sync              # local D1 under the ignored database/.wrangler/catalog/
+npm run db:sync:production   # production D1, needs `cf` (the Cloudflare CLI) to be signed in
 ```
 
-Run the seed again after editing the JSON catalog. It updates records by university slug, and the views reflect those updates.
-The local database lives under the ignored `database/.wrangler/catalog/` directory.
+Each sync applies the numbered migrations in `database/migrations/`, replaces all catalog rows from the JSON files, and then
+rebuilds every university from D1 and fails when any record differs from its JSON file. `npm run deploy` runs the production sync
+after the site is deployed. During a production sync, readers can briefly see a partly loaded catalog, because the rows are sent
+in several batches. Change the schema only through a new migration file, and update `scripts/database/catalog.ts` with it.

@@ -1,0 +1,13 @@
+{
+  // Catalog database only. The site in ../wrangler.jsonc stays a static-only Worker and does not bind it.
+  "name": "unilist-catalog",
+  "compatibility_date": "2026-12-03",
+  "d1_databases": [
+    {
+      "binding": "UNILIST_DB",
+      "database_name": "unilist-catalog",
+      "database_id": "9f272c92-5fa4-45b2-b23e-61de937ddd99",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
