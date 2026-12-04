@@ -25,7 +25,7 @@
     { "name": { "bg": "Управление на международни бизнес проекти", "en": "International Business Projects Management" }, "degree": "master", "url": "https://www.vfu.bg/admissions/master/programs-in-english-2.html" },
     { "name": { "bg": "Международни финанси", "en": "International Finance" }, "degree": "master", "language": "en", "url": "https://www.vfu.bg/admissions/master/programs-in-english-2.html" },
     { "name": { "bg": "Наука за данните", "en": "Data Science" }, "degree": "master", "language": "en", "url": "https://www.vfu.bg/ects-guide/data-science-2.html" },
-    { "name": { "bg": "Софтуерно инженерство и мениджмънт", "en": "Software Engineering and Management" }, "degree": "master", "url": "https://www.vfu.bg/admissions/master/programs-in-english-2.html" },
+    { "name": { "bg": "Софтуерно инженерство и мениджмънт", "en": "Software Engineering and Management" }, "degree": "master", "url": "https://ects.vfu.bg/%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%8A%D1%80/" },
     { "name": { "bg": "Изкуства и събитиен мениджмънт", "en": "Art, Design and Event Management" }, "degree": "master", "language": "en", "url": "https://www.vfu.bg/admissions/master/programs-in-english-2.html" },
     {
       "name": {

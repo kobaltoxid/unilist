@@ -28,7 +28,7 @@ const nearestDeadline = deadlines
     Number(first.next.estimated) - Number(second.next.estimated))[0];
 ---
 
-<a class="card" href={localePath(language, `/universities/${university.id}/`)} data-index={order}
+<a class="card" href={localePath(language, `/universities/${university.id}/`)} data-index={order} style={`--card-order: ${order}`}
   data-name={searchableNames} data-city={[city, ...(branchCities ?? [])].join(' ')} data-type={type}>
   <h3>{language === 'en' ? nameEn : name}</h3>
   <div class="meta">{cityName(city, language)}{branchNames && ` · ${translateMessage(language, 'branches')}: ${branchNames}`}</div>

@@ -15,9 +15,19 @@ export function findSharedProgramUrls(programs: Program[]): Set<string> {
  */
 export function programHref(program: Program, sharedUrls: Set<string>): string | undefined {
   const { url } = program;
-  if (!url || !sharedUrls.has(url) || url.includes('#') || /\.pdf($|\?)/i.test(url)) return url;
-  const names = [...new Set([program.name.bg, program.name.en].map(searchableName).filter(Boolean))];
-  return `${url}#:~:${names.map((name) => `text=${encodeTextDirective(name)}`).join('&')}`;
+  if (!url || !sharedUrls.has(url) || !acceptsTextFragment(url)) return url;
+  return `${url}${textFragment(program.name.bg, program.name.en)}`;
+}
+
+/** Whether a link to this URL can carry a text fragment. */
+export function acceptsTextFragment(url: string): boolean {
+  return !url.includes('#') && !/\.pdf($|\?)/i.test(url);
+}
+
+/** A text fragment that asks the browser to scroll to either name of the program. */
+export function textFragment(...names: string[]): string {
+  const searchable = [...new Set(names.map(searchableName).filter(Boolean))];
+  return `#:~:${searchable.map((name) => `text=${encodeTextDirective(name)}`).join('&')}`;
 }
 
 // Parenthesised remarks and suffixes such as "– англоезично обучение" rarely appear verbatim on the source page.

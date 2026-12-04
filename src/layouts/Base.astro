@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/site-header.css';
+import '../styles/motion.css';
 import { translateMessage, localePath, alternatePath, type Language } from '../i18n';
 interface Props { title: string; description?: string; lang: Language; noindex?: boolean; structuredData?: object[] }
 const { title, lang, description = translateMessage(lang, 'siteDescription'), noindex = false, structuredData = [] } = Astro.props;
@@ -48,8 +49,8 @@ const nav = [
           {nav.map((item) => (
             <a href={localePath(lang, item.href)} aria-current={item.active ? 'page' : undefined}>{translateMessage(lang, item.key)}</a>
           ))}
-          <a class="lang-switch" href={other.href} hreflang={other.lang} lang={other.lang}>{translateMessage(lang, 'switchLabel')}</a>
         </nav>
+        <a class="lang-switch" href={other.href} hreflang={other.lang} lang={other.lang}>{translateMessage(lang, 'switchLabel')}</a>
       </div>
     </header>
     <main class="wrap">

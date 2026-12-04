@@ -1,30 +1,74 @@
 ---
 import Base from '../layouts/Base.astro';
-import { translateMessage, type Language } from '../i18n';
+import { cities } from '../data/cities';
+import { degrees } from '../data/schema';
+import { translateMessage, localizeText, localePath, degreeLabel, typeLabel, type Language } from '../i18n';
 
 interface Props { lang: Language }
 const { lang } = Astro.props;
-const translations = {
+const pagefindTranslations = {
   placeholder: translateMessage(lang, 'searchPlaceholder'),
   zero_results: translateMessage(lang, 'searchZero'),
   clear_search: translateMessage(lang, 'searchClear'),
 };
+const labels = {
+  language: lang,
+  universityPath: localePath(lang, '/universities/'),
+  degrees: Object.fromEntries(degrees.map((degree) => [degree, localizeText(degreeLabel[degree], lang)])),
+  cities: Object.fromEntries(Object.entries(cities).map(([key, name]) => [key, name[lang]])),
+  types: { public: localizeText(typeLabel.public, lang), private: localizeText(typeLabel.private, lang) },
+  programResults: translateMessage(lang, 'searchProgramResults'),
+  universityResults: translateMessage(lang, 'searchUniversityResults'),
+  universityResultOne: translateMessage(lang, 'searchUniversityResultOne'),
+  noPrograms: translateMessage(lang, 'noPrograms'),
+  noUniversities: translateMessage(lang, 'noUniversities'),
+  startTyping: translateMessage(lang, 'searchStartTyping'),
+  moreOffers: translateMessage(lang, 'searchMoreOffers'),
+  loadError: translateMessage(lang, 'searchLoadError'),
+  officialPage: translateMessage(lang, 'officialPage'),
+};
+const cityOptions = Object.entries(cities).sort(([, first], [, second]) => first[lang].localeCompare(second[lang], lang));
 ---
 <Base title={translateMessage(lang, 'searchTitle')} lang={lang} noindex>
   <h1>{translateMessage(lang, 'searchTitle')}</h1>
   <p class="lead">{translateMessage(lang, 'searchLead')}</p>
-  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-  <div id="search" data-translations={JSON.stringify(translations)}></div>
-  <p class="meta" id="dev-note" hidden>{translateMessage(lang, 'searchDevNote')}</p>
+
+  <div class="search-scopes" role="tablist" aria-label={translateMessage(lang, 'searchTitle')}>
+    <button type="button" role="tab" data-scope="programs" aria-selected="true">{translateMessage(lang, 'searchScopePrograms')}</button>
+    <button type="button" role="tab" data-scope="universities" aria-selected="false">{translateMessage(lang, 'searchScopeUniversities')}</button>
+    <button type="button" role="tab" data-scope="all" aria-selected="false">{translateMessage(lang, 'searchScopeAll')}</button>
+  </div>
+
+  <div id="quick-search" data-labels={JSON.stringify(labels)}>
+    <div class="filters">
+      <input id="search-query" type="search" autocomplete="off" enterkeyhint="search"
+        data-placeholder-programs={translateMessage(lang, 'searchProgram')}
+        data-placeholder-universities={translateMessage(lang, 'searchUniversity')}
+        placeholder={translateMessage(lang, 'searchProgram')} aria-label={translateMessage(lang, 'searchTitle')} />
+      <select id="search-degree" aria-label={translateMessage(lang, 'colDegree')}>
+        <option value="">{translateMessage(lang, 'allDegrees')}</option>
+        {degrees.map((degree) => <option value={degree}>{localizeText(degreeLabel[degree], lang)}</option>)}
+      </select>
+      <select id="search-city" aria-label={translateMessage(lang, 'colCity')}>
+        <option value="">{translateMessage(lang, 'allCities')}</option>
+        {cityOptions.map(([key, name]) => <option value={key}>{name[lang]}</option>)}
+      </select>
+    </div>
+    <p class="meta search-summary" id="search-summary" aria-live="polite"></p>
+    <ol class="search-results" id="search-results"></ol>
+    <button type="button" class="show-more" id="search-more" hidden>{translateMessage(lang, 'searchShowMore')}</button>
+  </div>
+
+  <div id="full-search" hidden data-translations={JSON.stringify(pagefindTranslations)}>
+    <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+    <div id="search"></div>
+    <p class="meta" id="dev-note" hidden>{translateMessage(lang, 'searchDevNote')}</p>
+  </div>
+
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script>
-    import { initializeSiteSearch } from '../browser/site-search';
+    import { initializeSearchPage } from '../browser/search-page';
 
-    const root = document.getElementById('search')!;
-    initializeSiteSearch(
-      root,
-      document.getElementById('dev-note')!,
-      JSON.parse(root.dataset.translations!),
-    );
+    initializeSearchPage(document.getElementById('quick-search')!, document.getElementById('full-search')!);
   </script>
 </Base>

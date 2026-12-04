@@ -1,18 +1,54 @@
+/* A dark header with the Bulgarian flag as three stripes underneath, so the white stripe stays visible. */
 .site-header {
-  background: var(--card);
-  border-bottom: 3px solid transparent;
-  border-image: linear-gradient(90deg, #f8fafc 0 33.33%, #238b68 33.33% 66.66%, #bd3b32 66.66%) 1;
+  --header-bg: #123d2b;
+  background: var(--header-bg);
+  color: #fff;
+}
+.site-header::after {
+  content: '';
+  display: block;
+  height: 9px;
+  background: linear-gradient(180deg, #ffffff 0 33.4%, #00966e 33.4% 66.7%, #d62612 66.7%);
 }
 
-.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 60px; }
-.logo { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--ink); }
-.logo .brand-suffix { color: var(--brand); }
-.site-header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.1rem; }
-.site-header nav a { text-decoration: none; color: var(--muted); font-weight: 500; }
-.site-header nav a[aria-current='page'] { color: var(--brand); }
-.lang-switch { border: 1px solid var(--line); border-radius: 999px; padding: 0.1rem 0.7rem; }
+.header-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: 'logo nav switch';
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 58px;
+}
+.logo { grid-area: logo; font-weight: 700; font-size: 1.25rem; text-decoration: none; color: #fff; }
+.logo .brand-suffix { color: #7ee2b0; }
+.site-header nav { grid-area: nav; display: flex; justify-content: flex-end; gap: 0.25rem; }
+.site-header nav a {
+  text-decoration: none; color: rgba(255, 255, 255, 0.82); font-weight: 500;
+  padding: 0.35rem 0.7rem; border-radius: 999px; white-space: nowrap;
+}
+.site-header nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.site-header nav a[aria-current='page'] { color: var(--header-bg); background: #fff; }
+.lang-switch {
+  grid-area: switch; color: #fff; text-decoration: none; font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 999px; padding: 0.25rem 0.75rem; white-space: nowrap;
+}
+.lang-switch:hover { background: rgba(255, 255, 255, 0.12); }
 
+/* Phones: logo and language on the first row, the menu on its own row that scrolls sideways if needed. */
 @media (max-width: 640px) {
-  .header-inner { height: auto; min-height: 60px; padding-top: 0.7rem; padding-bottom: 0.7rem; }
-  .site-header nav { gap: 0.8rem; font-size: 0.92rem; }
+  .header-inner {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'logo switch' 'nav nav';
+    gap: 0.4rem 0.75rem;
+    padding-top: 0.6rem;
+    padding-bottom: 0.5rem;
+  }
+  .site-header nav { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -0.25rem; }
+  .site-header nav::-webkit-scrollbar { display: none; }
+  .site-header nav a { padding: 0.4rem 0.8rem; font-size: 0.95rem; }
+}
+
+@media (max-width: 420px) {
+  .site-header nav { gap: 0; }
+  .site-header nav a { padding: 0.35rem 0.42rem; font-size: 0.82rem; }
 }

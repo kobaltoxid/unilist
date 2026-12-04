@@ -35,6 +35,7 @@ h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
   font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card);
 }
 .filters input { flex: 1 1 260px; }
+.filters select { min-width: 0; max-width: 100%; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; }
 .card {
@@ -142,4 +143,38 @@ details[open] > summary::before { transform: rotate(90deg); }
   .phones a { display: inline-block; padding: 0.2rem 0; }
   .filters input, .filters select { flex: 1 1 100%; }
   .site-footer { margin-top: 2.5rem; padding: 1.5rem 0; }
+}
+
+/* Search page: scope tabs and grouped program results. */
+.search-scopes { display: inline-flex; gap: 0.25rem; padding: 0.25rem; margin-top: 0.75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); max-width: 100%; overflow-x: auto; }
+.search-scopes button { font: inherit; font-weight: 600; border: 0; border-radius: 999px; padding: 0.4rem 1rem; background: transparent; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.search-scopes button[aria-selected='true'] { background: var(--brand); color: #fff; }
+#quick-search .filters { margin-top: 1rem; }
+.search-summary { margin: 0.25rem 0 0.5rem; }
+.search-results { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.result-group { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.75rem 1rem; }
+.result-title { display: block; font-weight: 700; font-size: 1.02rem; color: var(--ink); text-decoration: none; margin-bottom: 0.3rem; }
+a.result-title { color: var(--brand); }
+.result-title mark, .result-group mark { background: #fde68a; color: inherit; border-radius: 3px; padding: 0 0.05em; }
+.result-offers { list-style: none; padding: 0 !important; margin: 0; }
+.result-offers li { padding: 0.3rem 0; border-top: 1px solid var(--line); line-height: 1.4; }
+.result-offers li:first-child { border-top: 0; }
+.result-offers a { font-weight: 600; }
+.official-link { font-size: 0.85rem; font-weight: 400 !important; white-space: nowrap; }
+.more-offers, .show-more {
+  font: inherit; font-size: 0.9rem; margin-top: 0.35rem; padding: 0.3rem 0.8rem; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--bg); color: var(--brand); cursor: pointer;
+}
+.show-more { display: block; margin: 0.9rem auto 0; padding: 0.5rem 1.4rem; background: var(--card); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .search-scopes { display: flex; }
+  .search-scopes button { flex: 1; padding: 0.45rem 0.35rem; font-size: 0.9rem; }
+  .result-group { padding: 0.65rem 0.75rem; }
+  .result-offers .meta { display: block; }
+}
+
+@media (max-width: 360px) {
+  .search-scopes { gap: 0.1rem; padding: 0.2rem; }
+  .search-scopes button { padding: 0.4rem 0.15rem; font-size: 0.78rem; }
 }

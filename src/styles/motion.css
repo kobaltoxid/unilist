@@ -1,0 +1,41 @@
+/* Light motion. Every rule here is switched off when the visitor asks for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Pages fade into each other where the browser supports cross-page view transitions. */
+  @view-transition { navigation: auto; }
+  .site-header { view-transition-name: site-header; }
+  ::view-transition-old(root) { animation: 90ms ease-in both fade-out; }
+  ::view-transition-new(root) { animation: 140ms ease-out both rise-in; }
+
+  /* Content rises in quickly. The first cards follow each other, and the whole cascade ends within about 0.3 s. */
+  main > h1, main > .lead, main > article > h1, .section { animation: rise-in 180ms ease-out both; }
+  .grid .card { animation: rise-in 200ms ease-out both; animation-delay: calc(min(var(--card-order, 0), 8) * 15ms); }
+
+  .card, .section-nav a, .site-header nav a, .lang-switch, .program-list li {
+    transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease, background-color 120ms ease, color 120ms ease;
+  }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px -12px rgba(18, 61, 43, 0.45); }
+  a.card:active { transform: translateY(-1px); }
+  .section-nav a:hover { transform: translateY(-1px); }
+  .program-list li:hover { background: linear-gradient(90deg, var(--brand-soft), transparent 70%); }
+
+  /* Folding blocks open and close smoothly in browsers that can animate to auto height. */
+  :root { interpolate-size: allow-keywords; }
+  details::details-content {
+    block-size: 0; overflow: clip; opacity: 0;
+    transition: block-size 180ms ease-out, opacity 140ms ease-out, content-visibility 180ms allow-discrete;
+  }
+  details[open]::details-content { block-size: auto; opacity: 1; }
+
+  /* The live "good time to call" badge has a soft pulsing dot. */
+  .hours.open .status::before {
+    content: ''; display: inline-block; width: 0.5em; height: 0.5em; margin-right: 0.4em; border-radius: 50%;
+    background: currentColor; vertical-align: 0.1em; animation: pulse 1.8s ease-out infinite;
+  }
+}
+
+@keyframes rise-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes fade-out { to { opacity: 0; } }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 55%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 0.45em transparent; }
+}

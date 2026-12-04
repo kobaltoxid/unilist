@@ -13,6 +13,7 @@ export function initializeSiteSearch(
   root: HTMLElement,
   developmentNote: HTMLElement,
   translations: SearchTranslations,
+  initialQuery = '',
 ): void {
   const PagefindUI = (window as PagefindWindow).PagefindUI;
   if (!PagefindUI) {
@@ -21,19 +22,14 @@ export function initializeSiteSearch(
   }
 
   new PagefindUI({
-    element: '#search',
+    element: `#${root.id}`,
     showSubResults: true,
     showImages: false,
     translations,
   });
-  applyQueryParameter(root);
-}
-
-function applyQueryParameter(root: HTMLElement): void {
-  const query = new URLSearchParams(location.search).get('q');
   const input = root.querySelector<HTMLInputElement>('input');
-  if (query && input) {
-    input.value = query;
+  if (initialQuery && input) {
+    input.value = initialQuery;
     input.dispatchEvent(new Event('input'));
   }
 }
