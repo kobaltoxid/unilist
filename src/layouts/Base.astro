@@ -49,6 +49,13 @@ const absolute = (pathname: string) => new URL(pathname, Astro.site).href;
 
       initializeCallHours();
       initializeApplicationDeadlines();
+      // Links to other sites open in a new tab. The target is set on click, so links that scripts add later are covered too.
+      document.addEventListener('click', (event) => {
+        const link = (event.target as Element | null)?.closest?.('a[href]');
+        if (!(link instanceof HTMLAnchorElement) || !/^https?:$/.test(link.protocol) || link.origin === location.origin) return;
+        link.target = '_blank';
+        link.rel = 'noopener';
+      });
       const languageSwitch = document.querySelector<HTMLAnchorElement>('.lang-switch');
       if (languageSwitch) {
         const path = languageSwitch.pathname;

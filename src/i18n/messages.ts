@@ -24,9 +24,9 @@ const interfaceMessages = {
   },
   footerMore: { bg: 'Още за това', en: 'More about this' },
   footerSourcesTitle: { bg: 'Проверете преди да кандидатствате', en: 'Double-check first' },
-  footerDeadlineAdvice: {
-    bg: 'Запазете сроковете с „Добави в календара“ и си оставете време за документите.',
-    en: 'Use “Add to calendar” to save deadlines and leave time to gather your documents.',
+  footerCallAdvice: {
+    bg: 'Приемните комисии обикновено вдигат телефона в делнични дни между 9:00 и 13:00.',
+    en: 'Admissions offices usually answer the phone on weekdays between 09:00 and 13:00.',
   },
   footerSourcesAdvice: {
     bg: 'Проверете датата на проверка и източниците в профила на университета.',
@@ -34,7 +34,7 @@ const interfaceMessages = {
   },
   footerFreeTitle: { bg: 'Информацията е безплатна', en: 'Free to use' },
   footerFreeAdvice: { bg: 'Можете да споделите справочника с приятели и семейство.', en: 'Share the directory with friends and family.' },
-  footerReminderTitle: { bg: 'Сложете си напомняне', en: 'Set a reminder' },
+  footerCallTitle: { bg: 'Обадете се сутрин', en: 'Call in the morning' },
   footerLuck: { bg: 'Успех с кандидатстването!', en: 'Good luck with your application!' },
   homeTitle: { bg: 'Намерете къде да учите в България', en: 'Find where to study in Bulgaria' },
   homeLead: {
@@ -73,7 +73,6 @@ const interfaceMessages = {
   sortUniversities: { bg: 'Подреждане на университетите', en: 'Sort universities' },
   noUniversities: { bg: 'Няма намерени университети.', en: 'No universities found.' },
   programsCount: { bg: 'специалности', en: 'programs' },
-  partialData: { bg: 'Непълни данни', en: 'Partial data' },
   branches: { bg: 'филиали', en: 'branches' },
   bachelorDeadline: { bg: 'Бакалавър', en: 'Bachelor' },
   programsTitle: { bg: 'Специалности', en: 'Programs' },
@@ -86,8 +85,8 @@ const interfaceMessages = {
   searchAllContent: { bg: 'Търси във всички страници', en: 'Search all site content' },
   showAllUniversities: { bg: 'Всички {count} университета', en: 'All {count} universities' },
   catalogCoverage: {
-    bg: 'Данните са пълни за {complete} от {total} висши училища. При останалите някои специалности може да липсват, затова проверете и официалния сайт.',
-    en: 'Data is complete for {complete} of {total} institutions. The others may be missing programs, so also check the official website.',
+    bg: 'Списъците със специалности може да са непълни или остарели. Проверете в сайта на университета, преди да кандидатствате.',
+    en: 'Program lists may be incomplete or out of date. Check the university website before you apply.',
   },
   programsDescription: { bg: 'Специалности във висшите училища в България.', en: 'Programs at Bulgarian higher education institutions.' },
   programsLead: { bg: '{programs} специалности в {universities} висши училища.', en: '{programs} programs at {universities} institutions.' },
@@ -130,9 +129,9 @@ const interfaceMessages = {
   officialSite: { bg: 'Официален сайт', en: 'Official website' },
   admissionsSite: { bg: 'Сайт за прием', en: 'Admissions' },
   applyOnline: { bg: 'Онлайн кандидатстване', en: 'Apply online' },
-  incompleteNotice: {
-    bg: '{status}: все още допълваме данните за този университет. Проверено на {date}.',
-    en: '{status}: we are still completing the data for this university. Checked on {date}.',
+  outdatedNotice: {
+    bg: 'Информацията може да е остаряла. Последна проверка: {date}. Потвърдете в официалния сайт, преди да кандидатствате.',
+    en: 'This information may be out of date. Last checked on {date}. Confirm on the official website before you apply.',
   },
   deadlinesTitle: { bg: 'Срокове за кандидатстване', en: 'Application deadlines' },
   deadlinesLead: {

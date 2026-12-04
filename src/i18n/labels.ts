@@ -27,12 +27,6 @@ export const typeLabel: Record<string, Text> = {
   private: { bg: 'Частен', en: 'Private' },
 };
 
-export const completenessLabel: Record<string, Text> = {
-  complete: { bg: 'Пълна информация', en: 'Complete' },
-  partial: { bg: 'Частична информация', en: 'Partial information' },
-  stub: { bg: 'Начална информация', en: 'Basic information' },
-};
-
 const languageNames: Record<string, Text> = {
   bg: { bg: 'български', en: 'Bulgarian' },
   en: { bg: 'английски', en: 'English' },

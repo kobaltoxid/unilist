@@ -103,7 +103,6 @@ th, td { text-align: left; padding: 0.5rem 0.4rem; border-bottom: 1px solid var(
 th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
 
 
-.notice { background: var(--off-soft); color: var(--off); border-radius: 8px; padding: 0.7rem 1rem; font-size: 0.92rem; }
 .sources { font-size: 0.85rem; color: var(--muted); word-break: break-all; }
 .empty { border: 1px dashed #b9c3cb; border-radius: var(--radius); color: var(--muted); background: var(--card); padding: var(--space-5); text-align: center; }
 [hidden] { display: none !important; }
@@ -183,7 +182,6 @@ details[open] > summary::before { transform: rotate(45deg); }
   .lead { font-size: 1rem; }
   .section { padding: 0.85rem 0.9rem; border-radius: 8px; margin-top: 0.75rem; }
   .section-nav { margin: 0.6rem -1rem 0; padding: 0.45rem 1rem; }
-  .notice { padding: 0.55rem 0.75rem; font-size: 0.88rem; }
   table { display: block; overflow-x: auto; }
   .deadline-list > li { grid-template-columns: 1fr; }
   .contacts { grid-template-columns: 1fr; }

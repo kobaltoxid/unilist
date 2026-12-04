@@ -13,7 +13,7 @@ interface Props {
 
 const { university, language, order, currentDate } = Astro.props;
 const { data } = university;
-const { name, nameEn, city, shortName, shortNameEn, type, branches, branchCities, programs, completeness } = data;
+const { name, nameEn, city, shortName, shortNameEn, type, branches, branchCities, programs } = data;
 const fullName = language === 'en' ? nameEn : name;
 const abbreviation = language === 'en' ? shortNameEn : shortName;
 const searchableNames = [name, shortName, nameEn, shortNameEn].filter(Boolean).join(' ').toLowerCase();
@@ -46,7 +46,5 @@ const leadDeadline = selectLeadDeadline(deadlines);
   ))}
   <span class="meta" data-no-deadline hidden={Boolean(leadDeadline)}>{translateMessage(language, 'deadlineUnknown')}</span>
   <div class="tags">
-    <span class="tag">{programs.length} {translateMessage(language, 'programsCount')}</span>
-    {completeness !== 'complete' && <span class="meta">{translateMessage(language, 'partialData')}</span>}
-  </div>
+    <span class="tag">{programs.length} {translateMessage(language, 'programsCount')}</span>  </div>
 </a>

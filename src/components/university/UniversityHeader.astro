@@ -1,7 +1,8 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import type { Language } from '../../i18n';
-import { translateMessage, localizeText, cityName, typeLabel, completenessLabel } from '../../i18n';
+import { translateMessage, localizeText, cityName, typeLabel } from '../../i18n';
+import Icon from '../site/Icon.astro';
 
 interface Props { university: CollectionEntry<'universities'>['data']; lang: Language; name: string; verified: string }
 const { university, lang, name, verified } = Astro.props;
@@ -11,13 +12,17 @@ const { university, lang, name, verified } = Astro.props;
   {localizeText(typeLabel[university.type], lang)} {translateMessage(lang, 'university')} · {cityName(university.city, lang)}{university.branches.length > 0 && ` · ${translateMessage(lang, 'branches')}: ${university.branches.map((branch) => localizeText(branch, lang)).join(', ')}`}
   {university.address && <> · {localizeText(university.address, lang)}</>}
 </p>
-{university.completeness !== 'complete' && (
-  <p class="notice" data-pagefind-ignore>
-    {translateMessage(lang, 'incompleteNotice', { status: localizeText(completenessLabel[university.completeness], lang), date: verified })}
-  </p>
-)}
+<p class="outdated-note" data-pagefind-ignore>
+  <Icon name="refresh" />
+  <span>{translateMessage(lang, 'outdatedNotice', { date: verified })}</span>
+</p>
 
 <style>
   h1 { margin-top: 0; }
   .meta { margin: 0; }
+  .outdated-note {
+    display: flex; align-items: flex-start; gap: var(--space-2); margin: var(--space-2) 0 0;
+    color: var(--muted); font-size: var(--text-sm);
+  }
+  .outdated-note :global(.site-icon) { margin-top: 0.2em; }
 </style>
